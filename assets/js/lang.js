@@ -2,12 +2,6 @@
   var SUPPORTED = ['uk', 'ru', 'en'];
   var DEFAULT = 'uk';
   var STORAGE_KEY = 'dmsr-lang';
-  var TITLES = {
-    uk: 'Політика конфіденційності — Distributor Mobile SR',
-    ru: 'Политика конфиденциальности — Distributor Mobile SR',
-    en: 'Privacy Policy — Distributor Mobile SR'
-  };
-
   // Priority: ?lang= → previously chosen language → Ukrainian.
   function detectLang() {
     var match = /[?&]lang=([A-Za-z]+)/.exec(window.location.search);
@@ -21,7 +15,14 @@
 
   function applyLang(lang) {
     document.documentElement.setAttribute('lang', lang);
-    document.title = TITLES[lang];
+    var title = document.documentElement.getAttribute('data-title-' + lang);
+    if (title) document.title = title;
+
+    // Carry the language over to the other page of the site.
+    var links = document.querySelectorAll('a[href^="index.html"], a[href^="privacy.html"]');
+    for (var k = 0; k < links.length; k++) {
+      links[k].setAttribute('href', links[k].getAttribute('href').split('?')[0] + '?lang=' + lang);
+    }
 
     var blocks = document.querySelectorAll('[data-lang-block]');
     for (var i = 0; i < blocks.length; i++) {
@@ -51,7 +52,8 @@
     applyLang(detectLang());
 
     // The switch is useless without JavaScript, so it is hidden until now.
-    document.querySelector('.lang-switch').hidden = false;
+    var switches = document.querySelectorAll('.lang-switch');
+    for (var s = 0; s < switches.length; s++) switches[s].hidden = false;
 
     var buttons = document.querySelectorAll('.lang-btn');
     for (var i = 0; i < buttons.length; i++) {

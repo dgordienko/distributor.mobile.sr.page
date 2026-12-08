@@ -1,19 +1,48 @@
 <!doctype html>
-<html lang="uk">
+<html lang="uk"
+  data-title-uk="Distributor Mobile SR — робоче місце торгового агента"
+  data-title-ru="Distributor Mobile SR — рабочее место торгового агента"
+  data-title-en="Distributor Mobile SR — sales rep workspace">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Політика конфіденційності — Distributor Mobile SR</title>
-<meta name="description" content="Політика конфіденційності застосунку Distributor Mobile SR (com.upsmile.distributormobile.sr).">
-<link rel="icon" href="data:,">
+<title>Distributor Mobile SR — робоче місце торгового агента</title>
+<meta name="description" content="Робоче місце торгового агента: маршрут, замовлення, повернення, борги та звіти">
+<link rel="icon" type="image/png" href="assets/img/icon-180.png">
+<link rel="apple-touch-icon" href="assets/img/icon-180.png">
 <link rel="stylesheet" href="assets/css/style.css">
 <script src="assets/js/lang.js" defer></script>
 </head>
-<body>
+<body class="landing">
 
 <header class="site-header">
   <div class="wrap">
-    <span class="brand">Distributor Mobile SR</span>
+    <a class="brand" href="index.html">
+      <img src="assets/img/icon.webp" alt="" width="28" height="28">
+      <span>Distributor Mobile SR</span>
+    </a>
+    <nav class="header-nav">
+      <a class="nav-link section-link" href="#features">
+        <span data-lang-block="uk" lang="uk">Можливості</span>
+        <span data-lang-block="ru" lang="ru" hidden>Возможности</span>
+        <span data-lang-block="en" lang="en" hidden>Features</span>
+      </a>
+      <a class="nav-link section-link" href="#location">
+        <span data-lang-block="uk" lang="uk">Трек і геолокація</span>
+        <span data-lang-block="ru" lang="ru" hidden>Трек и геолокация</span>
+        <span data-lang-block="en" lang="en" hidden>Route tracking</span>
+      </a>
+      <a class="nav-link section-link" href="#screens">
+        <span data-lang-block="uk" lang="uk">Скріншоти</span>
+        <span data-lang-block="ru" lang="ru" hidden>Скриншоты</span>
+        <span data-lang-block="en" lang="en" hidden>Screenshots</span>
+      </a>
+      <a class="nav-link" href="privacy.html">
+        <span data-lang-block="uk" lang="uk">Політика конфіденційності</span>
+        <span data-lang-block="ru" lang="ru" hidden>Политика конфиденциальности</span>
+        <span data-lang-block="en" lang="en" hidden>Privacy Policy</span>
+      </a>
+    </nav>
     <div class="lang-switch" role="group" aria-label="Мова / Язык / Language" hidden>
       <button class="lang-btn active" type="button" data-set-lang="uk" aria-pressed="true">UA</button>
       <button class="lang-btn" type="button" data-set-lang="ru" aria-pressed="false">RU</button>
@@ -22,460 +51,235 @@
   </div>
 </header>
 
-<main class="wrap">
+<main>
 
-<!-- ================================ UK ================================ -->
-<article data-lang-block="uk" lang="uk">
-<h1>Політика конфіденційності</h1>
-<p class="updated">Редакція від 8 грудня 2026 р.</p>
-<p>Ця політика стосується Android-застосунку <strong>Distributor Mobile SR</strong> (пакет <code>com.upsmile.distributormobile.sr</code>). Це робочий застосунок торгових агентів компаній-дистриб'юторів. Він працює лише разом із сервером компанії та зареєстрованим пристроєм. Реєстрації облікового запису в застосунку немає. Реклами немає, дані не продаються.</p>
-
-<h2>1. Розробник і контакт</h2>
-<p>Розробник: Dmytro Gordiienko<br>Контакт із питань конфіденційності: <a href="mailto:d.gordienko@gmail.com">d.gordienko@gmail.com</a></p>
-<p>Адресу сервера користувач вводить сам у «Налаштуваннях» (у збірці з Google Play адресу за замовчуванням не задано). Дані надсилаються на сервер цієї компанії. Компанія, якій належить сервер, відповідає за обробку та зберігання даних на ньому. З'єднання із сервером — лише по HTTPS.</p>
-
-<section class="location">
-<h2>2. Дані про місцезнаходження</h2>
-<p class="lead">Distributor Mobile SR збирає дані про місцезнаходження для запису маршруту, зокрема у фоновому режимі: коли застосунок згорнутий, не використовується або екран вимкнений, поки триває запис.</p>
-
-<h3>Початок запису</h3>
-<ul>
-<li>Запис маршруту починається лише після того, як користувач натисне «Почати запис маршруту».</li>
-<li>Перед запитом дозволів застосунок показує власне пояснення.</li>
-<li>Під час запису постійно показується сповіщення.</li>
-<li>Якщо система перезапустила службу запису під час активного запису, запис продовжується.</li>
-</ul>
-
-<h3>Зупинка запису</h3>
-<ul>
-<li>Запис зупиняє користувач.</li>
-<li>Запис також зупиняється після завершення вікна запису. За замовчуванням це 06:00–21:00; користувач може змінити вікно або вимкнути його. Зміна діє з наступного запису.</li>
-</ul>
-
-<h3>Що записується</h3>
-<p>Широта, довгота, точність, швидкість, час і зміщення часового поясу, номер сегмента. Точки записуються приблизно кожні кілька секунд із високою точністю.</p>
-
-<h3>Коли маршрут передається</h3>
-<p>Місцезнаходження <strong>не передається в реальному часі</strong>. Маршрут зберігається на телефоні та вивантажується, коли користувач натискає вивантаження в історії маршрутів. Якщо мережі немає або сталася тимчасова помилка, застосунок сам повторить надсилання пізніше. Сервер обробляє маршрут після вивантаження.</p>
-
-<h3>Реєстрація на торговій точці та уточнення позиції</h3>
-<ul>
-<li><strong>«Реєстрація».</strong> За дією користувача визначається поточне місцезнаходження; зберігаються код точки, координати, відстань до точки, час.</li>
-<li><strong>«Позиція»</strong> (уточнення позиції точки). На телефоні зберігаються координати, попередні координати точки, час, ім'я агента та ідентифікатор пристрою. На сервер надсилаються код точки, ідентифікатор запису, нові координати, час.</li>
-<li>Реєстрації та уточнення надсилаються разом із вивантаженням маршруту.</li>
-<li>Перевірка того, що уточнення зроблено в межах України, виконується на самому телефоні.</li>
-</ul>
-
-<h3>Ваш вибір</h3>
-<p>Місцезнаходження не використовується для реклами. Ви можете не надавати дозвіл або відкликати його в налаштуваннях Android. Тоді запис маршруту, реєстрація та уточнення позиції не працюють, а інші функції залишаються доступними.</p>
+<section class="hero">
+  <div class="wrap hero-inner">
+    <div>
+      <p class="eyebrow" data-lang-block="uk" lang="uk">Для торгових агентів</p>
+      <p class="eyebrow" data-lang-block="ru" lang="ru" hidden>Для торговых агентов</p>
+      <p class="eyebrow" data-lang-block="en" lang="en" hidden>For sales representatives</p>
+      <h1>Distributor Mobile SR</h1>
+      <p class="subtitle" data-lang-block="uk" lang="uk">Робоче місце торгового агента: маршрут, замовлення, повернення, борги та звіти</p>
+      <p class="subtitle" data-lang-block="ru" lang="ru" hidden>Рабочее место торгового агента: маршрут, заказы, возвраты, долги и отчёты</p>
+      <p class="subtitle" data-lang-block="en" lang="en" hidden>Sales rep workspace: daily route, orders, returns, customer debts and reports</p>
+    </div>
+    <div>
+      <img class="feature" src="assets/img/feature-uk.webp" width="1024" height="500" alt="Distributor Mobile SR" data-lang-block="uk">
+      <img class="feature" src="assets/img/feature-ru.webp" width="1024" height="500" alt="Distributor Mobile SR" data-lang-block="ru" hidden>
+      <img class="feature" src="assets/img/feature-en.webp" width="1024" height="500" alt="Distributor Mobile SR" data-lang-block="en" hidden>
+    </div>
+  </div>
 </section>
 
-<h2>3. Інші дані</h2>
-<h3>Ідентифікатори пристрою</h3>
-<ul>
-<li><strong>Ідентифікатор пристрою</strong> — це випадковий номер, який застосунок створює та зберігає на телефоні, або номер уже зареєстрованого пристрою (збережений раніше чи перенесений скануванням QR-коду). Під час оновлення застосунку збережений номер не змінюється. Він потрібен, щоб сервер компанії розпізнав зареєстрованого агента: передається серверу компанії із запитами та разом зі звітами в Sentry. Для реклами він не використовується. Рекламний ідентифікатор Android застосунок не отримує.</li>
-<li><strong>Випадковий ідентифікатор (GUID)</strong>, створений застосунком, передається серверу компанії під час вивантаження маршруту.</li>
-</ul>
-
-<h3>Дані про користувача</h3>
-<p>Сервер компанії за ідентифікатором повертає ім'я агента, посаду/тип транспорту та службові коди. Вони зберігаються на телефоні.</p>
-
-<h3>Робочі дані</h3>
-<ul>
-<li>Із сервера завантажуються довідники: товари, ціни, склади, торгові точки з назвами, адресами й координатами, борги, історія продажів, розклад.</li>
-<li>Користувач створює документи: замовлення, повернення, таксування, акції-подарунки (в акціях-подарунках може бути телефон отримувача). Вони надсилаються на сервер компанії за дією користувача; статуси запитуються із сервера.</li>
-</ul>
-
-<h3>Камера</h3>
-<p>Камера використовується лише для сканування QR-коду з ідентифікатором у «Налаштуваннях». Фото й відео не зберігаються та нікуди не надсилаються.</p>
-
-<h3>Діагностика (Sentry)</h3>
-<p>Для моніторингу помилок використовується сторонній постачальник послуг Sentry; регіон зберігання — ЄС (<code>ingest.de.sentry.io</code>). Туди передаються:</p>
-<ul>
-<li>звіти про збої та помилки: стек викликів, модель пристрою, версії ОС і застосунку, технічні події перед помилкою;</li>
-<li>мітки: ім'я агента, посада, ідентифікатор пристрою (той самий, що описаний вище);</li>
-<li>окремі повідомлення про помилки можуть містити код торгової точки або адресу сторінки сервера компанії;</li>
-<li>Session Replay (запис послідовності екранів застосунку): близько 10% сеансів і сеанси з помилками. Весь текст і зображення на записі замасковані.</li>
-</ul>
-<p>Ці дані використовуються лише для пошуку та виправлення помилок.</p>
-
-<h3>Журнал застосунку</h3>
-<p>Це технічний файл на телефоні, що зберігається 7 днів і займає не більше 5 МБ. Перед записом застосунок вилучає з нього персональні та клієнтські дані (назви, адреси, суми, координати). Журнал передається лише тоді, коли користувач сам натиснув надсилання журналу та вибрав отримувача в системному вікні «Поділитися». У заголовку файлу є ім'я агента, ідентифікатор пристрою, версія застосунку; ідентифікатор є також у назві файлу.</p>
-
-<h2>4. Для чого використовуються дані</h2>
-<ul>
-<li><strong>Місцезнаходження</strong> — запис маршруту, реєстрація на торговій точці, уточнення позиції точки.</li>
-<li><strong>Ідентифікатори та дані про користувача</strong> — розпізнавання зареєстрованого пристрою й агента сервером компанії.</li>
-<li><strong>Робочі дані</strong> — робота торгового агента: перегляд довідників, створення та надсилання документів, отримання їхніх статусів.</li>
-<li><strong>Камера</strong> — сканування QR-коду з ідентифікатором.</li>
-<li><strong>Дані в Sentry та журнал застосунку</strong> — пошук і виправлення помилок.</li>
-</ul>
-
-<h2>5. Кому передаються дані</h2>
-<ul>
-<li><strong>Сервер компанії</strong>, адресу якого введено в «Налаштуваннях»: маршрути, реєстрації та уточнення позиції, ідентифікатори, документи й запити.</li>
-<li><strong>Sentry</strong>: діагностичні дані, описані в розділі 3.</li>
-<li><strong>OpenStreetMap</strong>: карта записаного маршруту на телефоні завантажує плитки карти, тому сервери OSM отримують IP-адресу та запитані ділянки карти.</li>
-<li><strong>Google</strong>: сервіси Google Play використовуються для отримання місцезнаходження.</li>
-<li><strong>Отримувачі на вибір користувача</strong>:
-  <ul>
-  <li>дія «Карта» біля торгової точки відкриває Google Maps або інший картографічний застосунок і передає йому координати, код, назву та адресу торгової точки (не місцезнаходження користувача);</li>
-  <li>PDF замовлення відкривається або надсилається лише за дією користувача;</li>
-  <li>журнал застосунку отримує той, кого користувач вибрав у вікні «Поділитися».</li>
-  </ul>
-</li>
-</ul>
-<p>Карта обробленого маршруту з історії відкривається всередині застосунку як вебсторінка сервера компанії.</p>
-
-<h2>6. Захист даних</h2>
-<ul>
-<li>З'єднання із сервером компанії — лише по HTTPS.</li>
-<li>Дані застосунку зберігаються на телефоні у внутрішній пам'яті застосунку.</li>
-<li>Резервне копіювання Android для застосунку вимкнено.</li>
-<li>Доступ до даних на сервері мають уповноважені особи компанії.</li>
-</ul>
-
-<h2>7. Зберігання та видалення</h2>
-<h3>На телефоні</h3>
-<ul>
-<li>Точки маршруту видаляються з телефона в міру підтвердження сервером; записи про вивантажені маршрути — наступного календарного дня.</li>
-<li>Невивантажений маршрут зберігається до вивантаження або до видалення користувачем (маршрут можна видалити в історії).</li>
-<li>Документи (архів) зберігаються на телефоні без автоматичного видалення за строком.</li>
-<li>Довідники можна очистити в застосунку.</li>
-<li>Журнал застосунку зберігається 7 днів і не більше 5 МБ.</li>
-<li>Створений застосунком ідентифікатор пристрою видаляється разом із застосунком або під час очищення його даних.</li>
-<li>Видалення застосунку або очищення його даних в Android видаляє всі локальні дані.</li>
-</ul>
-<h3>На сервері компанії та в Sentry</h3>
-<ul>
-<li>Строк зберігання даних на сервері компанії: 6 місяців.</li>
-<li>Із запитом на доступ, виправлення або видалення даних на сервері зверніться до компанії-роботодавця (власника сервера) або напишіть на <a href="mailto:d.gordienko@gmail.com">d.gordienko@gmail.com</a>.</li>
-<li>Із запитом щодо даних у Sentry напишіть на <a href="mailto:d.gordienko@gmail.com">d.gordienko@gmail.com</a>.</li>
-</ul>
-
-<h2>8. Дозволи Android</h2>
-<ul>
-<li><code>INTERNET</code> — обмін даними з мережею: сервер компанії, Sentry, плитки карти.</li>
-<li><code>ACCESS_NETWORK_STATE</code> — перевірка стану мережевого з'єднання.</li>
-<li><code>ACCESS_FINE_LOCATION</code> — точне місцезнаходження для запису маршруту, реєстрації та уточнення позиції.</li>
-<li><code>ACCESS_COARSE_LOCATION</code> — приблизне місцезнаходження; запитується разом із точним.</li>
-<li><code>ACCESS_BACKGROUND_LOCATION</code> — запис маршруту, коли застосунок згорнутий, не використовується або екран вимкнений.</li>
-<li><code>FOREGROUND_SERVICE</code> — робота служби запису з постійним сповіщенням.</li>
-<li><code>FOREGROUND_SERVICE_LOCATION</code> — доступ цієї служби до місцезнаходження.</li>
-<li><code>POST_NOTIFICATIONS</code> — показ сповіщень, зокрема сповіщення про запис.</li>
-<li><code>CAMERA</code> — сканування QR-коду з ідентифікатором.</li>
-</ul>
-
-<h2>9. Діти</h2>
-<p>Distributor Mobile SR — робочий застосунок, він не призначений для дітей.</p>
-
-<h2>10. Зміни політики</h2>
-<p>Оновлена редакція політики публікується на цій сторінці з новою датою редакції.</p>
-</article>
-
-<!-- ================================ RU ================================ -->
-<article data-lang-block="ru" lang="ru" hidden>
-<h1>Политика конфиденциальности</h1>
-<p class="updated">Редакция от 8 декабря 2026 г.</p>
-<p>Эта политика относится к Android-приложению <strong>Distributor Mobile SR</strong> (пакет <code>com.upsmile.distributormobile.sr</code>). Это рабочее приложение торговых агентов компаний-дистрибьюторов. Оно работает только вместе с сервером компании и зарегистрированным устройством. Регистрации учётной записи в приложении нет. Рекламы нет, данные не продаются.</p>
-
-<h2>1. Разработчик и контакт</h2>
-<p>Разработчик: Dmytro Gordiienko<br>Контакт по вопросам конфиденциальности: <a href="mailto:d.gordienko@gmail.com">d.gordienko@gmail.com</a></p>
-<p>Адрес сервера пользователь вводит сам в «Настройках» (в сборке из Google Play адрес по умолчанию не задан). Данные отправляются на сервер этой компании. Компания, которой принадлежит сервер, отвечает за обработку и хранение данных на нём. Соединение с сервером — только по HTTPS.</p>
-
-<section class="location">
-<h2>2. Данные о местоположении</h2>
-<p class="lead">Distributor Mobile SR собирает данные о местоположении для записи маршрута, в том числе в фоновом режиме: когда приложение свёрнуто, не используется или экран выключен, пока идёт запись.</p>
-
-<h3>Начало записи</h3>
-<ul>
-<li>Запись маршрута начинается только после того, как пользователь нажмёт «Начать запись маршрута».</li>
-<li>Перед запросом разрешений приложение показывает собственное пояснение.</li>
-<li>Во время записи постоянно показывается уведомление.</li>
-<li>Если система перезапустила службу записи во время активной записи, запись продолжается.</li>
-</ul>
-
-<h3>Остановка записи</h3>
-<ul>
-<li>Запись останавливает пользователь.</li>
-<li>Запись также останавливается по окончании окна записи. По умолчанию это 06:00–21:00; пользователь может изменить окно или отключить его. Изменение действует со следующей записи.</li>
-</ul>
-
-<h3>Что записывается</h3>
-<p>Широта, долгота, точность, скорость, время и смещение часового пояса, номер сегмента. Точки записываются примерно каждые несколько секунд с высокой точностью.</p>
-
-<h3>Когда передаётся маршрут</h3>
-<p>Местоположение <strong>не передаётся в реальном времени</strong>. Маршрут хранится на телефоне и выгружается, когда пользователь нажимает выгрузку в истории маршрутов. Если сети нет или произошла временная ошибка, приложение само повторит отправку позже. Сервер обрабатывает маршрут после выгрузки.</p>
-
-<h3>Регистрация на торговой точке и уточнение позиции</h3>
-<ul>
-<li><strong>«Регистрация»</strong> (регистрация на точке). По действию пользователя берётся текущее местоположение; сохраняются код точки, координаты, расстояние до точки, время.</li>
-<li><strong>«Позиция»</strong> (уточнение позиции точки). На телефоне сохраняются координаты, прежние координаты точки, время, имя агента и идентификатор устройства. На сервер отправляются код точки, идентификатор записи, новые координаты, время.</li>
-<li>Регистрации и уточнения отправляются вместе с выгрузкой маршрута.</li>
-<li>Проверка того, что уточнение сделано в пределах Украины, выполняется на самом телефоне.</li>
-</ul>
-
-<h3>Ваш выбор</h3>
-<p>Местоположение не используется для рекламы. Вы можете не давать разрешение или отозвать его в настройках Android. Тогда запись маршрута, регистрация и уточнение позиции не работают, а остальные функции остаются доступными.</p>
+<section>
+  <div class="wrap">
+    <h2 data-lang-block="uk" lang="uk">Що це</h2>
+    <h2 data-lang-block="ru" lang="ru" hidden>Что это</h2>
+    <h2 data-lang-block="en" lang="en" hidden>What it is</h2>
+    <p class="prose" data-lang-block="uk" lang="uk">Distributor Mobile SR — застосунок для торгових агентів компаній-дистрибʼюторів. Він працює разом із сервером вашої компанії: без доступу до нього та зареєстрованого пристрою користуватися застосунком не вийде.</p>
+    <p class="prose" data-lang-block="ru" lang="ru" hidden>Distributor Mobile SR — приложение для торговых агентов компаний-дистрибьюторов. Оно работает вместе с сервером вашей компании: без доступа к нему и зарегистрированного устройства пользоваться приложением не получится.</p>
+    <p class="prose" data-lang-block="en" lang="en" hidden>Distributor Mobile SR is an app for sales representatives of distribution companies. It works with your company's server: you need access to that server and a registered device to use it.</p>
+  </div>
 </section>
 
-<h2>3. Другие данные</h2>
-<h3>Идентификаторы устройства</h3>
-<ul>
-<li><strong>Идентификатор устройства</strong> — это случайный номер, который приложение создаёт и хранит на телефоне, либо номер уже зарегистрированного устройства (сохранённый ранее или перенесённый сканированием QR-кода). При обновлении приложения сохранённый номер не меняется. Он нужен, чтобы сервер компании распознал зарегистрированного агента: передаётся серверу компании с запросами и вместе с отчётами в Sentry. Для рекламы он не используется. Рекламный идентификатор Android приложение не получает.</li>
-<li><strong>Случайный идентификатор (GUID)</strong>, созданный приложением, передаётся серверу компании при выгрузке маршрута.</li>
-</ul>
-
-<h3>Данные о пользователе</h3>
-<p>Сервер компании по идентификатору возвращает имя агента, должность/тип транспорта и служебные коды. Они хранятся на телефоне.</p>
-
-<h3>Рабочие данные</h3>
-<ul>
-<li>С сервера загружаются справочники: товары, цены, склады, торговые точки с названиями, адресами и координатами, долги, история продаж, расписание.</li>
-<li>Пользователь создаёт документы: заказы, возвраты, таксировки, акции-подарки (в акциях-подарках может быть телефон получателя). Они отправляются на сервер компании по действию пользователя; статусы запрашиваются с сервера.</li>
-</ul>
-
-<h3>Камера</h3>
-<p>Камера используется только для сканирования QR-кода с идентификатором в «Настройках». Фото и видео не сохраняются и никуда не отправляются.</p>
-
-<h3>Диагностика (Sentry)</h3>
-<p>Для мониторинга ошибок используется сторонний поставщик услуг Sentry; регион хранения — ЕС (<code>ingest.de.sentry.io</code>). Туда передаются:</p>
-<ul>
-<li>отчёты о сбоях и ошибках: стек вызовов, модель устройства, версии ОС и приложения, технические события перед ошибкой;</li>
-<li>метки: имя агента, должность, идентификатор устройства (тот самый, что описан выше);</li>
-<li>отдельные сообщения об ошибках могут содержать код торговой точки или адрес страницы сервера компании;</li>
-<li>Session Replay (запись последовательности экранов приложения): около 10% сеансов и сеансы с ошибками. Весь текст и изображения на записи замаскированы.</li>
-</ul>
-<p>Эти данные используются только для поиска и исправления ошибок.</p>
-
-<h3>Журнал приложения</h3>
-<p>Это технический файл на телефоне, который хранится 7 дней и занимает не больше 5 МБ. Перед записью приложение вырезает из него персональные и клиентские данные (названия, адреса, суммы, координаты). Журнал передаётся только тогда, когда пользователь сам нажал отправку журнала и выбрал получателя в системном окне «Поделиться». В заголовке файла есть имя агента, идентификатор устройства, версия приложения; идентификатор есть и в имени файла.</p>
-
-<h2>4. Зачем используются данные</h2>
-<ul>
-<li><strong>Местоположение</strong> — запись маршрута, регистрация на торговой точке, уточнение позиции точки.</li>
-<li><strong>Идентификаторы и данные о пользователе</strong> — распознавание зарегистрированного устройства и агента сервером компании.</li>
-<li><strong>Рабочие данные</strong> — работа торгового агента: просмотр справочников, создание и отправка документов, получение их статусов.</li>
-<li><strong>Камера</strong> — сканирование QR-кода с идентификатором.</li>
-<li><strong>Данные в Sentry и журнал приложения</strong> — поиск и исправление ошибок.</li>
-</ul>
-
-<h2>5. Кому передаются данные</h2>
-<ul>
-<li><strong>Сервер компании</strong>, адрес которого введён в «Настройках»: маршруты, регистрации и уточнения позиции, идентификаторы, документы и запросы.</li>
-<li><strong>Sentry</strong>: диагностические данные, описанные в разделе 3.</li>
-<li><strong>OpenStreetMap</strong>: карта записанного маршрута на телефоне загружает плитки карты, поэтому серверы OSM получают IP-адрес и запрошенные участки карты.</li>
-<li><strong>Google</strong>: сервисы Google Play используются для получения местоположения.</li>
-<li><strong>Получатели по выбору пользователя</strong>:
-  <ul>
-  <li>действие «Карта» у торговой точки открывает Google Maps или другое картографическое приложение и передаёт ему координаты, код, название и адрес торговой точки (не местоположение пользователя);</li>
-  <li>PDF заказа открывается или отправляется только по действию пользователя;</li>
-  <li>журнал приложения получает тот, кого пользователь выбрал в окне «Поделиться».</li>
-  </ul>
-</li>
-</ul>
-<p>Карта обработанного маршрута из истории открывается внутри приложения как веб-страница сервера компании.</p>
-
-<h2>6. Защита данных</h2>
-<ul>
-<li>Соединение с сервером компании — только по HTTPS.</li>
-<li>Данные приложения хранятся на телефоне во внутренней памяти приложения.</li>
-<li>Резервное копирование Android для приложения отключено.</li>
-<li>Доступ к данным на сервере имеют уполномоченные лица компании.</li>
-</ul>
-
-<h2>7. Хранение и удаление</h2>
-<h3>На телефоне</h3>
-<ul>
-<li>Точки маршрута удаляются с телефона по мере подтверждения сервером; записи о выгруженных маршрутах — на следующий календарный день.</li>
-<li>Невыгруженный маршрут хранится до выгрузки или до удаления пользователем (маршрут можно удалить в истории).</li>
-<li>Документы (архив) хранятся на телефоне без автоматического удаления по сроку.</li>
-<li>Справочники можно очистить в приложении.</li>
-<li>Журнал приложения хранится 7 дней и не больше 5 МБ.</li>
-<li>Созданный приложением идентификатор устройства удаляется вместе с приложением или при очистке его данных.</li>
-<li>Удаление приложения или очистка его данных в Android удаляет все локальные данные.</li>
-</ul>
-<h3>На сервере компании и в Sentry</h3>
-<ul>
-<li>Срок хранения данных на сервере компании: 6 месяцев.</li>
-<li>С запросом на доступ, исправление или удаление данных на сервере обратитесь в компанию-работодателя (владельцу сервера) или напишите на <a href="mailto:d.gordienko@gmail.com">d.gordienko@gmail.com</a>.</li>
-<li>С запросом по данным в Sentry напишите на <a href="mailto:d.gordienko@gmail.com">d.gordienko@gmail.com</a>.</li>
-</ul>
-
-<h2>8. Разрешения Android</h2>
-<ul>
-<li><code>INTERNET</code> — обмен данными по сети: сервер компании, Sentry, плитки карты.</li>
-<li><code>ACCESS_NETWORK_STATE</code> — проверка состояния сетевого соединения.</li>
-<li><code>ACCESS_FINE_LOCATION</code> — точное местоположение для записи маршрута, регистрации и уточнения позиции.</li>
-<li><code>ACCESS_COARSE_LOCATION</code> — приблизительное местоположение; запрашивается вместе с точным.</li>
-<li><code>ACCESS_BACKGROUND_LOCATION</code> — запись маршрута, когда приложение свёрнуто, не используется или экран выключен.</li>
-<li><code>FOREGROUND_SERVICE</code> — работа службы записи с постоянным уведомлением.</li>
-<li><code>FOREGROUND_SERVICE_LOCATION</code> — доступ этой службы к местоположению.</li>
-<li><code>POST_NOTIFICATIONS</code> — показ уведомлений, в том числе уведомления о записи.</li>
-<li><code>CAMERA</code> — сканирование QR-кода с идентификатором.</li>
-</ul>
-
-<h2>9. Дети</h2>
-<p>Distributor Mobile SR — рабочее приложение, оно не предназначено для детей.</p>
-
-<h2>10. Изменения политики</h2>
-<p>Обновлённая редакция политики публикуется на этой странице с новой датой редакции.</p>
-</article>
-
-<!-- ================================ EN ================================ -->
-<article data-lang-block="en" lang="en" hidden>
-<h1>Privacy Policy</h1>
-<p class="updated">Revision of December 8, 2026</p>
-<p>This policy applies to the <strong>Distributor Mobile SR</strong> Android app (package <code>com.upsmile.distributormobile.sr</code>). It is a work app for sales agents of distribution companies. It works only together with a company server and a registered device. The app has no account sign-up. There is no advertising, and data is not sold.</p>
-
-<h2>1. Developer and contact</h2>
-<p>Developer: Dmytro Gordiienko<br>Privacy contact: <a href="mailto:d.gordienko@gmail.com">d.gordienko@gmail.com</a></p>
-<p>The user enters the server address in “Settings” (the Google Play build has no default address). Data is sent to that company's server. The company that owns the server is responsible for processing and storing the data on it. The connection to the server uses HTTPS only.</p>
-
-<section class="location">
-<h2>2. Location data</h2>
-<p class="lead">Distributor Mobile SR collects location data to record routes, including in the background: when the app is minimised, not in use, or the screen is off, for as long as recording is in progress.</p>
-
-<h3>Starting a recording</h3>
-<ul>
-<li>Route recording starts only after the user taps “Start route recording”.</li>
-<li>Before requesting permissions, the app shows its own explanation.</li>
-<li>A notification is shown continuously while recording.</li>
-<li>If the system restarts the recording service during an active recording, the recording continues.</li>
-</ul>
-
-<h3>Stopping a recording</h3>
-<ul>
-<li>The user stops the recording.</li>
-<li>Recording also stops at the end of the recording window. The default is 06:00–21:00; the user can change the window or turn it off. A change applies from the next recording.</li>
-</ul>
-
-<h3>What is recorded</h3>
-<p>Latitude, longitude, accuracy, speed, time and time zone offset, and segment number. Points are recorded roughly every few seconds with high accuracy.</p>
-
-<h3>When the route is sent</h3>
-<p>Location is <strong>not transmitted in real time</strong>. The route is stored on the phone and uploaded when the user taps upload in the route history. If there is no network or a temporary error occurs, the app retries on its own later. The server processes the route after it is uploaded.</p>
-
-<h3>Check-in at a sales outlet and position refinement</h3>
-<ul>
-<li><strong>“Check-in”</strong> (check-in at an outlet). On the user's action the current location is taken; the outlet code, coordinates, distance to the outlet and time are saved.</li>
-<li><strong>“Position”</strong> (refining an outlet's position). The coordinates, the outlet's previous coordinates, time, agent name and device identifier are saved on the phone. The outlet code, record identifier, new coordinates and time are sent to the server.</li>
-<li>Check-ins and refinements are sent together with the route upload.</li>
-<li>The check that a refinement was made within Ukraine is performed on the phone itself.</li>
-</ul>
-
-<h3>Your choice</h3>
-<p>Location is not used for advertising. You can decline the permission or revoke it in Android settings. Route recording, check-in and position refinement then do not work, while other features remain available.</p>
+<section class="alt" id="features">
+  <div class="wrap">
+    <h2 data-lang-block="uk" lang="uk">Можливості</h2>
+    <h2 data-lang-block="ru" lang="ru" hidden>Возможности</h2>
+    <h2 data-lang-block="en" lang="en" hidden>Features</h2>
+    <p class="prose" data-lang-block="uk" lang="uk">Є темна тема та підказки по екранах.</p>
+    <p class="prose" data-lang-block="ru" lang="ru" hidden>Есть тёмная тема и подсказки по экранам.</p>
+    <p class="prose" data-lang-block="en" lang="en" hidden>Dark theme and on-screen tips are included. The interface is available in Ukrainian, Russian and English.</p>
+    <div class="card-grid">
+      <div class="card">
+        <h3 data-lang-block="uk" lang="uk">Маршрут і візити</h3>
+        <h3 data-lang-block="ru" lang="ru" hidden>Маршрут и визиты</h3>
+        <h3 data-lang-block="en" lang="en" hidden>Route and visits</h3>
+        <ul data-lang-block="uk" lang="uk">
+          <li>Точки маршруту на обраний день з адресами та кодами</li>
+          <li>Реєстрація на торговій точці</li>
+          <li>Умови роботи, показники та борг по клієнту</li>
+        </ul>
+        <ul data-lang-block="ru" lang="ru" hidden>
+          <li>Точки маршрута на выбранный день с адресами и кодами</li>
+          <li>Регистрация на торговой точке</li>
+          <li>Условия работы, показатели и долг по клиенту</li>
+        </ul>
+        <ul data-lang-block="en" lang="en" hidden>
+          <li>Outlets on the route for the selected day, with addresses and codes</li>
+          <li>Check-in at an outlet</li>
+          <li>Trading terms, indicators and customer debt</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3 data-lang-block="uk" lang="uk">Документи</h3>
+        <h3 data-lang-block="ru" lang="ru" hidden>Документы</h3>
+        <h3 data-lang-block="en" lang="en" hidden>Documents</h3>
+        <ul data-lang-block="uk" lang="uk">
+          <li>Замовлення з прайсом: залишки, товар у дорозі, ціни та акції</li>
+          <li>Повернення, акції-подарунки, таксування</li>
+          <li>Чернетки зберігаються на пристрої, надсилання — коли є звʼязок</li>
+          <li>Журнал документів зі статусами, PDF замовлення</li>
+        </ul>
+        <ul data-lang-block="ru" lang="ru" hidden>
+          <li>Заказы с прайсом: остатки, товар в пути, цены и акции</li>
+          <li>Возвраты, акции-подарки, таксировка</li>
+          <li>Черновики хранятся на устройстве, отправка — когда есть связь</li>
+          <li>Журнал документов со статусами, PDF заказа</li>
+        </ul>
+        <ul data-lang-block="en" lang="en" hidden>
+          <li>Orders with a price list: stock, goods in transit, prices and promotions</li>
+          <li>Returns, promo gifts and cash counts</li>
+          <li>Drafts are stored on the device and sent when you are connected</li>
+          <li>Document journal with statuses, order PDF</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3 data-lang-block="uk" lang="uk">Звіти</h3>
+        <h3 data-lang-block="ru" lang="ru" hidden>Отчёты</h3>
+        <h3 data-lang-block="en" lang="en" hidden>Reports</h3>
+        <ul data-lang-block="uk" lang="uk">
+          <li>Продажі та заборгованість</li>
+          <li>Історія продажів точки з можливістю додати товар до замовлення</li>
+        </ul>
+        <ul data-lang-block="ru" lang="ru" hidden>
+          <li>Продажи и задолженность</li>
+          <li>История продаж точки с возможностью добавить товар в заказ</li>
+        </ul>
+        <ul data-lang-block="en" lang="en" hidden>
+          <li>Sales and outstanding debt</li>
+          <li>Outlet sales history, with items you can add to an order</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3 data-lang-block="uk" lang="uk">Дані</h3>
+        <h3 data-lang-block="ru" lang="ru" hidden>Данные</h3>
+        <h3 data-lang-block="en" lang="en" hidden>Data</h3>
+        <ul data-lang-block="uk" lang="uk">
+          <li>Довідники зберігаються на пристрої та синхронізуються вручну або за розкладом</li>
+        </ul>
+        <ul data-lang-block="ru" lang="ru" hidden>
+          <li>Справочники хранятся на устройстве и синхронизируются вручную или по расписанию</li>
+        </ul>
+        <ul data-lang-block="en" lang="en" hidden>
+          <li>Reference data is stored on the device and synced manually or on a schedule</li>
+        </ul>
+      </div>
+    </div>
+  </div>
 </section>
 
-<h2>3. Other data</h2>
-<h3>Device identifiers</h3>
-<ul>
-<li>The <strong>device identifier</strong> is a random number that the app creates and stores on the phone, or the number of an already registered device (saved earlier or transferred by scanning a QR code). A saved number does not change when the app is updated. It lets the company server recognise a registered agent: it is sent to the company server with requests, and sent to Sentry with reports. It is not used for advertising. The app does not obtain the Android advertising ID.</li>
-<li>A <strong>random identifier (GUID)</strong> created by the app is sent to the company server when a route is uploaded.</li>
-</ul>
+<section id="location">
+  <div class="wrap">
+    <div class="panel">
+      <h2 data-lang-block="uk" lang="uk">Трек маршруту та геолокація</h2>
+      <h2 data-lang-block="ru" lang="ru" hidden>Трек маршрута и геолокация</h2>
+      <h2 data-lang-block="en" lang="en" hidden>Route tracking and location</h2>
+      <p class="prose" data-lang-block="uk" lang="uk">Застосунок записує GPS-координати вашого маршруту, зокрема у фоні та з вимкненим екраном, поки триває запис. Запис починається лише після натискання «Почати запис» і зупиняється за вашою командою або після завершення дозволеного вікна запису. Записаний маршрут вивантажується на сервер компанії.</p>
+      <p class="prose" data-lang-block="ru" lang="ru" hidden>Приложение записывает GPS-координаты вашего маршрута, в том числе в фоне и при выключенном экране, пока идёт запись. Запись начинается только по нажатию «Начать запись» и останавливается по вашей команде или по окончании разрешённого окна записи. Записанный маршрут выгружается на сервер компании.</p>
+      <p class="prose" data-lang-block="en" lang="en" hidden>The app records the GPS coordinates of your route, including in the background and with the screen off, while recording is active. Recording starts only when you tap the start button and stops when you stop it or when the allowed recording window ends. The recorded route is uploaded to your company's server.</p>
+    </div>
+  </div>
+</section>
 
-<h3>User data</h3>
-<p>Based on the identifier, the company server returns the agent's name, position/transport type and internal codes. They are stored on the phone.</p>
+<section class="alt" id="screens">
+  <div class="wrap">
+    <h2 data-lang-block="uk" lang="uk">Скріншоти</h2>
+    <h2 data-lang-block="ru" lang="ru" hidden>Скриншоты</h2>
+    <h2 data-lang-block="en" lang="en" hidden>Screenshots</h2>
+    <div class="shots">
+      <figure>
+        <img src="assets/img/screens/01_route.webp" alt="" width="540" height="960" loading="lazy">
+        <figcaption data-lang-block="uk" lang="uk">Маршрут на день</figcaption>
+        <figcaption data-lang-block="ru" lang="ru" hidden>Маршрут на день</figcaption>
+        <figcaption data-lang-block="en" lang="en" hidden>Daily route</figcaption>
+      </figure>
+      <figure>
+        <img src="assets/img/screens/02_point.webp" alt="" width="540" height="960" loading="lazy">
+        <figcaption data-lang-block="uk" lang="uk">Торгова точка</figcaption>
+        <figcaption data-lang-block="ru" lang="ru" hidden>Торговая точка</figcaption>
+        <figcaption data-lang-block="en" lang="en" hidden>Outlet</figcaption>
+      </figure>
+      <figure>
+        <img src="assets/img/screens/03_actions.webp" alt="" width="540" height="960" loading="lazy">
+        <figcaption data-lang-block="uk" lang="uk">Дії з клієнтом</figcaption>
+        <figcaption data-lang-block="ru" lang="ru" hidden>Действия с клиентом</figcaption>
+        <figcaption data-lang-block="en" lang="en" hidden>Customer actions</figcaption>
+      </figure>
+      <figure>
+        <img src="assets/img/screens/04_price.webp" alt="" width="540" height="960" loading="lazy">
+        <figcaption data-lang-block="uk" lang="uk">Прайс</figcaption>
+        <figcaption data-lang-block="ru" lang="ru" hidden>Прайс</figcaption>
+        <figcaption data-lang-block="en" lang="en" hidden>Price list</figcaption>
+      </figure>
+      <figure>
+        <img src="assets/img/screens/05_qty.webp" alt="" width="540" height="960" loading="lazy">
+        <figcaption data-lang-block="uk" lang="uk">Кількість товару</figcaption>
+        <figcaption data-lang-block="ru" lang="ru" hidden>Количество товара</figcaption>
+        <figcaption data-lang-block="en" lang="en" hidden>Item quantity</figcaption>
+      </figure>
+      <figure>
+        <img src="assets/img/screens/06_order.webp" alt="" width="540" height="960" loading="lazy">
+        <figcaption data-lang-block="uk" lang="uk">Замовлення</figcaption>
+        <figcaption data-lang-block="ru" lang="ru" hidden>Заказ</figcaption>
+        <figcaption data-lang-block="en" lang="en" hidden>Order</figcaption>
+      </figure>
+      <figure>
+        <img src="assets/img/screens/07_journal.webp" alt="" width="540" height="960" loading="lazy">
+        <figcaption data-lang-block="uk" lang="uk">Журнал документів</figcaption>
+        <figcaption data-lang-block="ru" lang="ru" hidden>Журнал документов</figcaption>
+        <figcaption data-lang-block="en" lang="en" hidden>Document journal</figcaption>
+      </figure>
+      <figure>
+        <img src="assets/img/screens/08_reports.webp" alt="" width="540" height="960" loading="lazy">
+        <figcaption data-lang-block="uk" lang="uk">Звіт із продажів</figcaption>
+        <figcaption data-lang-block="ru" lang="ru" hidden>Отчёт по продажам</figcaption>
+        <figcaption data-lang-block="en" lang="en" hidden>Sales report</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
 
-<h3>Work data</h3>
-<ul>
-<li>Reference data is downloaded from the server: products, prices, warehouses, sales outlets with names, addresses and coordinates, debts, sales history, schedule.</li>
-<li>The user creates documents: orders, returns, cash count documents, gift promotions (gift promotions may include the recipient's phone number). They are sent to the company server on the user's action; their statuses are requested from the server.</li>
-</ul>
-
-<h3>Camera</h3>
-<p>The camera is used only to scan a QR code containing an identifier in “Settings”. Photos and videos are not saved or sent anywhere.</p>
-
-<h3>Diagnostics (Sentry)</h3>
-<p>Sentry, a third-party service provider, is used for error monitoring; the storage region is the EU (<code>ingest.de.sentry.io</code>). It receives:</p>
-<ul>
-<li>crash and error reports: stack trace, device model, OS and app versions, technical events preceding the error;</li>
-<li>tags: agent name, position, device identifier (the same one described above);</li>
-<li>some error messages may contain a sales outlet code or the address of a company server page;</li>
-<li>Session Replay (a recording of the sequence of app screens): about 10% of sessions and sessions with errors. All text and images in the recording are masked.</li>
-</ul>
-<p>This data is used only to find and fix errors.</p>
-
-<h3>App log</h3>
-<p>This is a technical file on the phone, kept for 7 days and no larger than 5 MB. Before writing to it, the app strips out personal and customer data (names, addresses, amounts, coordinates). The log is transferred only when the user chooses to send it and selects a recipient in the system “Share” sheet. The file header contains the agent name, device identifier and app version; the identifier is also part of the file name.</p>
-
-<h2>4. Why data is used</h2>
-<ul>
-<li><strong>Location</strong> — route recording, check-in at sales outlets, refining outlet positions.</li>
-<li><strong>Identifiers and user data</strong> — recognition of the registered device and agent by the company server.</li>
-<li><strong>Work data</strong> — the sales agent's work: viewing reference data, creating and sending documents, receiving their statuses.</li>
-<li><strong>Camera</strong> — scanning a QR code containing an identifier.</li>
-<li><strong>Sentry data and the app log</strong> — finding and fixing errors.</li>
-</ul>
-
-<h2>5. Who receives data</h2>
-<ul>
-<li><strong>The company server</strong> whose address is entered in “Settings”: routes, check-ins and position refinements, identifiers, documents and requests.</li>
-<li><strong>Sentry</strong>: the diagnostic data described in section 3.</li>
-<li><strong>OpenStreetMap</strong>: the map of a recorded route on the phone loads map tiles, so OSM servers receive the IP address and the requested map areas.</li>
-<li><strong>Google</strong>: Google Play services are used to obtain location.</li>
-<li><strong>Recipients chosen by the user</strong>:
-  <ul>
-  <li>the “Map” action on a sales outlet opens Google Maps or another map app and passes it the outlet's coordinates, code, name and address (not the user's location);</li>
-  <li>an order PDF is opened or sent only on the user's action;</li>
-  <li>the app log goes to whoever the user selects in the “Share” sheet.</li>
-  </ul>
-</li>
-</ul>
-<p>The map of a processed route from the history opens inside the app as a web page of the company server.</p>
-
-<h2>6. Data protection</h2>
-<ul>
-<li>The connection to the company server uses HTTPS only.</li>
-<li>App data on the phone is stored in the app's internal storage.</li>
-<li>Android backup is disabled for the app.</li>
-<li>Data on the server is accessible to persons authorised by the company.</li>
-</ul>
-
-<h2>7. Retention and deletion</h2>
-<h3>On the phone</h3>
-<ul>
-<li>Route points are deleted from the phone as the server confirms them; records of uploaded routes are deleted on the next calendar day.</li>
-<li>A route that has not been uploaded is kept until it is uploaded or deleted by the user (a route can be deleted in the history).</li>
-<li>Documents (the archive) are kept on the phone with no automatic time-based deletion.</li>
-<li>Reference data can be cleared in the app.</li>
-<li>The app log is kept for 7 days and is no larger than 5 MB.</li>
-<li>The device identifier created by the app is deleted when the app is uninstalled or its data is cleared.</li>
-<li>Uninstalling the app or clearing its data in Android deletes all local data.</li>
-</ul>
-<h3>On the company server and in Sentry</h3>
-<ul>
-<li>Retention period on the company server: 6 months.</li>
-<li>To request access to, correction of or deletion of data on the server, contact your employer (the server owner) or write to <a href="mailto:d.gordienko@gmail.com">d.gordienko@gmail.com</a>.</li>
-<li>For requests about data in Sentry, write to <a href="mailto:d.gordienko@gmail.com">d.gordienko@gmail.com</a>.</li>
-</ul>
-
-<h2>8. Android permissions</h2>
-<ul>
-<li><code>INTERNET</code> — network data exchange: company server, Sentry, map tiles.</li>
-<li><code>ACCESS_NETWORK_STATE</code> — checking the state of the network connection.</li>
-<li><code>ACCESS_FINE_LOCATION</code> — precise location for route recording, check-in and position refinement.</li>
-<li><code>ACCESS_COARSE_LOCATION</code> — approximate location; requested together with precise location.</li>
-<li><code>ACCESS_BACKGROUND_LOCATION</code> — route recording when the app is minimised, not in use, or the screen is off.</li>
-<li><code>FOREGROUND_SERVICE</code> — running the recording service with a persistent notification.</li>
-<li><code>FOREGROUND_SERVICE_LOCATION</code> — location access for that service.</li>
-<li><code>POST_NOTIFICATIONS</code> — showing notifications, including the recording notification.</li>
-<li><code>CAMERA</code> — scanning a QR code containing an identifier.</li>
-</ul>
-
-<h2>9. Children</h2>
-<p>Distributor Mobile SR is a work app and is not intended for children.</p>
-
-<h2>10. Changes to this policy</h2>
-<p>An updated version of this policy is published on this page with a new revision date.</p>
-</article>
+<section>
+  <div class="wrap">
+    <div class="panel notice">
+      <div>
+        <h2 data-lang-block="uk" lang="uk">Дані та конфіденційність</h2>
+        <h2 data-lang-block="ru" lang="ru" hidden>Данные и конфиденциальность</h2>
+        <h2 data-lang-block="en" lang="en" hidden>Data and privacy</h2>
+        <p data-lang-block="uk" lang="uk">Які дані використовує застосунок, для чого та як вони зберігаються — у політиці конфіденційності.</p>
+        <p data-lang-block="ru" lang="ru" hidden>Какие данные использует приложение, зачем и как они хранятся — в политике конфиденциальности.</p>
+        <p data-lang-block="en" lang="en" hidden>What data the app uses, why, and how it is stored is described in the privacy policy.</p>
+      </div>
+      <a class="btn" href="privacy.html">
+        <span data-lang-block="uk" lang="uk">Читати політику</span>
+        <span data-lang-block="ru" lang="ru" hidden>Читать политику</span>
+        <span data-lang-block="en" lang="en" hidden>Read the policy</span>
+      </a>
+    </div>
+  </div>
+</section>
 
 </main>
 
 <footer class="site-footer">
-  <div class="wrap">
-    <p>Distributor Mobile SR · <code>com.upsmile.distributormobile.sr</code></p>
+  <div class="wrap footer-inner">
+    <div>
+      <span class="brand">
+      <img src="assets/img/icon.webp" alt="" width="24" height="24">
+      <span>Distributor Mobile SR</span>
+      </span>
+      <p><code>com.upsmile.distributormobile.sr</code></p>
+    </div>
+    <div class="footer-links">
+      <a href="privacy.html">
+        <span data-lang-block="uk" lang="uk">Політика конфіденційності</span>
+        <span data-lang-block="ru" lang="ru" hidden>Политика конфиденциальности</span>
+        <span data-lang-block="en" lang="en" hidden>Privacy Policy</span>
+      </a>
+      <a href="mailto:d.gordienko@gmail.com">d.gordienko@gmail.com</a>
+    </div>
   </div>
 </footer>
 
