@@ -10,276 +10,337 @@
 <meta name="description" content="Робоче місце торгового агента: маршрут, замовлення, повернення, борги та звіти">
 <link rel="icon" type="image/png" href="assets/img/icon-180.png">
 <link rel="apple-touch-icon" href="assets/img/icon-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/css/style.css">
 <script src="assets/js/lang.js" defer></script>
 </head>
-<body class="landing">
+<body>
 
 <header class="site-header">
   <div class="wrap">
     <a class="brand" href="index.html">
-      <img src="assets/img/icon.webp" alt="" width="28" height="28">
-      <span>Distributor Mobile SR</span>
+      <span class="mark"><img src="assets/img/icon.webp" alt="" width="28" height="28"></span>
+      Distributor Mobile SR
     </a>
     <nav class="header-nav">
-      <a class="nav-link section-link" href="#features">
-        <span data-lang-block="uk" lang="uk">Можливості</span>
-        <span data-lang-block="ru" lang="ru" hidden>Возможности</span>
-        <span data-lang-block="en" lang="en" hidden>Features</span>
-      </a>
-      <a class="nav-link section-link" href="#location">
-        <span data-lang-block="uk" lang="uk">Трек і геолокація</span>
-        <span data-lang-block="ru" lang="ru" hidden>Трек и геолокация</span>
-        <span data-lang-block="en" lang="en" hidden>Route tracking</span>
-      </a>
-      <a class="nav-link section-link" href="#screens">
-        <span data-lang-block="uk" lang="uk">Скріншоти</span>
-        <span data-lang-block="ru" lang="ru" hidden>Скриншоты</span>
-        <span data-lang-block="en" lang="en" hidden>Screenshots</span>
+      <a class="nav-link" href="guide.html">
+        <span data-lang-block="uk" lang="uk">Посібник</span>
+        <span data-lang-block="ru" lang="ru" hidden>Руководство</span>
+        <span data-lang-block="en" lang="en" hidden>User Guide</span>
       </a>
       <a class="nav-link" href="privacy.html">
         <span data-lang-block="uk" lang="uk">Політика конфіденційності</span>
         <span data-lang-block="ru" lang="ru" hidden>Политика конфиденциальности</span>
         <span data-lang-block="en" lang="en" hidden>Privacy Policy</span>
       </a>
+      <div class="lang-switch" role="group" aria-label="Мова / Язык / Language" hidden>
+        <button class="lang-btn" type="button" data-set-lang="en" aria-pressed="false">EN</button>
+        <button class="lang-btn" type="button" data-set-lang="ru" aria-pressed="false">RU</button>
+        <button class="lang-btn active" type="button" data-set-lang="uk" aria-pressed="true">UA</button>
+      </div>
     </nav>
-    <div class="lang-switch" role="group" aria-label="Мова / Язык / Language" hidden>
-      <button class="lang-btn active" type="button" data-set-lang="uk" aria-pressed="true">UA</button>
-      <button class="lang-btn" type="button" data-set-lang="ru" aria-pressed="false">RU</button>
-      <button class="lang-btn" type="button" data-set-lang="en" aria-pressed="false">EN</button>
-    </div>
   </div>
 </header>
 
-<main>
-
 <section class="hero">
   <div class="wrap hero-inner">
+    <div class="hero-icon"><img src="assets/img/icon.webp" alt="Distributor Mobile SR"></div>
     <div>
-      <p class="eyebrow" data-lang-block="uk" lang="uk">Для торгових агентів</p>
-      <p class="eyebrow" data-lang-block="ru" lang="ru" hidden>Для торговых агентов</p>
-      <p class="eyebrow" data-lang-block="en" lang="en" hidden>For sales representatives</p>
+      <span class="eyebrow" data-lang-block="uk" lang="uk">Корпоративний застосунок</span>
+      <span class="eyebrow" data-lang-block="ru" lang="ru" hidden>Корпоративное приложение</span>
+      <span class="eyebrow" data-lang-block="en" lang="en" hidden>Corporate field app</span>
+
       <h1>Distributor Mobile SR</h1>
-      <p class="subtitle" data-lang-block="uk" lang="uk">Робоче місце торгового агента: маршрут, замовлення, повернення, борги та звіти</p>
-      <p class="subtitle" data-lang-block="ru" lang="ru" hidden>Рабочее место торгового агента: маршрут, заказы, возвраты, долги и отчёты</p>
-      <p class="subtitle" data-lang-block="en" lang="en" hidden>Sales rep workspace: daily route, orders, returns, customer debts and reports</p>
-    </div>
-    <div>
-      <img class="feature" src="assets/img/feature-uk.webp" width="1024" height="500" alt="Distributor Mobile SR" data-lang-block="uk">
-      <img class="feature" src="assets/img/feature-ru.webp" width="1024" height="500" alt="Distributor Mobile SR" data-lang-block="ru" hidden>
-      <img class="feature" src="assets/img/feature-en.webp" width="1024" height="500" alt="Distributor Mobile SR" data-lang-block="en" hidden>
+
+      <p class="subtitle" data-lang-block="uk" lang="uk">Робоче місце торгового агента: маршрут, замовлення, повернення, борги та звіти.</p>
+      <p class="subtitle" data-lang-block="ru" lang="ru" hidden>Рабочее место торгового агента: маршрут, заказы, возвраты, долги и отчёты.</p>
+      <p class="subtitle" data-lang-block="en" lang="en" hidden>Sales rep workspace: daily route, orders, returns, customer debts and reports.</p>
+
+      <div class="meta-row">
+        <span class="pill">Android 9.0+</span>
+        <span class="pill" data-lang-block="uk" lang="uk">Для компаній-дистрибʼюторів</span>
+        <span class="pill" data-lang-block="ru" lang="ru" hidden>Для компаний-дистрибьюторов</span>
+        <span class="pill" data-lang-block="en" lang="en" hidden>For distribution companies</span>
+        <span class="pill">EN · RU · UK</span>
+      </div>
     </div>
   </div>
 </section>
 
-<section>
+<section class="overview">
   <div class="wrap">
-    <h2 data-lang-block="uk" lang="uk">Що це</h2>
-    <h2 data-lang-block="ru" lang="ru" hidden>Что это</h2>
-    <h2 data-lang-block="en" lang="en" hidden>What it is</h2>
-    <p class="prose" data-lang-block="uk" lang="uk">Distributor Mobile SR — застосунок для торгових агентів компаній-дистрибʼюторів. Він працює разом із сервером вашої компанії: без доступу до нього та зареєстрованого пристрою користуватися застосунком не вийде.</p>
-    <p class="prose" data-lang-block="ru" lang="ru" hidden>Distributor Mobile SR — приложение для торговых агентов компаний-дистрибьюторов. Оно работает вместе с сервером вашей компании: без доступа к нему и зарегистрированного устройства пользоваться приложением не получится.</p>
-    <p class="prose" data-lang-block="en" lang="en" hidden>Distributor Mobile SR is an app for sales representatives of distribution companies. It works with your company's server: you need access to that server and a registered device to use it.</p>
+    <h2 class="section-title" data-lang-block="uk" lang="uk">Що це</h2>
+    <h2 class="section-title" data-lang-block="ru" lang="ru" hidden>Что это</h2>
+    <h2 class="section-title" data-lang-block="en" lang="en" hidden>What it is</h2>
+
+    <p data-lang-block="uk" lang="uk"><strong>Distributor Mobile SR</strong> — застосунок для торгових агентів компаній-дистрибʼюторів. Він працює разом із сервером вашої компанії: без доступу до нього та зареєстрованого пристрою користуватися застосунком не вийде.</p>
+    <p data-lang-block="ru" lang="ru" hidden><strong>Distributor Mobile SR</strong> — приложение для торговых агентов компаний-дистрибьюторов. Оно работает вместе с сервером вашей компании: без доступа к нему и зарегистрированного устройства пользоваться приложением не получится.</p>
+    <p data-lang-block="en" lang="en" hidden><strong>Distributor Mobile SR</strong> is an app for sales representatives of distribution companies. It works with your company's server: you need access to that server and a registered device to use it.</p>
   </div>
 </section>
 
-<section class="alt" id="features">
+<section class="alt">
   <div class="wrap">
-    <h2 data-lang-block="uk" lang="uk">Можливості</h2>
-    <h2 data-lang-block="ru" lang="ru" hidden>Возможности</h2>
-    <h2 data-lang-block="en" lang="en" hidden>Features</h2>
-    <p class="prose" data-lang-block="uk" lang="uk">Є темна тема та підказки по екранах.</p>
-    <p class="prose" data-lang-block="ru" lang="ru" hidden>Есть тёмная тема и подсказки по экранам.</p>
-    <p class="prose" data-lang-block="en" lang="en" hidden>Dark theme and on-screen tips are included. The interface is available in Ukrainian, Russian and English.</p>
+    <h2 class="section-title" data-lang-block="uk" lang="uk">Можливості</h2>
+    <h2 class="section-title" data-lang-block="ru" lang="ru" hidden>Возможности</h2>
+    <h2 class="section-title" data-lang-block="en" lang="en" hidden>Features</h2>
+
+    <p class="section-lede" data-lang-block="uk" lang="uk">Три розділи: маршрут, візити та трек; документи; звіти, дані та налаштування.</p>
+    <p class="section-lede" data-lang-block="ru" lang="ru" hidden>Три раздела: маршрут, визиты и трек; документы; отчёты, данные и настройки.</p>
+    <p class="section-lede" data-lang-block="en" lang="en" hidden>Three areas: route, visits and tracking; documents; reports, data and settings.</p>
+
     <div class="card-grid">
+
       <div class="card">
-        <h3 data-lang-block="uk" lang="uk">Маршрут і візити</h3>
-        <h3 data-lang-block="ru" lang="ru" hidden>Маршрут и визиты</h3>
-        <h3 data-lang-block="en" lang="en" hidden>Route and visits</h3>
-        <ul data-lang-block="uk" lang="uk">
-          <li>Точки маршруту на обраний день з адресами та кодами</li>
-          <li>Реєстрація на торговій точці</li>
-          <li>Умови роботи, показники та борг по клієнту</li>
-        </ul>
-        <ul data-lang-block="ru" lang="ru" hidden>
-          <li>Точки маршрута на выбранный день с адресами и кодами</li>
-          <li>Регистрация на торговой точке</li>
-          <li>Условия работы, показатели и долг по клиенту</li>
-        </ul>
-        <ul data-lang-block="en" lang="en" hidden>
-          <li>Outlets on the route for the selected day, with addresses and codes</li>
-          <li>Check-in at an outlet</li>
-          <li>Trading terms, indicators and customer debt</li>
+        <div class="card-icon">◎</div>
+        <h3 data-lang-block="uk" lang="uk">Маршрут, візити та трек</h3>
+        <h3 data-lang-block="ru" lang="ru" hidden>Маршрут, визиты и трек</h3>
+        <h3 data-lang-block="en" lang="en" hidden>Route, visits and tracking</h3>
+        <ul>
+          <li data-lang-block="uk" lang="uk">Точки маршруту на обраний день з адресами та кодами</li>
+          <li data-lang-block="ru" lang="ru" hidden>Точки маршрута на выбранный день с адресами и кодами</li>
+          <li data-lang-block="en" lang="en" hidden>Outlets on the route for the selected day, with addresses and codes</li>
+
+          <li data-lang-block="uk" lang="uk">Реєстрація на торговій точці</li>
+          <li data-lang-block="ru" lang="ru" hidden>Регистрация на торговой точке</li>
+          <li data-lang-block="en" lang="en" hidden>Check-in at an outlet</li>
+
+          <li data-lang-block="uk" lang="uk">Умови роботи, показники та борг по клієнту</li>
+          <li data-lang-block="ru" lang="ru" hidden>Условия работы, показатели и долг по клиенту</li>
+          <li data-lang-block="en" lang="en" hidden>Trading terms, indicators and customer debt</li>
+
+          <li data-lang-block="uk" lang="uk">Застосунок записує GPS-координати вашого маршруту, зокрема у фоні та з вимкненим екраном, поки триває запис.</li>
+          <li data-lang-block="ru" lang="ru" hidden>Приложение записывает GPS-координаты вашего маршрута, в том числе в фоне и при выключенном экране, пока идёт запись.</li>
+          <li data-lang-block="en" lang="en" hidden>The app records the GPS coordinates of your route, including in the background and with the screen off, while recording is active.</li>
+
+          <li data-lang-block="uk" lang="uk">Запис починається лише після натискання «Почати запис» і зупиняється за вашою командою або після завершення дозволеного вікна запису.</li>
+          <li data-lang-block="ru" lang="ru" hidden>Запись начинается только по нажатию «Начать запись» и останавливается по вашей команде или по окончании разрешённого окна записи.</li>
+          <li data-lang-block="en" lang="en" hidden>Recording starts only when you tap the start button and stops when you stop it or when the allowed recording window ends.</li>
+
+          <li data-lang-block="uk" lang="uk">Записаний маршрут вивантажується на сервер компанії.</li>
+          <li data-lang-block="ru" lang="ru" hidden>Записанный маршрут выгружается на сервер компании.</li>
+          <li data-lang-block="en" lang="en" hidden>The recorded route is uploaded to your company's server.</li>
         </ul>
       </div>
+
       <div class="card">
+        <div class="card-icon">▤</div>
         <h3 data-lang-block="uk" lang="uk">Документи</h3>
         <h3 data-lang-block="ru" lang="ru" hidden>Документы</h3>
         <h3 data-lang-block="en" lang="en" hidden>Documents</h3>
-        <ul data-lang-block="uk" lang="uk">
-          <li>Замовлення з прайсом: залишки, товар у дорозі, ціни та акції</li>
-          <li>Повернення, акції-подарунки, таксування</li>
-          <li>Чернетки зберігаються на пристрої, надсилання — коли є звʼязок</li>
-          <li>Журнал документів зі статусами, PDF замовлення</li>
-        </ul>
-        <ul data-lang-block="ru" lang="ru" hidden>
-          <li>Заказы с прайсом: остатки, товар в пути, цены и акции</li>
-          <li>Возвраты, акции-подарки, таксировка</li>
-          <li>Черновики хранятся на устройстве, отправка — когда есть связь</li>
-          <li>Журнал документов со статусами, PDF заказа</li>
-        </ul>
-        <ul data-lang-block="en" lang="en" hidden>
-          <li>Orders with a price list: stock, goods in transit, prices and promotions</li>
-          <li>Returns, promo gifts and cash counts</li>
-          <li>Drafts are stored on the device and sent when you are connected</li>
-          <li>Document journal with statuses, order PDF</li>
+        <ul>
+          <li data-lang-block="uk" lang="uk">Замовлення з прайсом: залишки, товар у дорозі, ціни та акції</li>
+          <li data-lang-block="ru" lang="ru" hidden>Заказы с прайсом: остатки, товар в пути, цены и акции</li>
+          <li data-lang-block="en" lang="en" hidden>Orders with a price list: stock, goods in transit, prices and promotions</li>
+
+          <li data-lang-block="uk" lang="uk">Повернення, акції-подарунки, таксування</li>
+          <li data-lang-block="ru" lang="ru" hidden>Возвраты, акции-подарки, таксировка</li>
+          <li data-lang-block="en" lang="en" hidden>Returns, promo gifts and cash counts</li>
+
+          <li data-lang-block="uk" lang="uk">Чернетки зберігаються на пристрої, надсилання — коли є звʼязок</li>
+          <li data-lang-block="ru" lang="ru" hidden>Черновики хранятся на устройстве, отправка — когда есть связь</li>
+          <li data-lang-block="en" lang="en" hidden>Drafts are stored on the device and sent when you are connected</li>
+
+          <li data-lang-block="uk" lang="uk">Журнал документів зі статусами</li>
+          <li data-lang-block="ru" lang="ru" hidden>Журнал документов со статусами</li>
+          <li data-lang-block="en" lang="en" hidden>Document journal with statuses</li>
+
+          <li data-lang-block="uk" lang="uk">PDF замовлення</li>
+          <li data-lang-block="ru" lang="ru" hidden>PDF заказа</li>
+          <li data-lang-block="en" lang="en" hidden>Order PDF</li>
         </ul>
       </div>
+
       <div class="card">
-        <h3 data-lang-block="uk" lang="uk">Звіти</h3>
-        <h3 data-lang-block="ru" lang="ru" hidden>Отчёты</h3>
-        <h3 data-lang-block="en" lang="en" hidden>Reports</h3>
-        <ul data-lang-block="uk" lang="uk">
-          <li>Продажі та заборгованість</li>
-          <li>Історія продажів точки з можливістю додати товар до замовлення</li>
-        </ul>
-        <ul data-lang-block="ru" lang="ru" hidden>
-          <li>Продажи и задолженность</li>
-          <li>История продаж точки с возможностью добавить товар в заказ</li>
-        </ul>
-        <ul data-lang-block="en" lang="en" hidden>
-          <li>Sales and outstanding debt</li>
-          <li>Outlet sales history, with items you can add to an order</li>
+        <div class="card-icon">⚙</div>
+        <h3 data-lang-block="uk" lang="uk">Звіти, дані та налаштування</h3>
+        <h3 data-lang-block="ru" lang="ru" hidden>Отчёты, данные и настройки</h3>
+        <h3 data-lang-block="en" lang="en" hidden>Reports, data and settings</h3>
+        <ul>
+          <li data-lang-block="uk" lang="uk">Продажі та заборгованість</li>
+          <li data-lang-block="ru" lang="ru" hidden>Продажи и задолженность</li>
+          <li data-lang-block="en" lang="en" hidden>Sales and outstanding debt</li>
+
+          <li data-lang-block="uk" lang="uk">Історія продажів точки з можливістю додати товар до замовлення</li>
+          <li data-lang-block="ru" lang="ru" hidden>История продаж точки с возможностью добавить товар в заказ</li>
+          <li data-lang-block="en" lang="en" hidden>Outlet sales history, with items you can add to an order</li>
+
+          <li data-lang-block="uk" lang="uk">Довідники зберігаються на пристрої та синхронізуються вручну або за розкладом</li>
+          <li data-lang-block="ru" lang="ru" hidden>Справочники хранятся на устройстве и синхронизируются вручную или по расписанию</li>
+          <li data-lang-block="en" lang="en" hidden>Reference data is stored on the device and synced manually or on a schedule</li>
+
+          <li data-lang-block="uk" lang="uk">Адреса сервера задається в «Налаштуваннях»</li>
+          <li data-lang-block="ru" lang="ru" hidden>Адрес сервера задаётся в «Настройках»</li>
+          <li data-lang-block="en" lang="en" hidden>The server address is set in “Settings”</li>
+
+          <li data-lang-block="uk" lang="uk">Темна тема</li>
+          <li data-lang-block="ru" lang="ru" hidden>Тёмная тема</li>
+          <li data-lang-block="en" lang="en" hidden>Dark theme</li>
+
+          <li data-lang-block="uk" lang="uk">Підказки по екранах</li>
+          <li data-lang-block="ru" lang="ru" hidden>Подсказки по экранам</li>
+          <li data-lang-block="en" lang="en" hidden>On-screen tips</li>
+
+          <li data-lang-block="uk" lang="uk">Інтерфейс українською, російською та англійською мовами</li>
+          <li data-lang-block="ru" lang="ru" hidden>Интерфейс на украинском, русском и английском языках</li>
+          <li data-lang-block="en" lang="en" hidden>Interface in Ukrainian, Russian and English</li>
         </ul>
       </div>
-      <div class="card">
-        <h3 data-lang-block="uk" lang="uk">Дані</h3>
-        <h3 data-lang-block="ru" lang="ru" hidden>Данные</h3>
-        <h3 data-lang-block="en" lang="en" hidden>Data</h3>
-        <ul data-lang-block="uk" lang="uk">
-          <li>Довідники зберігаються на пристрої та синхронізуються вручну або за розкладом</li>
-        </ul>
-        <ul data-lang-block="ru" lang="ru" hidden>
-          <li>Справочники хранятся на устройстве и синхронизируются вручную или по расписанию</li>
-        </ul>
-        <ul data-lang-block="en" lang="en" hidden>
-          <li>Reference data is stored on the device and synced manually or on a schedule</li>
-        </ul>
+
+    </div>
+  </div>
+</section>
+
+<section class="requirements">
+  <div class="wrap">
+    <h2 class="section-title" data-lang-block="uk" lang="uk">Вимоги</h2>
+    <h2 class="section-title" data-lang-block="ru" lang="ru" hidden>Требования</h2>
+    <h2 class="section-title" data-lang-block="en" lang="en" hidden>Requirements</h2>
+
+    <div class="req-grid">
+      <div class="req-item">
+        <div class="label" data-lang-block="uk" lang="uk">Версія ОС</div>
+        <div class="label" data-lang-block="ru" lang="ru" hidden>Версия ОС</div>
+        <div class="label" data-lang-block="en" lang="en" hidden>OS version</div>
+        <p data-lang-block="uk" lang="uk">Android 9.0 (API 28) і новіше.</p>
+        <p data-lang-block="ru" lang="ru" hidden>Android 9.0 (API 28) и новее.</p>
+        <p data-lang-block="en" lang="en" hidden>Android 9.0 (API 28) or newer.</p>
+      </div>
+
+      <div class="req-item">
+        <div class="label" data-lang-block="uk" lang="uk">Дозволи</div>
+        <div class="label" data-lang-block="ru" lang="ru" hidden>Разрешения</div>
+        <div class="label" data-lang-block="en" lang="en" hidden>Permissions</div>
+        <p data-lang-block="uk" lang="uk">Точна/приблизна геолокація, фонова геолокація (Android 10+), сповіщення (Android 13+), камера для QR-коду.</p>
+        <p data-lang-block="ru" lang="ru" hidden>Точная/приблизительная геолокация, фоновая геолокация (Android 10+), уведомления (Android 13+), камера для QR-кода.</p>
+        <p data-lang-block="en" lang="en" hidden>Precise/approximate location, background location (Android 10+), notifications (Android 13+), camera for the QR code.</p>
+      </div>
+
+      <div class="req-item">
+        <div class="label" data-lang-block="uk" lang="uk">Підключення</div>
+        <div class="label" data-lang-block="ru" lang="ru" hidden>Подключение</div>
+        <div class="label" data-lang-block="en" lang="en" hidden>Connectivity</div>
+        <p data-lang-block="uk" lang="uk">Інтернет для синхронізації довідників, надсилання документів і треків. Адреса сервера задається в «Налаштуваннях».</p>
+        <p data-lang-block="ru" lang="ru" hidden>Интернет для синхронизации справочников, отправки документов и треков. Адрес сервера задаётся в «Настройках».</p>
+        <p data-lang-block="en" lang="en" hidden>Internet access to sync reference data and send documents and tracks. The server address is set in “Settings”.</p>
+      </div>
+
+      <div class="req-item">
+        <div class="label" data-lang-block="uk" lang="uk">Доступ</div>
+        <div class="label" data-lang-block="ru" lang="ru" hidden>Доступ</div>
+        <div class="label" data-lang-block="en" lang="en" hidden>Access</div>
+        <p data-lang-block="uk" lang="uk">Потрібні сервер вашої компанії та зареєстрований пристрій.</p>
+        <p data-lang-block="ru" lang="ru" hidden>Нужны сервер вашей компании и зарегистрированное устройство.</p>
+        <p data-lang-block="en" lang="en" hidden>Your company's server and a registered device are required.</p>
       </div>
     </div>
   </div>
 </section>
 
-<section id="location">
+<section class="screens">
   <div class="wrap">
-    <div class="panel">
-      <h2 data-lang-block="uk" lang="uk">Трек маршруту та геолокація</h2>
-      <h2 data-lang-block="ru" lang="ru" hidden>Трек маршрута и геолокация</h2>
-      <h2 data-lang-block="en" lang="en" hidden>Route tracking and location</h2>
-      <p class="prose" data-lang-block="uk" lang="uk">Застосунок записує GPS-координати вашого маршруту, зокрема у фоні та з вимкненим екраном, поки триває запис. Запис починається лише після натискання «Почати запис» і зупиняється за вашою командою або після завершення дозволеного вікна запису. Записаний маршрут вивантажується на сервер компанії.</p>
-      <p class="prose" data-lang-block="ru" lang="ru" hidden>Приложение записывает GPS-координаты вашего маршрута, в том числе в фоне и при выключенном экране, пока идёт запись. Запись начинается только по нажатию «Начать запись» и останавливается по вашей команде или по окончании разрешённого окна записи. Записанный маршрут выгружается на сервер компании.</p>
-      <p class="prose" data-lang-block="en" lang="en" hidden>The app records the GPS coordinates of your route, including in the background and with the screen off, while recording is active. Recording starts only when you tap the start button and stops when you stop it or when the allowed recording window ends. The recorded route is uploaded to your company's server.</p>
-    </div>
-  </div>
-</section>
+    <h2 class="section-title" data-lang-block="uk" lang="uk">Скріншоти</h2>
+    <h2 class="section-title" data-lang-block="ru" lang="ru" hidden>Скриншоты</h2>
+    <h2 class="section-title" data-lang-block="en" lang="en" hidden>Screenshots</h2>
 
-<section class="alt" id="screens">
-  <div class="wrap">
-    <h2 data-lang-block="uk" lang="uk">Скріншоти</h2>
-    <h2 data-lang-block="ru" lang="ru" hidden>Скриншоты</h2>
-    <h2 data-lang-block="en" lang="en" hidden>Screenshots</h2>
-    <div class="shots">
-      <figure>
-        <img src="assets/img/screens/01_route.webp" alt="" width="540" height="960" loading="lazy">
-        <figcaption data-lang-block="uk" lang="uk">Маршрут на день</figcaption>
-        <figcaption data-lang-block="ru" lang="ru" hidden>Маршрут на день</figcaption>
-        <figcaption data-lang-block="en" lang="en" hidden>Daily route</figcaption>
+    <div class="screenshot-row">
+      <figure class="screenshot">
+        <img src="assets/img/screens/01_route.webp" alt="Daily route" loading="lazy" width="540" height="960">
+        <figcaption>
+          <span data-lang-block="uk" lang="uk">Маршрут на день</span>
+          <span data-lang-block="ru" lang="ru" hidden>Маршрут на день</span>
+          <span data-lang-block="en" lang="en" hidden>Daily route</span>
+        </figcaption>
       </figure>
-      <figure>
-        <img src="assets/img/screens/02_point.webp" alt="" width="540" height="960" loading="lazy">
-        <figcaption data-lang-block="uk" lang="uk">Торгова точка</figcaption>
-        <figcaption data-lang-block="ru" lang="ru" hidden>Торговая точка</figcaption>
-        <figcaption data-lang-block="en" lang="en" hidden>Outlet</figcaption>
+      <figure class="screenshot">
+        <img src="assets/img/screens/02_point.webp" alt="Outlet" loading="lazy" width="540" height="960">
+        <figcaption>
+          <span data-lang-block="uk" lang="uk">Торгова точка</span>
+          <span data-lang-block="ru" lang="ru" hidden>Торговая точка</span>
+          <span data-lang-block="en" lang="en" hidden>Outlet</span>
+        </figcaption>
       </figure>
-      <figure>
-        <img src="assets/img/screens/03_actions.webp" alt="" width="540" height="960" loading="lazy">
-        <figcaption data-lang-block="uk" lang="uk">Дії з клієнтом</figcaption>
-        <figcaption data-lang-block="ru" lang="ru" hidden>Действия с клиентом</figcaption>
-        <figcaption data-lang-block="en" lang="en" hidden>Customer actions</figcaption>
+      <figure class="screenshot">
+        <img src="assets/img/screens/06_order.webp" alt="Order" loading="lazy" width="540" height="960">
+        <figcaption>
+          <span data-lang-block="uk" lang="uk">Замовлення</span>
+          <span data-lang-block="ru" lang="ru" hidden>Заказ</span>
+          <span data-lang-block="en" lang="en" hidden>Order</span>
+        </figcaption>
       </figure>
-      <figure>
-        <img src="assets/img/screens/04_price.webp" alt="" width="540" height="960" loading="lazy">
-        <figcaption data-lang-block="uk" lang="uk">Прайс</figcaption>
-        <figcaption data-lang-block="ru" lang="ru" hidden>Прайс</figcaption>
-        <figcaption data-lang-block="en" lang="en" hidden>Price list</figcaption>
-      </figure>
-      <figure>
-        <img src="assets/img/screens/05_qty.webp" alt="" width="540" height="960" loading="lazy">
-        <figcaption data-lang-block="uk" lang="uk">Кількість товару</figcaption>
-        <figcaption data-lang-block="ru" lang="ru" hidden>Количество товара</figcaption>
-        <figcaption data-lang-block="en" lang="en" hidden>Item quantity</figcaption>
-      </figure>
-      <figure>
-        <img src="assets/img/screens/06_order.webp" alt="" width="540" height="960" loading="lazy">
-        <figcaption data-lang-block="uk" lang="uk">Замовлення</figcaption>
-        <figcaption data-lang-block="ru" lang="ru" hidden>Заказ</figcaption>
-        <figcaption data-lang-block="en" lang="en" hidden>Order</figcaption>
-      </figure>
-      <figure>
-        <img src="assets/img/screens/07_journal.webp" alt="" width="540" height="960" loading="lazy">
-        <figcaption data-lang-block="uk" lang="uk">Журнал документів</figcaption>
-        <figcaption data-lang-block="ru" lang="ru" hidden>Журнал документов</figcaption>
-        <figcaption data-lang-block="en" lang="en" hidden>Document journal</figcaption>
-      </figure>
-      <figure>
-        <img src="assets/img/screens/08_reports.webp" alt="" width="540" height="960" loading="lazy">
-        <figcaption data-lang-block="uk" lang="uk">Звіт із продажів</figcaption>
-        <figcaption data-lang-block="ru" lang="ru" hidden>Отчёт по продажам</figcaption>
-        <figcaption data-lang-block="en" lang="en" hidden>Sales report</figcaption>
+      <figure class="screenshot">
+        <img src="assets/img/screens/07_journal.webp" alt="Document journal" loading="lazy" width="540" height="960">
+        <figcaption>
+          <span data-lang-block="uk" lang="uk">Журнал документів</span>
+          <span data-lang-block="ru" lang="ru" hidden>Журнал документов</span>
+          <span data-lang-block="en" lang="en" hidden>Document journal</span>
+        </figcaption>
       </figure>
     </div>
   </div>
 </section>
 
-<section>
+<section class="alt">
   <div class="wrap">
-    <div class="panel notice">
+    <div class="notice">
       <div>
-        <h2 data-lang-block="uk" lang="uk">Дані та конфіденційність</h2>
-        <h2 data-lang-block="ru" lang="ru" hidden>Данные и конфиденциальность</h2>
-        <h2 data-lang-block="en" lang="en" hidden>Data and privacy</h2>
+        <h3 data-lang-block="uk" lang="uk">Дані та конфіденційність</h3>
+        <h3 data-lang-block="ru" lang="ru" hidden>Данные и конфиденциальность</h3>
+        <h3 data-lang-block="en" lang="en" hidden>Data &amp; privacy</h3>
+
         <p data-lang-block="uk" lang="uk">Які дані використовує застосунок, для чого та як вони зберігаються — у політиці конфіденційності.</p>
         <p data-lang-block="ru" lang="ru" hidden>Какие данные использует приложение, зачем и как они хранятся — в политике конфиденциальности.</p>
         <p data-lang-block="en" lang="en" hidden>What data the app uses, why, and how it is stored is described in the privacy policy.</p>
       </div>
       <a class="btn" href="privacy.html">
-        <span data-lang-block="uk" lang="uk">Читати політику</span>
-        <span data-lang-block="ru" lang="ru" hidden>Читать политику</span>
-        <span data-lang-block="en" lang="en" hidden>Read the policy</span>
+        <span data-lang-block="uk" lang="uk">Читати Політику конфіденційності</span>
+        <span data-lang-block="ru" lang="ru" hidden>Читать Политику конфиденциальности</span>
+        <span data-lang-block="en" lang="en" hidden>Read Privacy Policy</span>
       </a>
     </div>
   </div>
 </section>
 
-</main>
-
 <footer class="site-footer">
   <div class="wrap footer-inner">
     <div>
-      <span class="brand">
-      <img src="assets/img/icon.webp" alt="" width="24" height="24">
-      <span>Distributor Mobile SR</span>
-      </span>
-      <p><code>com.upsmile.distributormobile.sr</code></p>
+      <div class="brand">
+        <span class="mark"><img src="assets/img/icon.webp" alt="" width="24" height="24"></span>
+        Distributor Mobile SR
+      </div>
+      <p data-lang-block="uk" lang="uk">Робоче місце торгового агента.</p>
+      <p data-lang-block="ru" lang="ru" hidden>Рабочее место торгового агента.</p>
+      <p data-lang-block="en" lang="en" hidden>Sales rep workspace.</p>
     </div>
-    <div class="footer-links">
+
+    <div class="footer-col">
+      <h4 data-lang-block="uk" lang="uk">Посилання</h4>
+      <h4 data-lang-block="ru" lang="ru" hidden>Ссылки</h4>
+      <h4 data-lang-block="en" lang="en" hidden>Links</h4>
+      <a href="guide.html">
+        <span data-lang-block="uk" lang="uk">Посібник</span>
+        <span data-lang-block="ru" lang="ru" hidden>Руководство</span>
+        <span data-lang-block="en" lang="en" hidden>User Guide</span>
+      </a>
       <a href="privacy.html">
         <span data-lang-block="uk" lang="uk">Політика конфіденційності</span>
         <span data-lang-block="ru" lang="ru" hidden>Политика конфиденциальности</span>
         <span data-lang-block="en" lang="en" hidden>Privacy Policy</span>
       </a>
+    </div>
+
+    <div class="footer-col">
+      <h4 data-lang-block="uk" lang="uk">Контакти</h4>
+      <h4 data-lang-block="ru" lang="ru" hidden>Контакты</h4>
+      <h4 data-lang-block="en" lang="en" hidden>Contact</h4>
       <a href="mailto:d.gordienko@gmail.com">d.gordienko@gmail.com</a>
     </div>
+  </div>
+
+  <div class="wrap copyright">
+    <span>© 2026 Distributor Mobile SR · com.upsmile.distributormobile.sr</span>
   </div>
 </footer>
 

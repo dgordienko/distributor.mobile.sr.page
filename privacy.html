@@ -9,6 +9,9 @@
 <title>Політика конфіденційності — Distributor Mobile SR</title>
 <meta name="description" content="Політика конфіденційності застосунку Distributor Mobile SR (com.upsmile.distributormobile.sr).">
 <link rel="icon" type="image/png" href="assets/img/icon-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/css/style.css">
 <script src="assets/js/lang.js" defer></script>
 </head>
@@ -16,21 +19,38 @@
 
 <header class="site-header">
   <div class="wrap">
-    <a class="brand" href="index.html">Distributor Mobile SR</a>
-    <a class="nav-link back-link" href="index.html">
-      <span data-lang-block="uk" lang="uk">← На головну</span>
-      <span data-lang-block="ru" lang="ru" hidden>← На главную</span>
-      <span data-lang-block="en" lang="en" hidden>← Home</span>
+    <a class="brand" href="index.html">
+      <span class="mark"><img src="assets/img/icon.webp" alt="" width="28" height="28"></span>
+      Distributor Mobile SR
     </a>
-    <div class="lang-switch" role="group" aria-label="Мова / Язык / Language" hidden>
-      <button class="lang-btn active" type="button" data-set-lang="uk" aria-pressed="true">UA</button>
-      <button class="lang-btn" type="button" data-set-lang="ru" aria-pressed="false">RU</button>
-      <button class="lang-btn" type="button" data-set-lang="en" aria-pressed="false">EN</button>
-    </div>
+    <nav class="header-nav">
+      <a class="nav-link" href="guide.html">
+        <span data-lang-block="uk" lang="uk">Посібник</span>
+        <span data-lang-block="ru" lang="ru" hidden>Руководство</span>
+        <span data-lang-block="en" lang="en" hidden>User Guide</span>
+      </a>
+      <a class="nav-link" href="privacy.html">
+        <span data-lang-block="uk" lang="uk">Політика конфіденційності</span>
+        <span data-lang-block="ru" lang="ru" hidden>Политика конфиденциальности</span>
+        <span data-lang-block="en" lang="en" hidden>Privacy Policy</span>
+      </a>
+      <div class="lang-switch" role="group" aria-label="Мова / Язык / Language" hidden>
+        <button class="lang-btn" type="button" data-set-lang="en" aria-pressed="false">EN</button>
+        <button class="lang-btn" type="button" data-set-lang="ru" aria-pressed="false">RU</button>
+        <button class="lang-btn active" type="button" data-set-lang="uk" aria-pressed="true">UA</button>
+      </div>
+    </nav>
   </div>
 </header>
 
-<main class="wrap">
+<section>
+  <div class="wrap policy">
+
+    <a class="back-link" href="index.html">
+      <span data-lang-block="uk" lang="uk">&larr; Назад до Distributor Mobile SR</span>
+      <span data-lang-block="ru" lang="ru" hidden>&larr; Назад к Distributor Mobile SR</span>
+      <span data-lang-block="en" lang="en" hidden>&larr; Back to Distributor Mobile SR</span>
+    </a>
 
 <!-- ================================ UK ================================ -->
 <article data-lang-block="uk" lang="uk">
@@ -42,7 +62,7 @@
 <p>Розробник: Dmytro Gordiienko<br>Контакт із питань конфіденційності: <a href="mailto:d.gordienko@gmail.com">d.gordienko@gmail.com</a></p>
 <p>Адресу сервера користувач вводить сам у «Налаштуваннях» (у збірці з Google Play адресу за замовчуванням не задано). Дані надсилаються на сервер цієї компанії. Компанія, якій належить сервер, відповідає за обробку та зберігання даних на ньому. З'єднання із сервером — лише по HTTPS.</p>
 
-<section class="location">
+<div class="location">
 <h2>2. Дані про місцезнаходження</h2>
 <p class="lead">Distributor Mobile SR збирає дані про місцезнаходження для запису маршруту, зокрема у фоновому режимі: коли застосунок згорнутий, не використовується або екран вимкнений, поки триває запис.</p>
 
@@ -76,7 +96,7 @@
 
 <h3>Ваш вибір</h3>
 <p>Місцезнаходження не використовується для реклами. Ви можете не надавати дозвіл або відкликати його в налаштуваннях Android. Тоді запис маршруту, реєстрація та уточнення позиції не працюють, а інші функції залишаються доступними.</p>
-</section>
+</div>
 
 <h2>3. Інші дані</h2>
 <h3>Ідентифікатори пристрою</h3>
@@ -191,7 +211,7 @@
 <p>Разработчик: Dmytro Gordiienko<br>Контакт по вопросам конфиденциальности: <a href="mailto:d.gordienko@gmail.com">d.gordienko@gmail.com</a></p>
 <p>Адрес сервера пользователь вводит сам в «Настройках» (в сборке из Google Play адрес по умолчанию не задан). Данные отправляются на сервер этой компании. Компания, которой принадлежит сервер, отвечает за обработку и хранение данных на нём. Соединение с сервером — только по HTTPS.</p>
 
-<section class="location">
+<div class="location">
 <h2>2. Данные о местоположении</h2>
 <p class="lead">Distributor Mobile SR собирает данные о местоположении для записи маршрута, в том числе в фоновом режиме: когда приложение свёрнуто, не используется или экран выключен, пока идёт запись.</p>
 
@@ -225,7 +245,7 @@
 
 <h3>Ваш выбор</h3>
 <p>Местоположение не используется для рекламы. Вы можете не давать разрешение или отозвать его в настройках Android. Тогда запись маршрута, регистрация и уточнение позиции не работают, а остальные функции остаются доступными.</p>
-</section>
+</div>
 
 <h2>3. Другие данные</h2>
 <h3>Идентификаторы устройства</h3>
@@ -340,7 +360,7 @@
 <p>Developer: Dmytro Gordiienko<br>Privacy contact: <a href="mailto:d.gordienko@gmail.com">d.gordienko@gmail.com</a></p>
 <p>The user enters the server address in “Settings” (the Google Play build has no default address). Data is sent to that company's server. The company that owns the server is responsible for processing and storing the data on it. The connection to the server uses HTTPS only.</p>
 
-<section class="location">
+<div class="location">
 <h2>2. Location data</h2>
 <p class="lead">Distributor Mobile SR collects location data to record routes, including in the background: when the app is minimised, not in use, or the screen is off, for as long as recording is in progress.</p>
 
@@ -374,7 +394,7 @@
 
 <h3>Your choice</h3>
 <p>Location is not used for advertising. You can decline the permission or revoke it in Android settings. Route recording, check-in and position refinement then do not work, while other features remain available.</p>
-</section>
+</div>
 
 <h2>3. Other data</h2>
 <h3>Device identifiers</h3>
@@ -479,16 +499,47 @@
 <p>An updated version of this policy is published on this page with a new revision date.</p>
 </article>
 
-</main>
+  </div>
+</section>
 
 <footer class="site-footer">
-  <div class="wrap">
-    <p>Distributor Mobile SR · <code>com.upsmile.distributormobile.sr</code></p>
-    <p><a href="index.html">
-      <span data-lang-block="uk" lang="uk">← На головну</span>
-      <span data-lang-block="ru" lang="ru" hidden>← На главную</span>
-      <span data-lang-block="en" lang="en" hidden>← Home</span>
-    </a></p>
+  <div class="wrap footer-inner">
+    <div>
+      <div class="brand">
+        <span class="mark"><img src="assets/img/icon.webp" alt="" width="24" height="24"></span>
+        Distributor Mobile SR
+      </div>
+      <p data-lang-block="uk" lang="uk">Робоче місце торгового агента.</p>
+      <p data-lang-block="ru" lang="ru" hidden>Рабочее место торгового агента.</p>
+      <p data-lang-block="en" lang="en" hidden>Sales rep workspace.</p>
+    </div>
+
+    <div class="footer-col">
+      <h4 data-lang-block="uk" lang="uk">Посилання</h4>
+      <h4 data-lang-block="ru" lang="ru" hidden>Ссылки</h4>
+      <h4 data-lang-block="en" lang="en" hidden>Links</h4>
+      <a href="guide.html">
+        <span data-lang-block="uk" lang="uk">Посібник</span>
+        <span data-lang-block="ru" lang="ru" hidden>Руководство</span>
+        <span data-lang-block="en" lang="en" hidden>User Guide</span>
+      </a>
+      <a href="privacy.html">
+        <span data-lang-block="uk" lang="uk">Політика конфіденційності</span>
+        <span data-lang-block="ru" lang="ru" hidden>Политика конфиденциальности</span>
+        <span data-lang-block="en" lang="en" hidden>Privacy Policy</span>
+      </a>
+    </div>
+
+    <div class="footer-col">
+      <h4 data-lang-block="uk" lang="uk">Контакти</h4>
+      <h4 data-lang-block="ru" lang="ru" hidden>Контакты</h4>
+      <h4 data-lang-block="en" lang="en" hidden>Contact</h4>
+      <a href="mailto:d.gordienko@gmail.com">d.gordienko@gmail.com</a>
+    </div>
+  </div>
+
+  <div class="wrap copyright">
+    <span>© 2026 Distributor Mobile SR · com.upsmile.distributormobile.sr</span>
   </div>
 </footer>
 

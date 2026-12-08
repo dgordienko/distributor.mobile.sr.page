@@ -18,8 +18,8 @@
     var title = document.documentElement.getAttribute('data-title-' + lang);
     if (title) document.title = title;
 
-    // Carry the language over to the other page of the site.
-    var links = document.querySelectorAll('a[href^="index.html"], a[href^="privacy.html"]');
+    // Carry the language over to the other pages of the site.
+    var links = document.querySelectorAll('a[href^="index.html"], a[href^="guide.html"], a[href^="privacy.html"]');
     for (var k = 0; k < links.length; k++) {
       links[k].setAttribute('href', links[k].getAttribute('href').split('?')[0] + '?lang=' + lang);
     }
