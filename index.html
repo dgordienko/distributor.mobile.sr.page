@@ -73,7 +73,7 @@
 <h2>3. Інші дані</h2>
 <h3>Ідентифікатори пристрою</h3>
 <ul>
-<li><strong>Рекламний ідентифікатор Google (Android Advertising ID)</strong> використовується як ідентифікатор пристрою, щоб сервер компанії розпізнав зареєстрованого агента. Для реклами він не використовується. Він зберігається на телефоні, передається серверу компанії із запитами та разом зі звітами в Sentry. Замість нього пристрій може використовувати ідентифікатор, відсканований із QR-коду.</li>
+<li><strong>Ідентифікатор пристрою</strong> — це випадковий номер, який застосунок створює та зберігає на телефоні, або номер уже зареєстрованого пристрою (збережений раніше чи перенесений скануванням QR-коду). Під час оновлення застосунку збережений номер не змінюється. Він потрібен, щоб сервер компанії розпізнав зареєстрованого агента: передається серверу компанії із запитами та разом зі звітами в Sentry. Для реклами він не використовується. Рекламний ідентифікатор Android застосунок не отримує.</li>
 <li><strong>Випадковий ідентифікатор (GUID)</strong>, створений застосунком, передається серверу компанії під час вивантаження маршруту.</li>
 </ul>
 
@@ -116,7 +116,7 @@
 <li><strong>Сервер компанії</strong>, адресу якого введено в «Налаштуваннях»: маршрути, реєстрації та уточнення позиції, ідентифікатори, документи й запити.</li>
 <li><strong>Sentry</strong>: діагностичні дані, описані в розділі 3.</li>
 <li><strong>OpenStreetMap</strong>: карта записаного маршруту на телефоні завантажує плитки карти, тому сервери OSM отримують IP-адресу та запитані ділянки карти.</li>
-<li><strong>Google</strong>: сервіси Google Play використовуються для отримання місцезнаходження та рекламного ідентифікатора.</li>
+<li><strong>Google</strong>: сервіси Google Play використовуються для отримання місцезнаходження.</li>
 <li><strong>Отримувачі на вибір користувача</strong>:
   <ul>
   <li>дія «Карта» біля торгової точки відкриває Google Maps або інший картографічний застосунок і передає йому координати, код, назву та адресу торгової точки (не місцезнаходження користувача);</li>
@@ -143,6 +143,7 @@
 <li>Документи (архів) зберігаються на телефоні без автоматичного видалення за строком.</li>
 <li>Довідники можна очистити в застосунку.</li>
 <li>Журнал застосунку зберігається 7 днів і не більше 5 МБ.</li>
+<li>Створений застосунком ідентифікатор пристрою видаляється разом із застосунком або під час очищення його даних.</li>
 <li>Видалення застосунку або очищення його даних в Android видаляє всі локальні дані.</li>
 </ul>
 <h3>На сервері компанії та в Sentry</h3>
@@ -163,7 +164,6 @@
 <li><code>FOREGROUND_SERVICE_LOCATION</code> — доступ цієї служби до місцезнаходження.</li>
 <li><code>POST_NOTIFICATIONS</code> — показ сповіщень, зокрема сповіщення про запис.</li>
 <li><code>CAMERA</code> — сканування QR-коду з ідентифікатором.</li>
-<li><code>AD_ID</code> — отримання рекламного ідентифікатора, який служить ідентифікатором пристрою (не для реклами).</li>
 </ul>
 
 <h2>9. Діти</h2>
@@ -222,7 +222,7 @@
 <h2>3. Другие данные</h2>
 <h3>Идентификаторы устройства</h3>
 <ul>
-<li><strong>Рекламный идентификатор Google (Android Advertising ID)</strong> используется как идентификатор устройства, чтобы сервер компании распознал зарегистрированного агента. Для рекламы он не используется. Он сохраняется на телефоне, передаётся серверу компании с запросами и вместе с отчётами в Sentry. Вместо него устройство может использовать идентификатор, отсканированный из QR-кода.</li>
+<li><strong>Идентификатор устройства</strong> — это случайный номер, который приложение создаёт и хранит на телефоне, либо номер уже зарегистрированного устройства (сохранённый ранее или перенесённый сканированием QR-кода). При обновлении приложения сохранённый номер не меняется. Он нужен, чтобы сервер компании распознал зарегистрированного агента: передаётся серверу компании с запросами и вместе с отчётами в Sentry. Для рекламы он не используется. Рекламный идентификатор Android приложение не получает.</li>
 <li><strong>Случайный идентификатор (GUID)</strong>, созданный приложением, передаётся серверу компании при выгрузке маршрута.</li>
 </ul>
 
@@ -265,7 +265,7 @@
 <li><strong>Сервер компании</strong>, адрес которого введён в «Настройках»: маршруты, регистрации и уточнения позиции, идентификаторы, документы и запросы.</li>
 <li><strong>Sentry</strong>: диагностические данные, описанные в разделе 3.</li>
 <li><strong>OpenStreetMap</strong>: карта записанного маршрута на телефоне загружает плитки карты, поэтому серверы OSM получают IP-адрес и запрошенные участки карты.</li>
-<li><strong>Google</strong>: сервисы Google Play используются для получения местоположения и рекламного идентификатора.</li>
+<li><strong>Google</strong>: сервисы Google Play используются для получения местоположения.</li>
 <li><strong>Получатели по выбору пользователя</strong>:
   <ul>
   <li>действие «Карта» у торговой точки открывает Google Maps или другое картографическое приложение и передаёт ему координаты, код, название и адрес торговой точки (не местоположение пользователя);</li>
@@ -292,6 +292,7 @@
 <li>Документы (архив) хранятся на телефоне без автоматического удаления по сроку.</li>
 <li>Справочники можно очистить в приложении.</li>
 <li>Журнал приложения хранится 7 дней и не больше 5 МБ.</li>
+<li>Созданный приложением идентификатор устройства удаляется вместе с приложением или при очистке его данных.</li>
 <li>Удаление приложения или очистка его данных в Android удаляет все локальные данные.</li>
 </ul>
 <h3>На сервере компании и в Sentry</h3>
@@ -312,7 +313,6 @@
 <li><code>FOREGROUND_SERVICE_LOCATION</code> — доступ этой службы к местоположению.</li>
 <li><code>POST_NOTIFICATIONS</code> — показ уведомлений, в том числе уведомления о записи.</li>
 <li><code>CAMERA</code> — сканирование QR-кода с идентификатором.</li>
-<li><code>AD_ID</code> — получение рекламного идентификатора, который служит идентификатором устройства (не для рекламы).</li>
 </ul>
 
 <h2>9. Дети</h2>
@@ -371,7 +371,7 @@
 <h2>3. Other data</h2>
 <h3>Device identifiers</h3>
 <ul>
-<li>The <strong>Google advertising ID (Android Advertising ID)</strong> is used as a device identifier so that the company server can recognise a registered agent. It is not used for advertising. It is saved on the phone, sent to the company server with requests, and sent to Sentry with reports. Instead of it, the device may use an identifier scanned from a QR code.</li>
+<li>The <strong>device identifier</strong> is a random number that the app creates and stores on the phone, or the number of an already registered device (saved earlier or transferred by scanning a QR code). A saved number does not change when the app is updated. It lets the company server recognise a registered agent: it is sent to the company server with requests, and sent to Sentry with reports. It is not used for advertising. The app does not obtain the Android advertising ID.</li>
 <li>A <strong>random identifier (GUID)</strong> created by the app is sent to the company server when a route is uploaded.</li>
 </ul>
 
@@ -414,7 +414,7 @@
 <li><strong>The company server</strong> whose address is entered in “Settings”: routes, check-ins and position refinements, identifiers, documents and requests.</li>
 <li><strong>Sentry</strong>: the diagnostic data described in section 3.</li>
 <li><strong>OpenStreetMap</strong>: the map of a recorded route on the phone loads map tiles, so OSM servers receive the IP address and the requested map areas.</li>
-<li><strong>Google</strong>: Google Play services are used to obtain location and the advertising ID.</li>
+<li><strong>Google</strong>: Google Play services are used to obtain location.</li>
 <li><strong>Recipients chosen by the user</strong>:
   <ul>
   <li>the “Map” action on a sales outlet opens Google Maps or another map app and passes it the outlet's coordinates, code, name and address (not the user's location);</li>
@@ -441,6 +441,7 @@
 <li>Documents (the archive) are kept on the phone with no automatic time-based deletion.</li>
 <li>Reference data can be cleared in the app.</li>
 <li>The app log is kept for 7 days and is no larger than 5 MB.</li>
+<li>The device identifier created by the app is deleted when the app is uninstalled or its data is cleared.</li>
 <li>Uninstalling the app or clearing its data in Android deletes all local data.</li>
 </ul>
 <h3>On the company server and in Sentry</h3>
@@ -461,7 +462,6 @@
 <li><code>FOREGROUND_SERVICE_LOCATION</code> — location access for that service.</li>
 <li><code>POST_NOTIFICATIONS</code> — showing notifications, including the recording notification.</li>
 <li><code>CAMERA</code> — scanning a QR code containing an identifier.</li>
-<li><code>AD_ID</code> — obtaining the advertising ID, which serves as a device identifier (not for advertising).</li>
 </ul>
 
 <h2>9. Children</h2>
