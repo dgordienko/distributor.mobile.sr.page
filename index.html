@@ -40,7 +40,7 @@
 
 <h3>Початок запису</h3>
 <ul>
-<li>Запис маршруту починається лише після того, як користувач натисне «Почати запис».</li>
+<li>Запис маршруту починається лише після того, як користувач натисне «Почати запис маршруту».</li>
 <li>Перед запитом дозволів застосунок показує власне пояснення.</li>
 <li>Під час запису постійно показується сповіщення.</li>
 <li>Якщо система перезапустила службу запису під час активного запису, запис продовжується.</li>
@@ -189,7 +189,7 @@
 
 <h3>Начало записи</h3>
 <ul>
-<li>Запись маршрута начинается только после того, как пользователь нажмёт «Начать запись».</li>
+<li>Запись маршрута начинается только после того, как пользователь нажмёт «Начать запись маршрута».</li>
 <li>Перед запросом разрешений приложение показывает собственное пояснение.</li>
 <li>Во время записи постоянно показывается уведомление.</li>
 <li>Если система перезапустила службу записи во время активной записи, запись продолжается.</li>
@@ -209,8 +209,8 @@
 
 <h3>Регистрация на торговой точке и уточнение позиции</h3>
 <ul>
-<li><strong>«Реєстрація»</strong> (регистрация на точке). По действию пользователя берётся текущее местоположение; сохраняются код точки, координаты, расстояние до точки, время.</li>
-<li><strong>«Позиція»</strong> (уточнение позиции точки). На телефоне сохраняются координаты, прежние координаты точки, время, имя агента и идентификатор устройства. На сервер отправляются код точки, идентификатор записи, новые координаты, время.</li>
+<li><strong>«Регистрация»</strong> (регистрация на точке). По действию пользователя берётся текущее местоположение; сохраняются код точки, координаты, расстояние до точки, время.</li>
+<li><strong>«Позиция»</strong> (уточнение позиции точки). На телефоне сохраняются координаты, прежние координаты точки, время, имя агента и идентификатор устройства. На сервер отправляются код точки, идентификатор записи, новые координаты, время.</li>
 <li>Регистрации и уточнения отправляются вместе с выгрузкой маршрута.</li>
 <li>Проверка того, что уточнение сделано в пределах Украины, выполняется на самом телефоне.</li>
 </ul>
@@ -338,7 +338,7 @@
 
 <h3>Starting a recording</h3>
 <ul>
-<li>Route recording starts only after the user taps “Start recording”.</li>
+<li>Route recording starts only after the user taps “Start route recording”.</li>
 <li>Before requesting permissions, the app shows its own explanation.</li>
 <li>A notification is shown continuously while recording.</li>
 <li>If the system restarts the recording service during an active recording, the recording continues.</li>
@@ -358,8 +358,8 @@
 
 <h3>Check-in at a sales outlet and position refinement</h3>
 <ul>
-<li><strong>“Реєстрація”</strong> (check-in at an outlet). On the user's action the current location is taken; the outlet code, coordinates, distance to the outlet and time are saved.</li>
-<li><strong>“Позиція”</strong> (refining an outlet's position). The coordinates, the outlet's previous coordinates, time, agent name and device identifier are saved on the phone. The outlet code, record identifier, new coordinates and time are sent to the server.</li>
+<li><strong>“Check-in”</strong> (check-in at an outlet). On the user's action the current location is taken; the outlet code, coordinates, distance to the outlet and time are saved.</li>
+<li><strong>“Position”</strong> (refining an outlet's position). The coordinates, the outlet's previous coordinates, time, agent name and device identifier are saved on the phone. The outlet code, record identifier, new coordinates and time are sent to the server.</li>
 <li>Check-ins and refinements are sent together with the route upload.</li>
 <li>The check that a refinement was made within Ukraine is performed on the phone itself.</li>
 </ul>
@@ -381,7 +381,7 @@
 <h3>Work data</h3>
 <ul>
 <li>Reference data is downloaded from the server: products, prices, warehouses, sales outlets with names, addresses and coordinates, debts, sales history, schedule.</li>
-<li>The user creates documents: orders, returns, “taksirovka” documents, gift promotions (gift promotions may include the recipient's phone number). They are sent to the company server on the user's action; their statuses are requested from the server.</li>
+<li>The user creates documents: orders, returns, cash count documents, gift promotions (gift promotions may include the recipient's phone number). They are sent to the company server on the user's action; their statuses are requested from the server.</li>
 </ul>
 
 <h3>Camera</h3>
@@ -417,7 +417,7 @@
 <li><strong>Google</strong>: Google Play services are used to obtain location and the advertising ID.</li>
 <li><strong>Recipients chosen by the user</strong>:
   <ul>
-  <li>the “Карта” (map) action on a sales outlet opens Google Maps or another map app and passes it the outlet's coordinates, code, name and address (not the user's location);</li>
+  <li>the “Map” action on a sales outlet opens Google Maps or another map app and passes it the outlet's coordinates, code, name and address (not the user's location);</li>
   <li>an order PDF is opened or sent only on the user's action;</li>
   <li>the app log goes to whoever the user selects in the “Share” sheet.</li>
   </ul>
