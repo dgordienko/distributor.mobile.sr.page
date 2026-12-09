@@ -315,6 +315,9 @@ h2.section-title {
 }
 .btn:hover { background: var(--accent-blue-dark); text-decoration: none; }
 
+.btn-play { font-size: 15px; padding: 13px 22px; }
+.btn-icon { flex: none; }
+
 .btn-ghost {
   background: transparent;
   border: 1px solid var(--navy-border);
