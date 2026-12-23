@@ -63,7 +63,11 @@ a:hover { text-decoration: underline; }
   display: flex;
   align-items: center;
   justify-content: space-between;
-  height: 64px;
+  flex-wrap: wrap;
+  gap: 10px;
+  min-height: 64px;
+  padding-top: 12px;
+  padding-bottom: 12px;
 }
 
 .brand {
@@ -459,7 +463,6 @@ figure.screenshot figcaption {
 @media (max-width: 720px) {
   .hero-inner { flex-direction: column; align-items: flex-start; text-align: left; }
   .hero h1 { font-size: 30px; }
-  .site-header .wrap { flex-wrap: wrap; height: auto; padding-top: 12px; padding-bottom: 12px; gap: 10px; }
 }
 
 /* Distributor Mobile SR: additions to the shared series style */
