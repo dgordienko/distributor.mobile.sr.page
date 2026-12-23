@@ -1,29 +1,50 @@
 <!doctype html>
-<html lang="ru">
+<html lang="uk"
+  data-title-uk="Додавання товару в акцію під час створення замовлення — Distributor Mobile SR"
+  data-title-ru="Добавление товара в акцию при создании заказа — Distributor Mobile SR"
+  data-title-en="Adding a product to a promo while creating an order — Distributor Mobile SR">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Добавление товара в акцию при создании заказа — Distributor Mobile SR</title>
-<meta name="description" content="Акция-цена (метка «АЦ»): найти товар, набрать нужное количество и прикрепить акцию.">
+<title>Додавання товару в акцію під час створення замовлення — Distributor Mobile SR</title>
+<meta name="description" content="Акційна ціна (позначка «АЦ»): знайти товар, набрати потрібну кількість і прикріпити акцію.">
 <link rel="icon" type="image/png" href="../assets/img/icon-180.png">
 <link rel="apple-touch-icon" href="../assets/img/icon-180.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../assets/css/style.css">
+<script src="../assets/js/lang.js" defer></script>
 </head>
 <body>
 
 <header class="site-header">
   <div class="wrap">
-    <a class="brand" href="../index.html?lang=ru">
+    <a class="brand" href="../index.html">
       <span class="mark"><img src="../assets/img/icon.webp" alt="" width="28" height="28"></span>
       Distributor Mobile SR
     </a>
     <nav class="header-nav">
-      <a class="nav-link" href="../docs.html">Документация</a>
-      <a class="nav-link" href="../guide.html?lang=ru">Руководство</a>
-      <a class="nav-link" href="../privacy.html?lang=ru">Политика конфиденциальности</a>
+      <a class="nav-link" href="../docs.html">
+        <span data-lang-block="uk" lang="uk">Документація</span>
+        <span data-lang-block="ru" lang="ru" hidden>Документация</span>
+        <span data-lang-block="en" lang="en" hidden>Video lessons</span>
+      </a>
+      <a class="nav-link" href="../guide.html">
+        <span data-lang-block="uk" lang="uk">Посібник</span>
+        <span data-lang-block="ru" lang="ru" hidden>Руководство</span>
+        <span data-lang-block="en" lang="en" hidden>User Guide</span>
+      </a>
+      <a class="nav-link" href="../privacy.html">
+        <span data-lang-block="uk" lang="uk">Політика конфіденційності</span>
+        <span data-lang-block="ru" lang="ru" hidden>Политика конфиденциальности</span>
+        <span data-lang-block="en" lang="en" hidden>Privacy Policy</span>
+      </a>
+      <div class="lang-switch" role="group" aria-label="Мова / Язык / Language" hidden>
+        <button class="lang-btn" type="button" data-set-lang="en" aria-pressed="false">EN</button>
+        <button class="lang-btn" type="button" data-set-lang="ru" aria-pressed="false">RU</button>
+        <button class="lang-btn active" type="button" data-set-lang="uk" aria-pressed="true">UA</button>
+      </div>
     </nav>
   </div>
 </header>
@@ -31,17 +52,67 @@
 <main>
 <section>
   <div class="wrap">
+    <div data-lang-block="uk" lang="uk">
+    <a class="back-link" href="../docs.html">← Усі теми</a>
+    <h1 class="doc-title">Додавання товару в акцію під час створення замовлення</h1>
+    <p class="section-lede">Акційна ціна (позначка «АЦ»): знайти товар, набрати потрібну кількість і прикріпити акцію.</p>
+    </div>
+    <div data-lang-block="ru" lang="ru" hidden>
     <a class="back-link" href="../docs.html">← Все темы</a>
     <h1 class="doc-title">Добавление товара в акцию при создании заказа</h1>
     <p class="section-lede">Акция-цена (метка «АЦ»): найти товар, набрать нужное количество и прикрепить акцию.</p>
+    </div>
+    <div data-lang-block="en" lang="en" hidden>
+    <a class="back-link" href="../docs.html">← All topics</a>
+    <h1 class="doc-title">Adding a product to a promo while creating an order</h1>
+    <p class="section-lede">A promo price (the “PP” tag): find the product, enter the required quantity and attach the promo.</p>
+    </div>
     <div class="doc-layout">
     <div class="doc-video">
       <video controls playsinline preload="metadata" width="720" height="1800" poster="../assets/img/posters/3-akciya.jpg">
         <source src="../assets/video/3-akciya.mp4" type="video/mp4">
-        <a href="../assets/video/3-akciya.mp4">Скачать видео</a>
+        <track kind="subtitles" srclang="uk" label="Українська" src="../assets/video/3-akciya.uk.vtt" default>
+        <track kind="subtitles" srclang="ru" label="Русский" src="../assets/video/3-akciya.ru.vtt">
+        <track kind="subtitles" srclang="en" label="English" src="../assets/video/3-akciya.en.vtt">
+        <a href="../assets/video/3-akciya.mp4">
+          <span data-lang-block="uk" lang="uk">Завантажити відео</span>
+          <span data-lang-block="ru" lang="ru" hidden>Скачать видео</span>
+          <span data-lang-block="en" lang="en" hidden>Download the video</span>
+        </a>
       </video>
     </div>
     <div class="doc-text">
+      <div data-lang-block="uk" lang="uk">
+      <h2 class="section-title">Крок за кроком</h2>
+      <ol class="steps">
+        <li><span class="time">0:06</span> Відкрийте візит у потрібну точку, виберіть контрагента й натисніть «Замовлення».</li>
+        <li><span class="time">0:25</span> У чернетці відкрийте «Прайс» і знайдіть товар пошуком, наприклад за кодом.</li>
+        <li><span class="time">0:42</span> Позначка «АЦ» означає, що на товар діє акційна ціна.</li>
+        <li><span class="time">0:49</span> Натисніть на товар і введіть кількість, якої вимагає акція (у прикладі — 100 штук).</li>
+        <li><span class="time">1:17</span> Двічі натисніть на товар — відкриється список акцій з умовами.</li>
+        <li><span class="time">1:27</span> Позначте потрібну акцію й натисніть «Додати акцію».</li>
+        <li><span class="time">1:48</span> У чернетці прокрутіть нижче до розділу «Акції»: там видно прикріплену акцію. Замовлення збережено чернеткою.</li>
+      </ol>
+      <h2 class="section-title">Часті запитання</h2>
+      <details>
+        <summary>Чим відрізняються «АЦ» й «АП»?</summary>
+        <p>«АЦ» — акційна ціна, «АП» — акція-подарунок. Позначки видно на рядках прайсу.</p>
+      </details>
+      <details>
+        <summary>Як показати лише акційні товари?</summary>
+        <p>У прайсі відкрийте фільтри (кругла кнопка праворуч унизу) й позначте «АЦ» або «АП».</p>
+      </details>
+      <details>
+        <summary>Де переглянути умови акції?</summary>
+        <p>Двічі натисніть на товар із позначкою: відкриється список акцій з умовами.</p>
+      </details>
+      <details>
+        <summary>Чи можна відправити замовлення пізніше?</summary>
+        <p>Так. Замовлення зберігається чернеткою на телефоні, відправте його з візиту або з «Журналу».</p>
+      </details>
+      <div class="doc-next"><a class="btn" href="4-vozvrat-i-podarok.html">Далі: Повернення й подарунок →</a></div>
+      </div>
+      <div data-lang-block="ru" lang="ru" hidden>
       <h2 class="section-title">По шагам</h2>
       <ol class="steps">
         <li><span class="time">0:06</span> Откройте визит в нужную точку, выберите контрагента и нажмите «Заказ».</li>
@@ -70,6 +141,37 @@
         <p>Да. Заказ сохраняется черновиком на телефоне, отправьте его из визита или из «Журнала».</p>
       </details>
       <div class="doc-next"><a class="btn" href="4-vozvrat-i-podarok.html">Дальше: Возврат и подарок →</a></div>
+      </div>
+      <div data-lang-block="en" lang="en" hidden>
+      <h2 class="section-title">Step by step</h2>
+      <ol class="steps">
+        <li><span class="time">0:06</span> Open the visit to the outlet you need, choose a counterparty and tap “Order”.</li>
+        <li><span class="time">0:25</span> In the draft, open the “Price list” and find the product with search, for example by code.</li>
+        <li><span class="time">0:42</span> The “PP” tag means the product has a promo price.</li>
+        <li><span class="time">0:49</span> Tap the product and enter the quantity the promo requires (100 pieces in this example).</li>
+        <li><span class="time">1:17</span> Tap the product twice to open the list of promos with their terms.</li>
+        <li><span class="time">1:27</span> Select the promo you need and tap “Add promo”.</li>
+        <li><span class="time">1:48</span> In the draft, scroll down to the “Promos” section: the attached promo is there. The order is saved as a draft.</li>
+      </ol>
+      <h2 class="section-title">Frequently asked questions</h2>
+      <details>
+        <summary>What is the difference between “PP” and “PG”?</summary>
+        <p>“PP” is a promo price, “PG” is a promo gift. The tags are shown on the price list lines.</p>
+      </details>
+      <details>
+        <summary>How do I show only promo products?</summary>
+        <p>In the price list, open the filters (the round button at the bottom right) and select “PP” or “PG”.</p>
+      </details>
+      <details>
+        <summary>Where can I see the promo terms?</summary>
+        <p>Tap a tagged product twice: the list of promos with their terms opens.</p>
+      </details>
+      <details>
+        <summary>Can I send the order later?</summary>
+        <p>Yes. The order is saved as a draft on the phone; send it from the visit or from the “Journal”.</p>
+      </details>
+      <div class="doc-next"><a class="btn" href="4-vozvrat-i-podarok.html">Next: Return and gift →</a></div>
+      </div>
     </div>
     </div>
   </div>
@@ -83,18 +185,36 @@
         <span class="mark"><img src="../assets/img/icon.webp" alt="" width="24" height="24"></span>
         Distributor Mobile SR
       </div>
-      <p>Рабочее место торгового агента.</p>
+      <p data-lang-block="uk" lang="uk">Робоче місце торгового агента.</p>
+      <p data-lang-block="ru" lang="ru" hidden>Рабочее место торгового агента.</p>
+      <p data-lang-block="en" lang="en" hidden>Sales rep workspace.</p>
     </div>
 
     <div class="footer-col">
-      <h4>Ссылки</h4>
-      <a href="../docs.html">Документация</a>
-      <a href="../guide.html?lang=ru">Руководство</a>
-      <a href="../privacy.html?lang=ru">Политика конфиденциальности</a>
+      <h4 data-lang-block="uk" lang="uk">Посилання</h4>
+      <h4 data-lang-block="ru" lang="ru" hidden>Ссылки</h4>
+      <h4 data-lang-block="en" lang="en" hidden>Links</h4>
+      <a href="../docs.html">
+        <span data-lang-block="uk" lang="uk">Документація</span>
+        <span data-lang-block="ru" lang="ru" hidden>Документация</span>
+        <span data-lang-block="en" lang="en" hidden>Video lessons</span>
+      </a>
+      <a href="../guide.html">
+        <span data-lang-block="uk" lang="uk">Посібник</span>
+        <span data-lang-block="ru" lang="ru" hidden>Руководство</span>
+        <span data-lang-block="en" lang="en" hidden>User Guide</span>
+      </a>
+      <a href="../privacy.html">
+        <span data-lang-block="uk" lang="uk">Політика конфіденційності</span>
+        <span data-lang-block="ru" lang="ru" hidden>Политика конфиденциальности</span>
+        <span data-lang-block="en" lang="en" hidden>Privacy Policy</span>
+      </a>
     </div>
 
     <div class="footer-col">
-      <h4>Контакты</h4>
+      <h4 data-lang-block="uk" lang="uk">Контакти</h4>
+      <h4 data-lang-block="ru" lang="ru" hidden>Контакты</h4>
+      <h4 data-lang-block="en" lang="en" hidden>Contact</h4>
       <a href="mailto:d.gordienko@gmail.com">d.gordienko@gmail.com</a>
     </div>
   </div>

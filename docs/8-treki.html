@@ -1,29 +1,50 @@
 <!doctype html>
-<html lang="ru">
+<html lang="uk"
+  data-title-uk="Треки: запис маршруту, історія й налаштування — Distributor Mobile SR"
+  data-title-ru="Треки: запись маршрута, история и настройки — Distributor Mobile SR"
+  data-title-en="Tracks: route recording, history and settings — Distributor Mobile SR">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Треки: запись маршрута, история и настройки — Distributor Mobile SR</title>
-<meta name="description" content="Запись поездки, выгрузка на сервер, история по дням и настройки записи.">
+<title>Треки: запис маршруту, історія й налаштування — Distributor Mobile SR</title>
+<meta name="description" content="Запис поїздки, вивантаження на сервер, історія за днями й налаштування запису.">
 <link rel="icon" type="image/png" href="../assets/img/icon-180.png">
 <link rel="apple-touch-icon" href="../assets/img/icon-180.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../assets/css/style.css">
+<script src="../assets/js/lang.js" defer></script>
 </head>
 <body>
 
 <header class="site-header">
   <div class="wrap">
-    <a class="brand" href="../index.html?lang=ru">
+    <a class="brand" href="../index.html">
       <span class="mark"><img src="../assets/img/icon.webp" alt="" width="28" height="28"></span>
       Distributor Mobile SR
     </a>
     <nav class="header-nav">
-      <a class="nav-link" href="../docs.html">Документация</a>
-      <a class="nav-link" href="../guide.html?lang=ru">Руководство</a>
-      <a class="nav-link" href="../privacy.html?lang=ru">Политика конфиденциальности</a>
+      <a class="nav-link" href="../docs.html">
+        <span data-lang-block="uk" lang="uk">Документація</span>
+        <span data-lang-block="ru" lang="ru" hidden>Документация</span>
+        <span data-lang-block="en" lang="en" hidden>Video lessons</span>
+      </a>
+      <a class="nav-link" href="../guide.html">
+        <span data-lang-block="uk" lang="uk">Посібник</span>
+        <span data-lang-block="ru" lang="ru" hidden>Руководство</span>
+        <span data-lang-block="en" lang="en" hidden>User Guide</span>
+      </a>
+      <a class="nav-link" href="../privacy.html">
+        <span data-lang-block="uk" lang="uk">Політика конфіденційності</span>
+        <span data-lang-block="ru" lang="ru" hidden>Политика конфиденциальности</span>
+        <span data-lang-block="en" lang="en" hidden>Privacy Policy</span>
+      </a>
+      <div class="lang-switch" role="group" aria-label="Мова / Язык / Language" hidden>
+        <button class="lang-btn" type="button" data-set-lang="en" aria-pressed="false">EN</button>
+        <button class="lang-btn" type="button" data-set-lang="ru" aria-pressed="false">RU</button>
+        <button class="lang-btn active" type="button" data-set-lang="uk" aria-pressed="true">UA</button>
+      </div>
     </nav>
   </div>
 </header>
@@ -31,17 +52,71 @@
 <main>
 <section>
   <div class="wrap">
+    <div data-lang-block="uk" lang="uk">
+    <a class="back-link" href="../docs.html">← Усі теми</a>
+    <h1 class="doc-title">Треки: запис маршруту, історія й налаштування</h1>
+    <p class="section-lede">Запис поїздки, вивантаження на сервер, історія за днями й налаштування запису.</p>
+    </div>
+    <div data-lang-block="ru" lang="ru" hidden>
     <a class="back-link" href="../docs.html">← Все темы</a>
     <h1 class="doc-title">Треки: запись маршрута, история и настройки</h1>
     <p class="section-lede">Запись поездки, выгрузка на сервер, история по дням и настройки записи.</p>
+    </div>
+    <div data-lang-block="en" lang="en" hidden>
+    <a class="back-link" href="../docs.html">← All topics</a>
+    <h1 class="doc-title">Tracks: route recording, history and settings</h1>
+    <p class="section-lede">Recording a trip, uploading it to the server, history by day and recording settings.</p>
+    </div>
     <div class="doc-layout">
     <div class="doc-video">
       <video controls playsinline preload="metadata" width="720" height="1800" poster="../assets/img/posters/8-treki.jpg">
         <source src="../assets/video/8-treki.mp4" type="video/mp4">
-        <a href="../assets/video/8-treki.mp4">Скачать видео</a>
+        <track kind="subtitles" srclang="uk" label="Українська" src="../assets/video/8-treki.uk.vtt" default>
+        <track kind="subtitles" srclang="ru" label="Русский" src="../assets/video/8-treki.ru.vtt">
+        <track kind="subtitles" srclang="en" label="English" src="../assets/video/8-treki.en.vtt">
+        <a href="../assets/video/8-treki.mp4">
+          <span data-lang-block="uk" lang="uk">Завантажити відео</span>
+          <span data-lang-block="ru" lang="ru" hidden>Скачать видео</span>
+          <span data-lang-block="en" lang="en" hidden>Download the video</span>
+        </a>
       </video>
     </div>
     <div class="doc-text">
+      <div data-lang-block="uk" lang="uk">
+      <h2 class="section-title">Крок за кроком</h2>
+      <ol class="steps">
+        <li><span class="time">0:04</span> Натисніть «Трек» унизу й велику кнопку «Почати запис маршруту».</li>
+        <li><span class="time">0:16</span> Триває запис: видно значок і час, що минув. Він продовжується зі згорнутим застосунком і вимкненим екраном.</li>
+        <li><span class="time">0:30</span> Щоб закінчити, натисніть на цей самий значок.</li>
+        <li><span class="time">0:40</span> «Історія» — значок угорі праворуч. «Записи»: дата, тривалість і статус. «Маршрути»: дні й пройдена дистанція.</li>
+        <li><span class="time">1:04</span> Без зв’язку трек залишається на телефоні зі статусом «не вивантажено» й відправиться пізніше. Значок угорі відправляє всі невивантажені.</li>
+        <li><span class="time">1:19</span> Натисніть на трек, щоб побачити початок, кінець і точки. Кошик видаляє трек без відновлення.</li>
+        <li><span class="time">1:46</span> Налаштування запису — на вкладці «Налаштування».</li>
+      </ol>
+      <h2 class="section-title">Часті запитання</h2>
+      <details>
+        <summary>Трек переривається або не пишеться у фоні.</summary>
+        <p>Відкрийте налаштування батареї застосунку й виберіть «Без обмежень».</p>
+      </details>
+      <details>
+        <summary>Чи треба відправляти трек вручну?</summary>
+        <p>Ні, завершені треки вивантажуються самі після зупинки й раз на годину. Значок угорі відправляє все одразу.</p>
+      </details>
+      <details>
+        <summary>Відстань за день 0.</summary>
+        <p>Перевірте, що запис ішов і був сигнал GPS. Якщо не допомагає, у «Налаштуваннях» натисніть «Надіслати журнал» і відправте його керівникові.</p>
+      </details>
+      <details>
+        <summary>Що таке приблизна позиція?</summary>
+        <p>Якщо її ввімкнено в налаштуваннях і GPS немає близько трьох хвилин, точки беруться за мережею. Вони менш точні й не входять у дистанцію.</p>
+      </details>
+      <details>
+        <summary>Застосунок закрився під час запису.</summary>
+        <p>Запис відновиться сам під час наступного запуску або приблизно за 15 хвилин. Вчорашній запис або розпочатий поза дозволеними годинами запустіть знову кнопкою.</p>
+      </details>
+      <div class="doc-next"><a class="btn" href="9-nastroyki.html">Далі: Налаштування →</a></div>
+      </div>
+      <div data-lang-block="ru" lang="ru" hidden>
       <h2 class="section-title">По шагам</h2>
       <ol class="steps">
         <li><span class="time">0:04</span> Нажмите «Трек» внизу и большую кнопку «Начать запись маршрута».</li>
@@ -74,6 +149,41 @@
         <p>Запись поднимется сама при следующем запуске или в течение примерно 15 минут. Вчерашнюю запись или начатую вне разрешённых часов запустите заново кнопкой.</p>
       </details>
       <div class="doc-next"><a class="btn" href="9-nastroyki.html">Дальше: Настройки →</a></div>
+      </div>
+      <div data-lang-block="en" lang="en" hidden>
+      <h2 class="section-title">Step by step</h2>
+      <ol class="steps">
+        <li><span class="time">0:04</span> Tap “Track” at the bottom and then the big “Start route recording” button.</li>
+        <li><span class="time">0:16</span> Recording is on: you see the icon and the elapsed time. It continues with the app minimised and the screen off.</li>
+        <li><span class="time">0:30</span> To finish, tap the same icon.</li>
+        <li><span class="time">0:40</span> “History” is the icon at the top right. “Recordings”: date, duration and status. “Routes”: days and distance covered.</li>
+        <li><span class="time">1:04</span> With no connection, the track stays on the phone as “not uploaded” and is sent later. The icon at the top sends all of them.</li>
+        <li><span class="time">1:19</span> Tap a track to see its start, end and points. The trash icon deletes the track for good.</li>
+        <li><span class="time">1:46</span> Recording settings are on the “Settings” tab.</li>
+      </ol>
+      <h2 class="section-title">Frequently asked questions</h2>
+      <details>
+        <summary>The track breaks off or is not recorded in the background.</summary>
+        <p>Open the app’s battery settings and choose “Unrestricted”.</p>
+      </details>
+      <details>
+        <summary>Do I need to send the track manually?</summary>
+        <p>No, finished tracks upload by themselves after you stop and once an hour. The icon at the top sends everything at once.</p>
+      </details>
+      <details>
+        <summary>The distance for the day is 0.</summary>
+        <p>Check that recording was on and there was a GPS signal. If that does not help, tap “Send log” in “Settings” and send it to your manager.</p>
+      </details>
+      <details>
+        <summary>What is the approximate position?</summary>
+        <p>If it is enabled in the settings and there is no GPS for about three minutes, points are taken from the network. They are less accurate and not counted in the distance.</p>
+      </details>
+      <details>
+        <summary>The app closed during recording.</summary>
+        <p>Recording resumes by itself on the next launch or within about 15 minutes. Restart yesterday’s recording, or one started outside the allowed hours, with the button.</p>
+      </details>
+      <div class="doc-next"><a class="btn" href="9-nastroyki.html">Next: Settings →</a></div>
+      </div>
     </div>
     </div>
   </div>
@@ -87,18 +197,36 @@
         <span class="mark"><img src="../assets/img/icon.webp" alt="" width="24" height="24"></span>
         Distributor Mobile SR
       </div>
-      <p>Рабочее место торгового агента.</p>
+      <p data-lang-block="uk" lang="uk">Робоче місце торгового агента.</p>
+      <p data-lang-block="ru" lang="ru" hidden>Рабочее место торгового агента.</p>
+      <p data-lang-block="en" lang="en" hidden>Sales rep workspace.</p>
     </div>
 
     <div class="footer-col">
-      <h4>Ссылки</h4>
-      <a href="../docs.html">Документация</a>
-      <a href="../guide.html?lang=ru">Руководство</a>
-      <a href="../privacy.html?lang=ru">Политика конфиденциальности</a>
+      <h4 data-lang-block="uk" lang="uk">Посилання</h4>
+      <h4 data-lang-block="ru" lang="ru" hidden>Ссылки</h4>
+      <h4 data-lang-block="en" lang="en" hidden>Links</h4>
+      <a href="../docs.html">
+        <span data-lang-block="uk" lang="uk">Документація</span>
+        <span data-lang-block="ru" lang="ru" hidden>Документация</span>
+        <span data-lang-block="en" lang="en" hidden>Video lessons</span>
+      </a>
+      <a href="../guide.html">
+        <span data-lang-block="uk" lang="uk">Посібник</span>
+        <span data-lang-block="ru" lang="ru" hidden>Руководство</span>
+        <span data-lang-block="en" lang="en" hidden>User Guide</span>
+      </a>
+      <a href="../privacy.html">
+        <span data-lang-block="uk" lang="uk">Політика конфіденційності</span>
+        <span data-lang-block="ru" lang="ru" hidden>Политика конфиденциальности</span>
+        <span data-lang-block="en" lang="en" hidden>Privacy Policy</span>
+      </a>
     </div>
 
     <div class="footer-col">
-      <h4>Контакты</h4>
+      <h4 data-lang-block="uk" lang="uk">Контакти</h4>
+      <h4 data-lang-block="ru" lang="ru" hidden>Контакты</h4>
+      <h4 data-lang-block="en" lang="en" hidden>Contact</h4>
       <a href="mailto:d.gordienko@gmail.com">d.gordienko@gmail.com</a>
     </div>
   </div>

@@ -1,29 +1,50 @@
 <!doctype html>
-<html lang="ru">
+<html lang="uk"
+  data-title-uk="Налаштування застосунку — Distributor Mobile SR"
+  data-title-ru="Настройки приложения — Distributor Mobile SR"
+  data-title-en="App settings — Distributor Mobile SR">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Настройки приложения — Distributor Mobile SR</title>
-<meta name="description" content="Синхронизация, переключатели, запись трека, тема, язык и подсказки по экранам.">
+<title>Налаштування застосунку — Distributor Mobile SR</title>
+<meta name="description" content="Синхронізація, перемикачі, запис треку, тема, мова й підказки по екранах.">
 <link rel="icon" type="image/png" href="../assets/img/icon-180.png">
 <link rel="apple-touch-icon" href="../assets/img/icon-180.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../assets/css/style.css">
+<script src="../assets/js/lang.js" defer></script>
 </head>
 <body>
 
 <header class="site-header">
   <div class="wrap">
-    <a class="brand" href="../index.html?lang=ru">
+    <a class="brand" href="../index.html">
       <span class="mark"><img src="../assets/img/icon.webp" alt="" width="28" height="28"></span>
       Distributor Mobile SR
     </a>
     <nav class="header-nav">
-      <a class="nav-link" href="../docs.html">Документация</a>
-      <a class="nav-link" href="../guide.html?lang=ru">Руководство</a>
-      <a class="nav-link" href="../privacy.html?lang=ru">Политика конфиденциальности</a>
+      <a class="nav-link" href="../docs.html">
+        <span data-lang-block="uk" lang="uk">Документація</span>
+        <span data-lang-block="ru" lang="ru" hidden>Документация</span>
+        <span data-lang-block="en" lang="en" hidden>Video lessons</span>
+      </a>
+      <a class="nav-link" href="../guide.html">
+        <span data-lang-block="uk" lang="uk">Посібник</span>
+        <span data-lang-block="ru" lang="ru" hidden>Руководство</span>
+        <span data-lang-block="en" lang="en" hidden>User Guide</span>
+      </a>
+      <a class="nav-link" href="../privacy.html">
+        <span data-lang-block="uk" lang="uk">Політика конфіденційності</span>
+        <span data-lang-block="ru" lang="ru" hidden>Политика конфиденциальности</span>
+        <span data-lang-block="en" lang="en" hidden>Privacy Policy</span>
+      </a>
+      <div class="lang-switch" role="group" aria-label="Мова / Язык / Language" hidden>
+        <button class="lang-btn" type="button" data-set-lang="en" aria-pressed="false">EN</button>
+        <button class="lang-btn" type="button" data-set-lang="ru" aria-pressed="false">RU</button>
+        <button class="lang-btn active" type="button" data-set-lang="uk" aria-pressed="true">UA</button>
+      </div>
     </nav>
   </div>
 </header>
@@ -31,18 +52,80 @@
 <main>
 <section>
   <div class="wrap">
+    <div data-lang-block="uk" lang="uk">
+    <a class="back-link" href="../docs.html">← Усі теми</a>
+    <h1 class="doc-title">Налаштування застосунку</h1>
+    <p class="section-lede">Синхронізація, перемикачі, запис треку, тема, мова й підказки по екранах.</p>
+    </div>
+    <div data-lang-block="ru" lang="ru" hidden>
     <a class="back-link" href="../docs.html">← Все темы</a>
     <h1 class="doc-title">Настройки приложения</h1>
     <p class="section-lede">Синхронизация, переключатели, запись трека, тема, язык и подсказки по экранам.</p>
+    </div>
+    <div data-lang-block="en" lang="en" hidden>
+    <a class="back-link" href="../docs.html">← All topics</a>
+    <h1 class="doc-title">App settings</h1>
+    <p class="section-lede">Sync, switches, track recording, theme, language and screen hints.</p>
+    </div>
     <div class="doc-layout">
     <div class="doc-video">
       <video controls playsinline preload="metadata" width="720" height="1800" poster="../assets/img/posters/9-nastroyki.jpg">
         <source src="../assets/video/9-nastroyki.mp4" type="video/mp4">
-        <a href="../assets/video/9-nastroyki.mp4">Скачать видео</a>
+        <track kind="subtitles" srclang="uk" label="Українська" src="../assets/video/9-nastroyki.uk.vtt" default>
+        <track kind="subtitles" srclang="ru" label="Русский" src="../assets/video/9-nastroyki.ru.vtt">
+        <track kind="subtitles" srclang="en" label="English" src="../assets/video/9-nastroyki.en.vtt">
+        <a href="../assets/video/9-nastroyki.mp4">
+          <span data-lang-block="uk" lang="uk">Завантажити відео</span>
+          <span data-lang-block="ru" lang="ru" hidden>Скачать видео</span>
+          <span data-lang-block="en" lang="en" hidden>Download the video</span>
+        </a>
       </video>
-      <p class="video-note">Имя агента, QR-код и адрес сервера на видео размыты.</p>
+      <p class="video-note" data-lang-block="uk" lang="uk">Ім’я агента, QR-код і адресу сервера на відео розмито.</p>
+      <p class="video-note" data-lang-block="ru" lang="ru" hidden>Имя агента, QR-код и адрес сервера на видео размыты.</p>
+      <p class="video-note" data-lang-block="en" lang="en" hidden>The agent’s name, QR code and server address are blurred in the video.</p>
     </div>
     <div class="doc-text">
+      <div data-lang-block="uk" lang="uk">
+      <h2 class="section-title">Крок за кроком</h2>
+      <ol class="steps">
+        <li><span class="time">0:00</span> Вкладка «Налаштування»: вгорі агент і QR-код пристрою, нижче — дозволи й фонова робота.</li>
+        <li><span class="time">0:10</span> Адресу сервера й версію API змінюйте лише за вказівкою підтримки.</li>
+        <li><span class="time">0:14</span> «Синхронізація» — час оновлення довідників. Натисніть і потягніть список униз, щоб завантажити свіжі дані.</li>
+        <li><span class="time">0:17</span> «Автосинхронізація» оновлює довідники сама в задані години, інтервал можна вибрати.</li>
+        <li><span class="time">0:43</span> Перемикачі: підтвердження перед відправленням і реєстрацією без GPS, приблизна позиція, підказка про батарею.</li>
+        <li><span class="time">1:27</span> «Пауза перед оновленням статусу» й «Сервер не відповів» — строки для відправлених документів.</li>
+        <li><span class="time">1:48</span> Запис треку: звук сповіщення й дозволені години.</li>
+        <li><span class="time">2:02</span> «Темна тема» та «Мова» (російська, українська, англійська). Зміни зберігаються одразу.</li>
+        <li><span class="time">2:23</span> Підказки по екрану: меню з трьома крапками → «Підказки», далі «Далі» або «Пропустити».</li>
+      </ol>
+      <h2 class="section-title">Часті запитання</h2>
+      <details>
+        <summary>Чи треба натискати «Зберегти»?</summary>
+        <p>Ні, зміни зберігаються одразу.</p>
+      </details>
+      <details>
+        <summary>Як повернути запитання перед відправленням, якщо позначено «Більше не показувати»?</summary>
+        <p>Увімкніть перемикач «Питати перед відправкою документа».</p>
+      </details>
+      <details>
+        <summary>Не бачу «Ігнорувати обмеження за простроченим боргом».</summary>
+        <p>Перемикач видно, лише якщо це дозволяє сервер.</p>
+      </details>
+      <details>
+        <summary>Коли працює автосинхронізація?</summary>
+        <p>У години «Час початку» — «Час закінчення» з вибраним інтервалом. Якщо «Обмежити час запису» вимкнено — цілодобово. Вручну оновити можна завжди.</p>
+      </details>
+      <details>
+        <summary>Щось пішло не так. Як повідомити?</summary>
+        <p>Натисніть «Надіслати журнал» і перешліть файл керівникові або підтримці — краще того ж дня.</p>
+      </details>
+      <details>
+        <summary>Як перейти на новий телефон і не втратити документи?</summary>
+        <p>Зробіть «Експорт даних», на новому телефоні — «Імпорт даних». Треки й реєстрації в копію не входять.</p>
+      </details>
+      <div class="doc-next"><a class="btn" href="../docs.html">Усі теми</a></div>
+      </div>
+      <div data-lang-block="ru" lang="ru" hidden>
       <h2 class="section-title">По шагам</h2>
       <ol class="steps">
         <li><span class="time">0:00</span> Вкладка «Настройки»: вверху агент и QR-код устройства, ниже — разрешения и фоновая работа.</li>
@@ -81,6 +164,47 @@
         <p>Сделайте «Экспорт данных», на новом телефоне — «Импорт данных». Треки и регистрации в копию не входят.</p>
       </details>
       <div class="doc-next"><a class="btn" href="../docs.html">Все темы</a></div>
+      </div>
+      <div data-lang-block="en" lang="en" hidden>
+      <h2 class="section-title">Step by step</h2>
+      <ol class="steps">
+        <li><span class="time">0:00</span> The “Settings” tab: the agent and device QR code at the top, then permissions and background activity.</li>
+        <li><span class="time">0:10</span> Change the server address and API version only if support asks you to.</li>
+        <li><span class="time">0:14</span> “Sync” shows when the reference data was updated. Tap it and pull the list down to load fresh data.</li>
+        <li><span class="time">0:17</span> “Auto sync” updates the reference data by itself at set hours; you can choose the interval.</li>
+        <li><span class="time">0:43</span> Switches: confirmation before sending and before checking in without GPS, approximate position, battery hint.</li>
+        <li><span class="time">1:27</span> “Status update delay” and “Server silence note after” set the timing for sent documents.</li>
+        <li><span class="time">1:48</span> Track recording: notification sound and allowed hours.</li>
+        <li><span class="time">2:02</span> “Dark theme” and “Language” (Russian, Ukrainian, English). Changes are saved at once.</li>
+        <li><span class="time">2:23</span> Screen hints: the three-dot menu → “Hints”, then “Next” or “Skip”.</li>
+      </ol>
+      <h2 class="section-title">Frequently asked questions</h2>
+      <details>
+        <summary>Do I need to tap “Save”?</summary>
+        <p>No, changes are saved at once.</p>
+      </details>
+      <details>
+        <summary>How do I get the question before sending back if I chose “Don’t show again”?</summary>
+        <p>Turn on the “Ask before sending a document” switch.</p>
+      </details>
+      <details>
+        <summary>I cannot see “Ignore the overdue debt restriction”.</summary>
+        <p>The switch is shown only if the server allows it.</p>
+      </details>
+      <details>
+        <summary>When does auto sync run?</summary>
+        <p>Between “Start time” and “End time” at the chosen interval. If “Limit recording hours” is off, around the clock. You can always update manually.</p>
+      </details>
+      <details>
+        <summary>Something went wrong. How do I report it?</summary>
+        <p>Tap “Send log” and forward the file to your manager or support, preferably the same day.</p>
+      </details>
+      <details>
+        <summary>How do I move to a new phone without losing documents?</summary>
+        <p>Use “Export data”, then “Import data” on the new phone. Tracks and check-ins are not included in the copy.</p>
+      </details>
+      <div class="doc-next"><a class="btn" href="../docs.html">All topics</a></div>
+      </div>
     </div>
     </div>
   </div>
@@ -94,18 +218,36 @@
         <span class="mark"><img src="../assets/img/icon.webp" alt="" width="24" height="24"></span>
         Distributor Mobile SR
       </div>
-      <p>Рабочее место торгового агента.</p>
+      <p data-lang-block="uk" lang="uk">Робоче місце торгового агента.</p>
+      <p data-lang-block="ru" lang="ru" hidden>Рабочее место торгового агента.</p>
+      <p data-lang-block="en" lang="en" hidden>Sales rep workspace.</p>
     </div>
 
     <div class="footer-col">
-      <h4>Ссылки</h4>
-      <a href="../docs.html">Документация</a>
-      <a href="../guide.html?lang=ru">Руководство</a>
-      <a href="../privacy.html?lang=ru">Политика конфиденциальности</a>
+      <h4 data-lang-block="uk" lang="uk">Посилання</h4>
+      <h4 data-lang-block="ru" lang="ru" hidden>Ссылки</h4>
+      <h4 data-lang-block="en" lang="en" hidden>Links</h4>
+      <a href="../docs.html">
+        <span data-lang-block="uk" lang="uk">Документація</span>
+        <span data-lang-block="ru" lang="ru" hidden>Документация</span>
+        <span data-lang-block="en" lang="en" hidden>Video lessons</span>
+      </a>
+      <a href="../guide.html">
+        <span data-lang-block="uk" lang="uk">Посібник</span>
+        <span data-lang-block="ru" lang="ru" hidden>Руководство</span>
+        <span data-lang-block="en" lang="en" hidden>User Guide</span>
+      </a>
+      <a href="../privacy.html">
+        <span data-lang-block="uk" lang="uk">Політика конфіденційності</span>
+        <span data-lang-block="ru" lang="ru" hidden>Политика конфиденциальности</span>
+        <span data-lang-block="en" lang="en" hidden>Privacy Policy</span>
+      </a>
     </div>
 
     <div class="footer-col">
-      <h4>Контакты</h4>
+      <h4 data-lang-block="uk" lang="uk">Контакти</h4>
+      <h4 data-lang-block="ru" lang="ru" hidden>Контакты</h4>
+      <h4 data-lang-block="en" lang="en" hidden>Contact</h4>
       <a href="mailto:d.gordienko@gmail.com">d.gordienko@gmail.com</a>
     </div>
   </div>

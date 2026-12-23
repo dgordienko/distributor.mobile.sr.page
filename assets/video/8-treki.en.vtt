@@ -1,0 +1,76 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:03.800 line:0
+The “Track” section: recording your vehicle’s route
+
+00:00:03.800 --> 00:00:09.600 line:0
+Tap “Track” on the bottom bar
+
+00:00:09.600 --> 00:00:16.333 line:0
+To start recording, tap the big button
+
+00:00:16.333 --> 00:00:23.333 line:0
+Recording: a large icon and the elapsed time
+
+00:00:23.333 --> 00:00:30.333 line:0
+Recording continues with the app minimised and the screen off
+
+00:00:30.333 --> 00:00:40.267 line:0
+To finish the route, tap the same icon
+
+00:00:40.267 --> 00:00:46.000 line:0
+Recorded tracks are in “History”: the icon at the top right
+
+00:00:46.000 --> 00:00:50.533 line:0
+The “Recordings” tab: date, duration and upload status
+
+00:00:50.533 --> 00:00:54.733 line:0
+“uploaded” — the track is on the server; upload is automatic
+
+00:00:54.733 --> 00:00:59.733 line:0
+The “Routes” tab — by day, with the distance covered
+
+00:00:59.733 --> 00:01:03.667 line:0
+Tap a day to see the route on the map
+
+00:01:03.667 --> 00:01:10.667 line:0
+With no connection, the track stays on the phone
+
+00:01:10.667 --> 00:01:15.333 line:0
+Status “not uploaded”: the track is sent later, automatically or manually
+
+00:01:15.333 --> 00:01:19.400 line:0
+The icon at the top sends all tracks not uploaded yet
+
+00:01:19.400 --> 00:01:26.800 line:0
+Tap a track that is not uploaded to see the details
+
+00:01:26.800 --> 00:01:32.067 line:0
+Start and end, number of points and the points themselves
+
+00:01:32.067 --> 00:01:37.600 line:0
+In the table: time, coordinates, speed and accuracy
+
+00:01:37.600 --> 00:01:46.000 line:0
+The trash icon deletes the track and its points — no undo
+
+00:01:46.000 --> 00:01:49.533 line:0
+Track settings are on the “Settings” tab
+
+00:01:49.533 --> 00:01:55.333 line:0
+“Approximate network position”: after 3 minutes without GPS, the network is used
+
+00:01:55.333 --> 00:01:59.333 line:0
+Such points are less accurate and not counted in distance
+
+00:01:59.333 --> 00:02:04.533 line:0
+“Battery hint”: for background recording choose “Unrestricted”
+
+00:02:04.533 --> 00:02:08.600 line:0
+“Recording notification sound” is turned on here too
+
+00:02:08.600 --> 00:02:13.400 line:0
+“Limit recording hours”: the track records only within set hours
+
+00:02:13.400 --> 00:02:16.867 line:0
+You can change the start and end time
