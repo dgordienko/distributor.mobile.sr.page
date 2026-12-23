@@ -29,7 +29,9 @@
     // Video captions follow the language of the page.
     var tracks = document.querySelectorAll('video track');
     for (var t = 0; t < tracks.length; t++) {
-      tracks[t].track.mode = tracks[t].srclang === lang ? 'showing' : 'disabled';
+      // `default` follows too, so that automatic track selection agrees with the page language.
+      tracks[t].default = tracks[t].srclang === lang;
+      tracks[t].track.mode = tracks[t].default ? 'showing' : 'disabled';
     }
 
     var blocks = document.querySelectorAll('[data-lang-block]');
