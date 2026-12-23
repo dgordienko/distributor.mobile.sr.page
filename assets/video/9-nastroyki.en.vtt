@@ -1,0 +1,97 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:03.333 line:0
+The “Settings” tab: everything you can set up in the app
+
+00:00:03.333 --> 00:00:06.400 line:0
+At the top: the agent and device QR code (hidden in the video)
+
+00:00:06.400 --> 00:00:09.933 line:0
+App permissions and background activity are in the phone settings
+
+00:00:09.933 --> 00:00:13.533 line:0
+Change the server address and API version only if support asks
+
+00:00:13.533 --> 00:00:16.867 line:0
+“Sync” — the time reference data was last updated
+
+00:00:16.867 --> 00:00:20.467 line:0
+“Auto sync” updates reference data by itself at set hours
+
+00:00:20.467 --> 00:00:29.933 line:0
+You can choose the sync interval
+
+00:00:29.933 --> 00:00:33.533 line:0
+Tap “Sync”: see when each directory was updated
+
+00:00:33.533 --> 00:00:40.733 line:0
+To load fresh data, pull the list down
+
+00:00:40.733 --> 00:00:43.133 line:0
+The date and time of the directories are updated
+
+00:00:43.133 --> 00:00:47.267 line:0
+Switches: tap once to turn off, tap again to turn on
+
+00:00:47.267 --> 00:00:56.400 line:0
+“Ask before sending a document” — a confirmation before sending
+
+00:00:56.400 --> 00:01:00.533 line:0
+“Ignore the overdue debt restriction” shows only if the server allows it
+
+00:01:00.533 --> 00:01:09.533 line:0
+“Ask before checking in without GPS” — a warning when there is no signal
+
+00:01:09.533 --> 00:01:18.867 line:0
+“Approximate network position”: without GPS a less accurate position is used
+
+00:01:18.867 --> 00:01:26.867 line:0
+“Battery hint” — a tip on the “Track” screen
+
+00:01:26.867 --> 00:01:35.800 line:0
+“Status update delay” — when to check the status after sending
+
+00:01:35.800 --> 00:01:47.867 line:0
+“Server silence note after” — when to flag a document with no reply
+
+00:01:47.867 --> 00:01:51.133 line:0
+“Recording notification sound” — a sound while a track records
+
+00:01:51.133 --> 00:01:54.467 line:0
+“Limit recording hours” — the track records only in these hours
+
+00:01:54.467 --> 00:02:02.000 line:0
+You can change the start and end time
+
+00:02:02.000 --> 00:02:08.200 line:0
+“Dark theme”: turn it off and the app becomes light
+
+00:02:08.200 --> 00:02:12.933 line:0
+Turn it back on if you prefer a dark screen
+
+00:02:12.933 --> 00:02:20.467 line:0
+“Language” — Russian, Ukrainian or English
+
+00:02:20.467 --> 00:02:23.467 line:0
+Changes are saved at once; there is no “Save” button
+
+00:02:23.467 --> 00:02:28.333 line:0
+App hints are in the three-dot menu at the top
+
+00:02:28.333 --> 00:02:32.867 line:0
+Choose “Hints”
+
+00:02:32.867 --> 00:02:38.000 line:0
+The hint shows what a button is for. Tap “Next”
+
+00:02:38.000 --> 00:02:41.867 line:0
+Step by step: “Next”
+
+00:02:41.867 --> 00:02:46.467 line:0
+You can close it at any time with “Skip”
+
+00:02:46.467 --> 00:02:49.600 line:0
+The last hint
+
+00:02:49.600 --> 00:02:52.333 line:0
+Done: settings and hints are always at hand

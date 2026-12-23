@@ -1,29 +1,50 @@
 <!doctype html>
-<html lang="ru">
+<html lang="uk"
+  data-title-uk="Звіти: продажі й заборгованість — Distributor Mobile SR"
+  data-title-ru="Отчёты: продажи и задолженность — Distributor Mobile SR"
+  data-title-en="Reports: sales and debt — Distributor Mobile SR">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Отчёты: продажи и задолженность — Distributor Mobile SR</title>
-<meta name="description" content="Ваши продажи и долги по точкам: обновление, поиск и просроченные.">
+<title>Звіти: продажі й заборгованість — Distributor Mobile SR</title>
+<meta name="description" content="Ваші продажі й борги за точками: оновлення, пошук і прострочені.">
 <link rel="icon" type="image/png" href="../assets/img/icon-180.png">
 <link rel="apple-touch-icon" href="../assets/img/icon-180.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../assets/css/style.css">
+<script src="../assets/js/lang.js" defer></script>
 </head>
 <body>
 
 <header class="site-header">
   <div class="wrap">
-    <a class="brand" href="../index.html?lang=ru">
+    <a class="brand" href="../index.html">
       <span class="mark"><img src="../assets/img/icon.webp" alt="" width="28" height="28"></span>
       Distributor Mobile SR
     </a>
     <nav class="header-nav">
-      <a class="nav-link" href="../docs.html">Документация</a>
-      <a class="nav-link" href="../guide.html?lang=ru">Руководство</a>
-      <a class="nav-link" href="../privacy.html?lang=ru">Политика конфиденциальности</a>
+      <a class="nav-link" href="../docs.html">
+        <span data-lang-block="uk" lang="uk">Документація</span>
+        <span data-lang-block="ru" lang="ru" hidden>Документация</span>
+        <span data-lang-block="en" lang="en" hidden>Video lessons</span>
+      </a>
+      <a class="nav-link" href="../guide.html">
+        <span data-lang-block="uk" lang="uk">Посібник</span>
+        <span data-lang-block="ru" lang="ru" hidden>Руководство</span>
+        <span data-lang-block="en" lang="en" hidden>User Guide</span>
+      </a>
+      <a class="nav-link" href="../privacy.html">
+        <span data-lang-block="uk" lang="uk">Політика конфіденційності</span>
+        <span data-lang-block="ru" lang="ru" hidden>Политика конфиденциальности</span>
+        <span data-lang-block="en" lang="en" hidden>Privacy Policy</span>
+      </a>
+      <div class="lang-switch" role="group" aria-label="Мова / Язык / Language" hidden>
+        <button class="lang-btn" type="button" data-set-lang="en" aria-pressed="false">EN</button>
+        <button class="lang-btn" type="button" data-set-lang="ru" aria-pressed="false">RU</button>
+        <button class="lang-btn active" type="button" data-set-lang="uk" aria-pressed="true">UA</button>
+      </div>
     </nav>
   </div>
 </header>
@@ -31,17 +52,67 @@
 <main>
 <section>
   <div class="wrap">
+    <div data-lang-block="uk" lang="uk">
+    <a class="back-link" href="../docs.html">← Усі теми</a>
+    <h1 class="doc-title">Звіти: продажі й заборгованість</h1>
+    <p class="section-lede">Ваші продажі й борги за точками: оновлення, пошук і прострочені.</p>
+    </div>
+    <div data-lang-block="ru" lang="ru" hidden>
     <a class="back-link" href="../docs.html">← Все темы</a>
     <h1 class="doc-title">Отчёты: продажи и задолженность</h1>
     <p class="section-lede">Ваши продажи и долги по точкам: обновление, поиск и просроченные.</p>
+    </div>
+    <div data-lang-block="en" lang="en" hidden>
+    <a class="back-link" href="../docs.html">← All topics</a>
+    <h1 class="doc-title">Reports: sales and debt</h1>
+    <p class="section-lede">Your sales and debts by outlet: refreshing, search and overdue debts.</p>
+    </div>
     <div class="doc-layout">
     <div class="doc-video">
       <video controls playsinline preload="metadata" width="720" height="1800" poster="../assets/img/posters/7-otchety.jpg">
         <source src="../assets/video/7-otchety.mp4" type="video/mp4">
-        <a href="../assets/video/7-otchety.mp4">Скачать видео</a>
+        <track kind="subtitles" srclang="uk" label="Українська" src="../assets/video/7-otchety.uk.vtt" default>
+        <track kind="subtitles" srclang="ru" label="Русский" src="../assets/video/7-otchety.ru.vtt">
+        <track kind="subtitles" srclang="en" label="English" src="../assets/video/7-otchety.en.vtt">
+        <a href="../assets/video/7-otchety.mp4">
+          <span data-lang-block="uk" lang="uk">Завантажити відео</span>
+          <span data-lang-block="ru" lang="ru" hidden>Скачать видео</span>
+          <span data-lang-block="en" lang="en" hidden>Download the video</span>
+        </a>
       </video>
     </div>
     <div class="doc-text">
+      <div data-lang-block="uk" lang="uk">
+      <h2 class="section-title">Крок за кроком</h2>
+      <ol class="steps">
+        <li><span class="time">0:04</span> Натисніть «Звіти» внизу. Вгорі перемикач: «Продажі» та «Заборгованість».</li>
+        <li><span class="time">0:15</span> «Продажі» — показники з одиницею виміру й сумою, над таблицею — час отримання даних.</li>
+        <li><span class="time">0:30</span> Щоб оновити звіт, потягніть список униз.</li>
+        <li><span class="time">0:38</span> «Заборгованість»: загальний борг, прострочена частина й дата оновлення. Борги згруповані за точками, прострочене виділено червоним.</li>
+        <li><span class="time">0:57</span> Натисніть на контрагента, щоб відкрити його накладні: номери, дати, суми й залишки.</li>
+        <li><span class="time">1:06</span> Шукайте за точкою, контрагентом або кодом.</li>
+        <li><span class="time">1:24</span> Кнопка внизу праворуч — фільтри: лише прострочені або непрострочені борги.</li>
+      </ol>
+      <h2 class="section-title">Часті запитання</h2>
+      <details>
+        <summary>Клієнт каже, що вже заплатив, а борг показано.</summary>
+        <p>Дані боргу оновлюються разом із довідниками, а не миттєво. Потягніть список униз. Прийняти оплату в застосунку не можна.</p>
+      </details>
+      <details>
+        <summary>Чому «Залишок» менший за «Суму»?</summary>
+        <p>«Залишок» — неоплачена частина накладної.</p>
+      </details>
+      <details>
+        <summary>Звіт не завантажився.</summary>
+        <p>Потягніть список униз. Якщо пише «Звіт не оновлено» з причиною, перевірте зв’язок. Попередні дані залишаються на екрані й можуть бути застарілими.</p>
+      </details>
+      <details>
+        <summary>Пише «Нічого не знайдено».</summary>
+        <p>Перевірте текст пошуку й скиньте фільтр.</p>
+      </details>
+      <div class="doc-next"><a class="btn" href="8-treki.html">Далі: Треки →</a></div>
+      </div>
+      <div data-lang-block="ru" lang="ru" hidden>
       <h2 class="section-title">По шагам</h2>
       <ol class="steps">
         <li><span class="time">0:04</span> Нажмите «Отчеты» внизу. Вверху переключатель: «Продажи» и «Задолженность».</li>
@@ -70,6 +141,37 @@
         <p>Проверьте текст поиска и сбросьте фильтр.</p>
       </details>
       <div class="doc-next"><a class="btn" href="8-treki.html">Дальше: Треки →</a></div>
+      </div>
+      <div data-lang-block="en" lang="en" hidden>
+      <h2 class="section-title">Step by step</h2>
+      <ol class="steps">
+        <li><span class="time">0:04</span> Tap “Reports” at the bottom. The switch at the top has “Sales” and “Debt”.</li>
+        <li><span class="time">0:15</span> “Sales” lists indicators with unit of measure and amount; the time the data was received is above the table.</li>
+        <li><span class="time">0:30</span> To refresh the report, pull the list down.</li>
+        <li><span class="time">0:38</span> “Debt”: total debt, overdue part and update date. Debts are grouped by outlet, overdue amounts are in red.</li>
+        <li><span class="time">0:57</span> Tap a counterparty to open their invoices: numbers, dates, amounts and balances.</li>
+        <li><span class="time">1:06</span> Search by outlet, counterparty or code.</li>
+        <li><span class="time">1:24</span> The button at the bottom right opens filters: only overdue or not overdue debts.</li>
+      </ol>
+      <h2 class="section-title">Frequently asked questions</h2>
+      <details>
+        <summary>The customer says they have already paid, but the debt is shown.</summary>
+        <p>Debt data updates together with the reference data, not instantly. Pull the list down. Payments cannot be accepted in the app.</p>
+      </details>
+      <details>
+        <summary>Why is “Balance” lower than “Amount”?</summary>
+        <p>“Balance” is the unpaid part of the invoice.</p>
+      </details>
+      <details>
+        <summary>The report did not load.</summary>
+        <p>Pull the list down. If it says “Report not refreshed” with a reason, check the connection. The previous data stays on screen and may be out of date.</p>
+      </details>
+      <details>
+        <summary>It says “Nothing found”.</summary>
+        <p>Check the search text and reset the filter.</p>
+      </details>
+      <div class="doc-next"><a class="btn" href="8-treki.html">Next: Tracks →</a></div>
+      </div>
     </div>
     </div>
   </div>
@@ -83,18 +185,36 @@
         <span class="mark"><img src="../assets/img/icon.webp" alt="" width="24" height="24"></span>
         Distributor Mobile SR
       </div>
-      <p>Рабочее место торгового агента.</p>
+      <p data-lang-block="uk" lang="uk">Робоче місце торгового агента.</p>
+      <p data-lang-block="ru" lang="ru" hidden>Рабочее место торгового агента.</p>
+      <p data-lang-block="en" lang="en" hidden>Sales rep workspace.</p>
     </div>
 
     <div class="footer-col">
-      <h4>Ссылки</h4>
-      <a href="../docs.html">Документация</a>
-      <a href="../guide.html?lang=ru">Руководство</a>
-      <a href="../privacy.html?lang=ru">Политика конфиденциальности</a>
+      <h4 data-lang-block="uk" lang="uk">Посилання</h4>
+      <h4 data-lang-block="ru" lang="ru" hidden>Ссылки</h4>
+      <h4 data-lang-block="en" lang="en" hidden>Links</h4>
+      <a href="../docs.html">
+        <span data-lang-block="uk" lang="uk">Документація</span>
+        <span data-lang-block="ru" lang="ru" hidden>Документация</span>
+        <span data-lang-block="en" lang="en" hidden>Video lessons</span>
+      </a>
+      <a href="../guide.html">
+        <span data-lang-block="uk" lang="uk">Посібник</span>
+        <span data-lang-block="ru" lang="ru" hidden>Руководство</span>
+        <span data-lang-block="en" lang="en" hidden>User Guide</span>
+      </a>
+      <a href="../privacy.html">
+        <span data-lang-block="uk" lang="uk">Політика конфіденційності</span>
+        <span data-lang-block="ru" lang="ru" hidden>Политика конфиденциальности</span>
+        <span data-lang-block="en" lang="en" hidden>Privacy Policy</span>
+      </a>
     </div>
 
     <div class="footer-col">
-      <h4>Контакты</h4>
+      <h4 data-lang-block="uk" lang="uk">Контакти</h4>
+      <h4 data-lang-block="ru" lang="ru" hidden>Контакты</h4>
+      <h4 data-lang-block="en" lang="en" hidden>Contact</h4>
       <a href="mailto:d.gordienko@gmail.com">d.gordienko@gmail.com</a>
     </div>
   </div>

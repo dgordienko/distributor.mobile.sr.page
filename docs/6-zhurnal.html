@@ -1,29 +1,50 @@
 <!doctype html>
-<html lang="ru">
+<html lang="uk"
+  data-title-uk="Журнал: документи, період, пошук і фільтри — Distributor Mobile SR"
+  data-title-ru="Журнал: документы, период, поиск и фильтры — Distributor Mobile SR"
+  data-title-en="Journal: documents, period, search and filters — Distributor Mobile SR">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Журнал: документы, период, поиск и фильтры — Distributor Mobile SR</title>
-<meta name="description" content="Все ваши документы в одном месте: прошлые дни, поиск по клиенту, статусы.">
+<title>Журнал: документи, період, пошук і фільтри — Distributor Mobile SR</title>
+<meta name="description" content="Усі ваші документи в одному місці: минулі дні, пошук за клієнтом, статуси.">
 <link rel="icon" type="image/png" href="../assets/img/icon-180.png">
 <link rel="apple-touch-icon" href="../assets/img/icon-180.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../assets/css/style.css">
+<script src="../assets/js/lang.js" defer></script>
 </head>
 <body>
 
 <header class="site-header">
   <div class="wrap">
-    <a class="brand" href="../index.html?lang=ru">
+    <a class="brand" href="../index.html">
       <span class="mark"><img src="../assets/img/icon.webp" alt="" width="28" height="28"></span>
       Distributor Mobile SR
     </a>
     <nav class="header-nav">
-      <a class="nav-link" href="../docs.html">Документация</a>
-      <a class="nav-link" href="../guide.html?lang=ru">Руководство</a>
-      <a class="nav-link" href="../privacy.html?lang=ru">Политика конфиденциальности</a>
+      <a class="nav-link" href="../docs.html">
+        <span data-lang-block="uk" lang="uk">Документація</span>
+        <span data-lang-block="ru" lang="ru" hidden>Документация</span>
+        <span data-lang-block="en" lang="en" hidden>Video lessons</span>
+      </a>
+      <a class="nav-link" href="../guide.html">
+        <span data-lang-block="uk" lang="uk">Посібник</span>
+        <span data-lang-block="ru" lang="ru" hidden>Руководство</span>
+        <span data-lang-block="en" lang="en" hidden>User Guide</span>
+      </a>
+      <a class="nav-link" href="../privacy.html">
+        <span data-lang-block="uk" lang="uk">Політика конфіденційності</span>
+        <span data-lang-block="ru" lang="ru" hidden>Политика конфиденциальности</span>
+        <span data-lang-block="en" lang="en" hidden>Privacy Policy</span>
+      </a>
+      <div class="lang-switch" role="group" aria-label="Мова / Язык / Language" hidden>
+        <button class="lang-btn" type="button" data-set-lang="en" aria-pressed="false">EN</button>
+        <button class="lang-btn" type="button" data-set-lang="ru" aria-pressed="false">RU</button>
+        <button class="lang-btn active" type="button" data-set-lang="uk" aria-pressed="true">UA</button>
+      </div>
     </nav>
   </div>
 </header>
@@ -31,17 +52,72 @@
 <main>
 <section>
   <div class="wrap">
+    <div data-lang-block="uk" lang="uk">
+    <a class="back-link" href="../docs.html">← Усі теми</a>
+    <h1 class="doc-title">Журнал: документи, період, пошук і фільтри</h1>
+    <p class="section-lede">Усі ваші документи в одному місці: минулі дні, пошук за клієнтом, статуси.</p>
+    </div>
+    <div data-lang-block="ru" lang="ru" hidden>
     <a class="back-link" href="../docs.html">← Все темы</a>
     <h1 class="doc-title">Журнал: документы, период, поиск и фильтры</h1>
     <p class="section-lede">Все ваши документы в одном месте: прошлые дни, поиск по клиенту, статусы.</p>
+    </div>
+    <div data-lang-block="en" lang="en" hidden>
+    <a class="back-link" href="../docs.html">← All topics</a>
+    <h1 class="doc-title">Journal: documents, period, search and filters</h1>
+    <p class="section-lede">All your documents in one place: past days, search by customer, statuses.</p>
+    </div>
     <div class="doc-layout">
     <div class="doc-video">
       <video controls playsinline preload="metadata" width="720" height="1800" poster="../assets/img/posters/6-zhurnal.jpg">
         <source src="../assets/video/6-zhurnal.mp4" type="video/mp4">
-        <a href="../assets/video/6-zhurnal.mp4">Скачать видео</a>
+        <track kind="subtitles" srclang="uk" label="Українська" src="../assets/video/6-zhurnal.uk.vtt" default>
+        <track kind="subtitles" srclang="ru" label="Русский" src="../assets/video/6-zhurnal.ru.vtt">
+        <track kind="subtitles" srclang="en" label="English" src="../assets/video/6-zhurnal.en.vtt">
+        <a href="../assets/video/6-zhurnal.mp4">
+          <span data-lang-block="uk" lang="uk">Завантажити відео</span>
+          <span data-lang-block="ru" lang="ru" hidden>Скачать видео</span>
+          <span data-lang-block="en" lang="en" hidden>Download the video</span>
+        </a>
       </video>
     </div>
     <div class="doc-text">
+      <div data-lang-block="uk" lang="uk">
+      <h2 class="section-title">Крок за кроком</h2>
+      <ol class="steps">
+        <li><span class="time">0:04</span> Натисніть «Журнал» унизу. За замовчуванням показано документи за сьогодні.</li>
+        <li><span class="time">0:14</span> На картці — точка, код УР, дата доставки, сума й статус.</li>
+        <li><span class="time">0:18</span> Натисніть на заголовок розділу, щоб згорнути або розгорнути його. Кнопка вгорі робить це з усіма розділами.</li>
+        <li><span class="time">0:31</span> Минулі дні: натисніть на календар, виберіть перший і останній день та «OK».</li>
+        <li><span class="time">1:00</span> Пошук: натисніть на лупу й введіть, наприклад, код УР клієнта.</li>
+        <li><span class="time">1:20</span> Кнопка внизу праворуч відкриває фільтри за типом документа й статусом. «Скинути» знімає всі.</li>
+        <li><span class="time">1:46</span> Натисніть на картку, щоб відкрити документ: склад і кількість у резерві.</li>
+        <li><span class="time">1:55</span> Натисніть на статус, щоб дізнатися, що він означає.</li>
+      </ol>
+      <h2 class="section-title">Часті запитання</h2>
+      <details>
+        <summary>Що означають статуси?</summary>
+        <p>«Чернетка» — збережено на телефоні, не відправлено. «Відправлено» — пішло на сервер, чекаємо відповіді. «Резерв» — замовлення оброблено. «Прийнято» — документ прийнято. «Відхилено» — не прийнято, дивіться причину.</p>
+      </details>
+      <details>
+        <summary>Не бачу вчорашній документ.</summary>
+        <p>Розширте період календарем і перевірте, чи не ввімкнені фільтри або пошук. Документи згруповані за датою створення, а не відвантаження.</p>
+      </details>
+      <details>
+        <summary>Як повторити минуле замовлення?</summary>
+        <p>Змахніть картку відправленого замовлення вправо й натисніть «Повторити»: відкриється нова чернетка. Повернення й таксування повторити не можна.</p>
+      </details>
+      <details>
+        <summary>Пише «Статуси не оновлено».</summary>
+        <p>Не вдалося запитати сервер: у картці названо причину. Перевірте зв’язок і натисніть «Оновити».</p>
+      </details>
+      <details>
+        <summary>Пише «Виберіть період до 7 робочих днів».</summary>
+        <p>Для надто довгого періоду статуси не запитуються. Виберіть коротший період.</p>
+      </details>
+      <div class="doc-next"><a class="btn" href="7-otchety.html">Далі: Звіти →</a></div>
+      </div>
+      <div data-lang-block="ru" lang="ru" hidden>
       <h2 class="section-title">По шагам</h2>
       <ol class="steps">
         <li><span class="time">0:04</span> Нажмите «Журнал» внизу. По умолчанию показаны документы за сегодня.</li>
@@ -75,6 +151,42 @@
         <p>Статусы не запрашиваются для слишком длинного периода. Выберите период короче.</p>
       </details>
       <div class="doc-next"><a class="btn" href="7-otchety.html">Дальше: Отчёты →</a></div>
+      </div>
+      <div data-lang-block="en" lang="en" hidden>
+      <h2 class="section-title">Step by step</h2>
+      <ol class="steps">
+        <li><span class="time">0:04</span> Tap “Journal” at the bottom. Today’s documents are shown by default.</li>
+        <li><span class="time">0:14</span> A card shows the outlet, terms code, delivery date, total and status.</li>
+        <li><span class="time">0:18</span> Tap a section header to collapse or expand it. The button at the top does this for all sections.</li>
+        <li><span class="time">0:31</span> Past days: tap the calendar, pick the first and last day and tap “OK”.</li>
+        <li><span class="time">1:00</span> Search: tap the magnifying glass and enter, for example, the customer’s terms code.</li>
+        <li><span class="time">1:20</span> The button at the bottom right opens filters by document type and status. “Reset” removes them all.</li>
+        <li><span class="time">1:46</span> Tap a card to open the document: its lines and the reserved quantity.</li>
+        <li><span class="time">1:55</span> Tap the status to find out what it means.</li>
+      </ol>
+      <h2 class="section-title">Frequently asked questions</h2>
+      <details>
+        <summary>What do the statuses mean?</summary>
+        <p>“Draft”: saved on the phone, not sent. “Sent”: gone to the server, waiting for a reply. “Reserved”: the order is processed. “Accepted”: the document is accepted. “Rejected”: not accepted, see the reason.</p>
+      </details>
+      <details>
+        <summary>I cannot see yesterday’s document.</summary>
+        <p>Widen the period with the calendar and check that no filters or search are on. Documents are grouped by creation date, not shipment date.</p>
+      </details>
+      <details>
+        <summary>How do I repeat a past order?</summary>
+        <p>Swipe the card of a sent order to the right and tap “Repeat”: a new draft opens. Returns and cash counts cannot be repeated.</p>
+      </details>
+      <details>
+        <summary>It says “Statuses not updated”.</summary>
+        <p>The server could not be asked: the card names the reason. Check the connection and tap “Update”.</p>
+      </details>
+      <details>
+        <summary>It says “Pick a period of up to 7 working days”.</summary>
+        <p>Statuses are not requested for a period that is too long. Pick a shorter one.</p>
+      </details>
+      <div class="doc-next"><a class="btn" href="7-otchety.html">Next: Reports →</a></div>
+      </div>
     </div>
     </div>
   </div>
@@ -88,18 +200,36 @@
         <span class="mark"><img src="../assets/img/icon.webp" alt="" width="24" height="24"></span>
         Distributor Mobile SR
       </div>
-      <p>Рабочее место торгового агента.</p>
+      <p data-lang-block="uk" lang="uk">Робоче місце торгового агента.</p>
+      <p data-lang-block="ru" lang="ru" hidden>Рабочее место торгового агента.</p>
+      <p data-lang-block="en" lang="en" hidden>Sales rep workspace.</p>
     </div>
 
     <div class="footer-col">
-      <h4>Ссылки</h4>
-      <a href="../docs.html">Документация</a>
-      <a href="../guide.html?lang=ru">Руководство</a>
-      <a href="../privacy.html?lang=ru">Политика конфиденциальности</a>
+      <h4 data-lang-block="uk" lang="uk">Посилання</h4>
+      <h4 data-lang-block="ru" lang="ru" hidden>Ссылки</h4>
+      <h4 data-lang-block="en" lang="en" hidden>Links</h4>
+      <a href="../docs.html">
+        <span data-lang-block="uk" lang="uk">Документація</span>
+        <span data-lang-block="ru" lang="ru" hidden>Документация</span>
+        <span data-lang-block="en" lang="en" hidden>Video lessons</span>
+      </a>
+      <a href="../guide.html">
+        <span data-lang-block="uk" lang="uk">Посібник</span>
+        <span data-lang-block="ru" lang="ru" hidden>Руководство</span>
+        <span data-lang-block="en" lang="en" hidden>User Guide</span>
+      </a>
+      <a href="../privacy.html">
+        <span data-lang-block="uk" lang="uk">Політика конфіденційності</span>
+        <span data-lang-block="ru" lang="ru" hidden>Политика конфиденциальности</span>
+        <span data-lang-block="en" lang="en" hidden>Privacy Policy</span>
+      </a>
     </div>
 
     <div class="footer-col">
-      <h4>Контакты</h4>
+      <h4 data-lang-block="uk" lang="uk">Контакти</h4>
+      <h4 data-lang-block="ru" lang="ru" hidden>Контакты</h4>
+      <h4 data-lang-block="en" lang="en" hidden>Contact</h4>
       <a href="mailto:d.gordienko@gmail.com">d.gordienko@gmail.com</a>
     </div>
   </div>

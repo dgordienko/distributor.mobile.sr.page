@@ -19,9 +19,19 @@
     if (title) document.title = title;
 
     // Carry the language over to the other pages of the site.
-    var links = document.querySelectorAll('a[href^="index.html"], a[href^="guide.html"], a[href^="privacy.html"]');
+    var links = document.querySelectorAll('a[href]');
     for (var k = 0; k < links.length; k++) {
-      links[k].setAttribute('href', links[k].getAttribute('href').split('?')[0] + '?lang=' + lang);
+      // Only links to pages of this site: relative and ending in .html.
+      var parts = /^(?![a-z]+:|\/\/)([^?#]+\.html)(?:\?[^#]*)?(#.*)?$/i.exec(links[k].getAttribute('href'));
+      if (parts) links[k].setAttribute('href', parts[1] + '?lang=' + lang + (parts[2] || ''));
+    }
+
+    // Video captions follow the language of the page.
+    var tracks = document.querySelectorAll('video track');
+    for (var t = 0; t < tracks.length; t++) {
+      // `default` follows too, so that automatic track selection agrees with the page language.
+      tracks[t].default = tracks[t].srclang === lang;
+      tracks[t].track.mode = tracks[t].default ? 'showing' : 'disabled';
     }
 
     var blocks = document.querySelectorAll('[data-lang-block]');

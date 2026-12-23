@@ -1,29 +1,50 @@
 <!doctype html>
-<html lang="ru">
+<html lang="uk"
+  data-title-uk="Маршрут: точки, дії з точкою, борг — Distributor Mobile SR"
+  data-title-ru="Маршрут: точки, действия с точкой, долг — Distributor Mobile SR"
+  data-title-en="Route: outlets, outlet actions, debt — Distributor Mobile SR">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Маршрут: точки, действия с точкой, долг — Distributor Mobile SR</title>
-<meta name="description" content="Список точек на день, регистрация, карта и долг клиента. Как открыть визит в точку.">
+<title>Маршрут: точки, дії з точкою, борг — Distributor Mobile SR</title>
+<meta name="description" content="Список точок на день, реєстрація, карта й борг клієнта. Як відкрити візит у точку.">
 <link rel="icon" type="image/png" href="../assets/img/icon-180.png">
 <link rel="apple-touch-icon" href="../assets/img/icon-180.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../assets/css/style.css">
+<script src="../assets/js/lang.js" defer></script>
 </head>
 <body>
 
 <header class="site-header">
   <div class="wrap">
-    <a class="brand" href="../index.html?lang=ru">
+    <a class="brand" href="../index.html">
       <span class="mark"><img src="../assets/img/icon.webp" alt="" width="28" height="28"></span>
       Distributor Mobile SR
     </a>
     <nav class="header-nav">
-      <a class="nav-link" href="../docs.html">Документация</a>
-      <a class="nav-link" href="../guide.html?lang=ru">Руководство</a>
-      <a class="nav-link" href="../privacy.html?lang=ru">Политика конфиденциальности</a>
+      <a class="nav-link" href="../docs.html">
+        <span data-lang-block="uk" lang="uk">Документація</span>
+        <span data-lang-block="ru" lang="ru" hidden>Документация</span>
+        <span data-lang-block="en" lang="en" hidden>Video lessons</span>
+      </a>
+      <a class="nav-link" href="../guide.html">
+        <span data-lang-block="uk" lang="uk">Посібник</span>
+        <span data-lang-block="ru" lang="ru" hidden>Руководство</span>
+        <span data-lang-block="en" lang="en" hidden>User Guide</span>
+      </a>
+      <a class="nav-link" href="../privacy.html">
+        <span data-lang-block="uk" lang="uk">Політика конфіденційності</span>
+        <span data-lang-block="ru" lang="ru" hidden>Политика конфиденциальности</span>
+        <span data-lang-block="en" lang="en" hidden>Privacy Policy</span>
+      </a>
+      <div class="lang-switch" role="group" aria-label="Мова / Язык / Language" hidden>
+        <button class="lang-btn" type="button" data-set-lang="en" aria-pressed="false">EN</button>
+        <button class="lang-btn" type="button" data-set-lang="ru" aria-pressed="false">RU</button>
+        <button class="lang-btn active" type="button" data-set-lang="uk" aria-pressed="true">UA</button>
+      </div>
     </nav>
   </div>
 </header>
@@ -31,18 +52,74 @@
 <main>
 <section>
   <div class="wrap">
+    <div data-lang-block="uk" lang="uk">
+    <a class="back-link" href="../docs.html">← Усі теми</a>
+    <h1 class="doc-title">Маршрут: точки, дії з точкою, борг</h1>
+    <p class="section-lede">Список точок на день, реєстрація, карта й борг клієнта. Як відкрити візит у точку.</p>
+    </div>
+    <div data-lang-block="ru" lang="ru" hidden>
     <a class="back-link" href="../docs.html">← Все темы</a>
     <h1 class="doc-title">Маршрут: точки, действия с точкой, долг</h1>
     <p class="section-lede">Список точек на день, регистрация, карта и долг клиента. Как открыть визит в точку.</p>
+    </div>
+    <div data-lang-block="en" lang="en" hidden>
+    <a class="back-link" href="../docs.html">← All topics</a>
+    <h1 class="doc-title">Route: outlets, outlet actions, debt</h1>
+    <p class="section-lede">The outlet list for the day, check-in, map and customer debt. How to open a visit to an outlet.</p>
+    </div>
     <div class="doc-layout">
     <div class="doc-video">
       <video controls playsinline preload="metadata" width="720" height="1800" poster="../assets/img/posters/1-marshrut.jpg">
         <source src="../assets/video/1-marshrut.mp4" type="video/mp4">
-        <a href="../assets/video/1-marshrut.mp4">Скачать видео</a>
+        <track kind="subtitles" srclang="uk" label="Українська" src="../assets/video/1-marshrut.uk.vtt" default>
+        <track kind="subtitles" srclang="ru" label="Русский" src="../assets/video/1-marshrut.ru.vtt">
+        <track kind="subtitles" srclang="en" label="English" src="../assets/video/1-marshrut.en.vtt">
+        <a href="../assets/video/1-marshrut.mp4">
+          <span data-lang-block="uk" lang="uk">Завантажити відео</span>
+          <span data-lang-block="ru" lang="ru" hidden>Скачать видео</span>
+          <span data-lang-block="en" lang="en" hidden>Download the video</span>
+        </a>
       </video>
-      <p class="video-note">Карта с расположением точки на видео размыта.</p>
+      <p class="video-note" data-lang-block="uk" lang="uk">Карту з розташуванням точки на відео розмито.</p>
+      <p class="video-note" data-lang-block="ru" lang="ru" hidden>Карта с расположением точки на видео размыта.</p>
+      <p class="video-note" data-lang-block="en" lang="en" hidden>The map with the outlet location is blurred in the video.</p>
     </div>
     <div class="doc-text">
+      <div data-lang-block="uk" lang="uk">
+      <h2 class="section-title">Крок за кроком</h2>
+      <ol class="steps">
+        <li><span class="time">0:00</span> Відкрийте «Маршрут»: тут точки на вибраний день. На картці — номер за порядком, код РТТ, адреса й контрагенти.</li>
+        <li><span class="time">0:19</span> Щоб переглянути інший день, натисніть значок календаря вгорі.</li>
+        <li><span class="time">0:28</span> Кругла кнопка на картці відкриває дії з точкою. Вгорі — попередження про прострочений борг, нижче — карта.</li>
+        <li><span class="time">0:45</span> «Реєстрація» відмічає візит, «Позиція» уточнює координати точки, «Карта» відкриває точку в застосунку карт.</li>
+        <li><span class="time">0:57</span> «Відкрити борг» показує неоплачені накладні: суми й дати. «Назад» повертає до маршруту.</li>
+        <li><span class="time">1:14</span> Натисніть на картку точки, щоб відкрити візит: контрагенти точки й документи за сьогодні.</li>
+        <li><span class="time">1:27</span> Натисніть на контрагента — з’являться дії: замовлення, повернення, акція, борг, таксування.</li>
+      </ol>
+      <h2 class="section-title">Часті запитання</h2>
+      <details>
+        <summary>Що означає колір адреси на картці?</summary>
+        <p>Це статус реєстрації за сьогодні. Зелений — ви зареєструвалися поруч із точкою, помаранчевий — далеко від неї, сірий — сьогодні реєстрації не було.</p>
+      </details>
+      <details>
+        <summary>Пише «На цей день точок немає». Що робити?</summary>
+        <p>На вибраний день у вас немає точок. Виберіть інший день значком календаря або створіть новий візит.</p>
+      </details>
+      <details>
+        <summary>Пише «У точки немає координат. Спочатку уточніть позицію.»</summary>
+        <p>Стоячи біля точки, відкрийте її дії й натисніть «Позиція».</p>
+      </details>
+      <details>
+        <summary>Маршрут не завантажився або давно не оновлювався.</summary>
+        <p>Потягніть список униз. Дата внизу ліворуч показує, коли маршрут оновлювався. Якщо не допомагає, перевірте інтернет і оновіть довідники в «Налаштуваннях» → «Синхронізація».</p>
+      </details>
+      <details>
+        <summary>Як швидко знайти точку?</summary>
+        <p>Натисніть «Пошук» угорі та введіть частину назви, адреси, коду точки, коду УР або контрагента. Пошук іде по точках вибраного дня.</p>
+      </details>
+      <div class="doc-next"><a class="btn" href="2-zayavka.html">Далі: Замовлення →</a></div>
+      </div>
+      <div data-lang-block="ru" lang="ru" hidden>
       <h2 class="section-title">По шагам</h2>
       <ol class="steps">
         <li><span class="time">0:00</span> Откройте «Маршрут»: здесь точки на выбранный день. На карточке — номер по порядку, код РТТ, адрес и контрагенты.</li>
@@ -75,6 +152,41 @@
         <p>Нажмите «Поиск» вверху и введите часть названия, адреса, кода точки, кода УР или контрагента. Поиск идёт по точкам выбранного дня.</p>
       </details>
       <div class="doc-next"><a class="btn" href="2-zayavka.html">Дальше: Заявка →</a></div>
+      </div>
+      <div data-lang-block="en" lang="en" hidden>
+      <h2 class="section-title">Step by step</h2>
+      <ol class="steps">
+        <li><span class="time">0:00</span> Open “Route”: the outlets for the selected day. A card shows the sequence number, outlet code, address and counterparties.</li>
+        <li><span class="time">0:19</span> To view another day, tap the calendar icon at the top.</li>
+        <li><span class="time">0:28</span> The round button on a card opens the outlet actions. At the top is a warning about overdue debt, below it a map.</li>
+        <li><span class="time">0:45</span> “Check-in” registers the visit, “Position” clarifies the outlet coordinates, “Map” opens the outlet in a maps app.</li>
+        <li><span class="time">0:57</span> “Open debt” shows unpaid invoices: amounts and dates. “Back” returns you to the route.</li>
+        <li><span class="time">1:14</span> Tap the outlet card to open the visit: the outlet’s counterparties and today’s documents.</li>
+        <li><span class="time">1:27</span> Tap a counterparty to see the actions: order, return, promo, debt, cash count.</li>
+      </ol>
+      <h2 class="section-title">Frequently asked questions</h2>
+      <details>
+        <summary>What does the address color on a card mean?</summary>
+        <p>It is today’s check-in status. Green: you checked in near the outlet; orange: far from it; gray: no check-in today.</p>
+      </details>
+      <details>
+        <summary>It says “No outlets for this day”. What should I do?</summary>
+        <p>You have no outlets for the selected day. Pick another day with the calendar icon or create a new visit.</p>
+      </details>
+      <details>
+        <summary>It says “The outlet has no coordinates. Clarify its position first.”</summary>
+        <p>While at the outlet, open its actions and tap “Position”.</p>
+      </details>
+      <details>
+        <summary>The route did not load or has not been updated for a long time.</summary>
+        <p>Pull the list down. The date at the bottom left shows when the route was updated. If that does not help, check your internet connection and update the reference data in “Settings” → “Sync”.</p>
+      </details>
+      <details>
+        <summary>How do I find an outlet quickly?</summary>
+        <p>Tap “Search” at the top and type part of the name, address, outlet code, terms code or counterparty. The search covers the outlets of the selected day.</p>
+      </details>
+      <div class="doc-next"><a class="btn" href="2-zayavka.html">Next: Order →</a></div>
+      </div>
     </div>
     </div>
   </div>
@@ -88,18 +200,36 @@
         <span class="mark"><img src="../assets/img/icon.webp" alt="" width="24" height="24"></span>
         Distributor Mobile SR
       </div>
-      <p>Рабочее место торгового агента.</p>
+      <p data-lang-block="uk" lang="uk">Робоче місце торгового агента.</p>
+      <p data-lang-block="ru" lang="ru" hidden>Рабочее место торгового агента.</p>
+      <p data-lang-block="en" lang="en" hidden>Sales rep workspace.</p>
     </div>
 
     <div class="footer-col">
-      <h4>Ссылки</h4>
-      <a href="../docs.html">Документация</a>
-      <a href="../guide.html?lang=ru">Руководство</a>
-      <a href="../privacy.html?lang=ru">Политика конфиденциальности</a>
+      <h4 data-lang-block="uk" lang="uk">Посилання</h4>
+      <h4 data-lang-block="ru" lang="ru" hidden>Ссылки</h4>
+      <h4 data-lang-block="en" lang="en" hidden>Links</h4>
+      <a href="../docs.html">
+        <span data-lang-block="uk" lang="uk">Документація</span>
+        <span data-lang-block="ru" lang="ru" hidden>Документация</span>
+        <span data-lang-block="en" lang="en" hidden>Video lessons</span>
+      </a>
+      <a href="../guide.html">
+        <span data-lang-block="uk" lang="uk">Посібник</span>
+        <span data-lang-block="ru" lang="ru" hidden>Руководство</span>
+        <span data-lang-block="en" lang="en" hidden>User Guide</span>
+      </a>
+      <a href="../privacy.html">
+        <span data-lang-block="uk" lang="uk">Політика конфіденційності</span>
+        <span data-lang-block="ru" lang="ru" hidden>Политика конфиденциальности</span>
+        <span data-lang-block="en" lang="en" hidden>Privacy Policy</span>
+      </a>
     </div>
 
     <div class="footer-col">
-      <h4>Контакты</h4>
+      <h4 data-lang-block="uk" lang="uk">Контакти</h4>
+      <h4 data-lang-block="ru" lang="ru" hidden>Контакты</h4>
+      <h4 data-lang-block="en" lang="en" hidden>Contact</h4>
       <a href="mailto:d.gordienko@gmail.com">d.gordienko@gmail.com</a>
     </div>
   </div>

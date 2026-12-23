@@ -484,6 +484,7 @@ section.screens { border-top: 1px solid var(--navy-border); }
 .doc-layout { display: grid; grid-template-columns: 320px minmax(0, 1fr); gap: 40px; align-items: start; }
 .doc-video { position: sticky; top: 84px; }
 .doc-video video { display: block; width: 100%; height: auto; max-height: calc(100vh - 140px); background: #000; border: 1px solid var(--navy-border); border-radius: var(--radius-md); }
+.doc-video video::cue { background-color: transparent; color: #fff; font-weight: 600; }
 .video-note { color: var(--on-secondary); font-size: 13px; text-align: center; margin: 10px 0 0; }
 .doc-text .section-title { font-size: 22px; margin-bottom: 14px; }
 .steps { padding-left: 20px; margin: 0 0 40px; color: var(--on-secondary); }
