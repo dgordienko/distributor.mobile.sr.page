@@ -80,6 +80,9 @@
           <span data-lang-block="en" lang="en" hidden>Download the video</span>
         </a>
       </video>
+      <p class="video-note" data-lang-block="uk" lang="uk">Відео записано до появи дашборда над списком «Заборгованість».</p>
+      <p class="video-note" data-lang-block="ru" lang="ru" hidden>Видео записано до появления дашборда над списком «Задолженность».</p>
+      <p class="video-note" data-lang-block="en" lang="en" hidden>The video was recorded before the dashboard above the “Debt” list was added.</p>
     </div>
     <div class="doc-text">
       <div data-lang-block="uk" lang="uk">
@@ -88,11 +91,19 @@
         <li><span class="time">0:04</span> Натисніть «Звіти» внизу. Вгорі перемикач: «Продажі» та «Заборгованість».</li>
         <li><span class="time">0:15</span> «Продажі» — показники з одиницею виміру й сумою, над таблицею — час отримання даних.</li>
         <li><span class="time">0:30</span> Щоб оновити звіт, потягніть список униз.</li>
-        <li><span class="time">0:38</span> «Заборгованість»: загальний борг, прострочена частина й дата оновлення. Борги згруповані за точками, прострочене виділено червоним.</li>
+        <li><span class="time">0:38</span> «Заборгованість»: дата оновлення, дашборд боргів і список. Борги згруповані за точками, прострочене виділено червоним.</li>
         <li><span class="time">0:57</span> Натисніть на контрагента, щоб відкрити його накладні: номери, дати, суми й залишки.</li>
         <li><span class="time">1:06</span> Шукайте за точкою, контрагентом або кодом.</li>
         <li><span class="time">1:24</span> Кнопка внизу праворуч — фільтри: лише прострочені або непрострочені борги.</li>
       </ol>
+      <h2 class="section-title">Дашборд «Заборгованості»</h2>
+      <p class="section-lede">Над списком показано зведення по всьому звіту. Пошук і фільтри ці цифри не змінюють.</p>
+      <ul class="steps">
+        <li><strong>Показники:</strong> «Увесь борг» (з вирахуванням передоплати), «Прострочення», «Передоплата» і «Точок із боргом».</li>
+        <li><strong>«Поріг боргу перевищено: …»</strong> — скільки контрагентів мають попередження про борг. Зазвичай це прострочення понад 7 днів, сервер може задати інший поріг. Якщо таких немає, рядка немає.</li>
+        <li><strong>«Вік прострочення, днів»:</strong> стовпці 0–7, 8–30, 31–60 і &gt;60. Дні рахуються після закінчення відстрочки. Натисніть на стовпець, щоб залишити в списку контрагентів із такими накладними. Щоб зняти фільтр, натисніть на стовпець ще раз або на позначку «Прострочення … дн.» під дашбордом; її також видно у фільтрах, там же є «Скинути».</li>
+        <li><strong>«Топ точок за простроченням»:</strong> до 5 точок із назвою, кодом РТТ, адресою, простроченою та непростроченою сумами. Натисніть на точку, щоб відкрити «Борг»; якщо УР кілька, спершу виберіть потрібну.</li>
+      </ul>
       <h2 class="section-title">Часті запитання</h2>
       <details>
         <summary>Клієнт каже, що вже заплатив, а борг показано.</summary>
@@ -118,11 +129,19 @@
         <li><span class="time">0:04</span> Нажмите «Отчеты» внизу. Вверху переключатель: «Продажи» и «Задолженность».</li>
         <li><span class="time">0:15</span> «Продажи» — показатели с единицей измерения и суммой, над таблицей — время получения данных.</li>
         <li><span class="time">0:30</span> Чтобы обновить отчёт, потяните список вниз.</li>
-        <li><span class="time">0:38</span> «Задолженность»: общий долг, просроченная часть и дата обновления. Долги сгруппированы по точкам, просроченное выделено красным.</li>
+        <li><span class="time">0:38</span> «Задолженность»: дата обновления, дашборд долгов и список. Долги сгруппированы по точкам, просроченное выделено красным.</li>
         <li><span class="time">0:57</span> Нажмите на контрагента, чтобы открыть его накладные: номера, даты, суммы и остатки.</li>
         <li><span class="time">1:06</span> Ищите по точке, контрагенту или коду.</li>
         <li><span class="time">1:24</span> Кнопка внизу справа — фильтры: только просроченные или непросроченные долги.</li>
       </ol>
+      <h2 class="section-title">Дашборд «Задолженности»</h2>
+      <p class="section-lede">Над списком показана сводка по всему отчёту. Поиск и фильтры эти цифры не меняют.</p>
+      <ul class="steps">
+        <li><strong>Показатели:</strong> «Весь долг» (за вычетом предоплаты), «Просрочка», «Предоплата» и «Точек с долгом».</li>
+        <li><strong>«Порог долга превышен: …»</strong> — у скольких контрагентов есть предупреждение о долге. Обычно это просрочка больше 7 дней, сервер может задать другой порог. Если таких нет, строки нет.</li>
+        <li><strong>«Возраст просрочки, дней»:</strong> столбцы 0–7, 8–30, 31–60 и &gt;60. Дни считаются после окончания отсрочки. Нажмите на столбец, чтобы оставить в списке контрагентов с такими накладными. Чтобы снять фильтр, нажмите на столбец ещё раз или на метку «Просрочка … дн.» под дашбордом; она видна и в фильтрах, там же есть «Сбросить».</li>
+        <li><strong>«Топ точек по просрочке»:</strong> до 5 точек с названием, кодом РТТ, адресом, просроченной и непросроченной суммами. Нажмите на точку, чтобы открыть «Долг»; если УР несколько, сначала выберите нужное.</li>
+      </ul>
       <h2 class="section-title">Частые вопросы</h2>
       <details>
         <summary>Клиент говорит, что уже заплатил, а долг показан.</summary>
@@ -148,11 +167,19 @@
         <li><span class="time">0:04</span> Tap “Reports” at the bottom. The switch at the top has “Sales” and “Debt”.</li>
         <li><span class="time">0:15</span> “Sales” lists indicators with unit of measure and amount; the time the data was received is above the table.</li>
         <li><span class="time">0:30</span> To refresh the report, pull the list down.</li>
-        <li><span class="time">0:38</span> “Debt”: total debt, overdue part and update date. Debts are grouped by outlet, overdue amounts are in red.</li>
+        <li><span class="time">0:38</span> “Debt”: update date, the debt dashboard and the list. Debts are grouped by outlet, overdue amounts are in red.</li>
         <li><span class="time">0:57</span> Tap a counterparty to open their invoices: numbers, dates, amounts and balances.</li>
         <li><span class="time">1:06</span> Search by outlet, counterparty or code.</li>
         <li><span class="time">1:24</span> The button at the bottom right opens filters: only overdue or not overdue debts.</li>
       </ol>
+      <h2 class="section-title">The “Debt” dashboard</h2>
+      <p class="section-lede">Above the list is a summary of the whole report. Search and filters do not change these figures.</p>
+      <ul class="steps">
+        <li><strong>Figures:</strong> “Total debt” (net of prepayment), “Overdue”, “Prepayment” and “Outlets with debt”.</li>
+        <li><strong>“Debt limit exceeded: …”</strong>: how many counterparties have a debt warning. By default this means overdue for more than 7 days; the server may set a different limit. If there are none, the line is not shown.</li>
+        <li><strong>“Overdue age, days”:</strong> bars 0–7, 8–30, 31–60 and &gt;60. Days are counted after the payment deferral ends. Tap a bar to keep only counterparties with such invoices in the list. To remove the filter, tap the bar again or the “Overdue … days” chip below the dashboard; it is also shown in Filters, which has “Reset”.</li>
+        <li><strong>“Top outlets by overdue debt”:</strong> up to 5 outlets with name, outlet code, address, overdue and not overdue amounts. Tap an outlet to open “Debt”; if it has several work terms, choose one first.</li>
+      </ul>
       <h2 class="section-title">Frequently asked questions</h2>
       <details>
         <summary>The customer says they have already paid, but the debt is shown.</summary>
