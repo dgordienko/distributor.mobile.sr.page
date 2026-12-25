@@ -3,59 +3,77 @@ WEBVTT
 00:00:00.000 --> 00:00:03.533 line:0
 The “Reports” section: sales and debt
 
-00:00:03.533 --> 00:00:10.400 line:0
-Tap “Reports” on the bottom bar
+00:00:03.533 --> 00:00:10.133 line:0
+Tap “Reports” in the bottom bar
 
-00:00:10.400 --> 00:00:15.133 line:0
+00:00:10.133 --> 00:00:14.867 line:0
 Two reports, switched at the top: “Sales” and “Debt”
 
-00:00:15.133 --> 00:00:19.333 line:0
-“Sales” — indicators with unit of measure and amount
+00:00:14.867 --> 00:00:19.067 line:0
+“Sales” lists indicators with unit of measure and amount
 
-00:00:19.333 --> 00:00:24.400 line:0
-Above the table: the time the data was received
+00:00:19.067 --> 00:00:22.867 line:0
+The time the data was received is above the table
 
-00:00:24.400 --> 00:00:29.800 line:0
-Scroll down to see all indicators
-
-00:00:29.800 --> 00:00:35.067 line:0
+00:00:22.867 --> 00:00:27.867 line:0
 To refresh the report, pull the list down
 
-00:00:35.067 --> 00:00:38.000 line:0
-The report is loaded from the server again
+00:00:27.867 --> 00:00:30.800 line:0
+The report has been received from the server again
 
-00:00:38.000 --> 00:00:43.067 line:0
+00:00:30.800 --> 00:00:36.133 line:0
 Switch to “Debt”
 
-00:00:43.067 --> 00:00:47.600 line:0
-At the top: total debt, overdue part and update date
+00:00:36.133 --> 00:00:40.200 line:0
+At the top: update date and a summary of the whole report
 
-00:00:47.600 --> 00:00:53.400 line:0
-Debts are grouped by outlet: counterparty, terms code and number of documents
+00:00:40.200 --> 00:00:45.533 line:0
+Total debt net of prepayment, overdue, prepayment and outlets with debt
 
-00:00:53.400 --> 00:00:56.600 line:0
-The overdue amount is highlighted in red
+00:00:45.533 --> 00:00:50.267 line:0
+The red line shows how many counterparties are over the debt limit
 
-00:00:56.600 --> 00:01:01.667 line:0
-Tap a counterparty to open their invoices
+00:00:50.267 --> 00:00:54.467 line:0
+Overdue age: 0–7, 8–30, 31–60 and more than 60 days
 
-00:01:01.667 --> 00:01:05.933 line:0
-Invoice numbers, dates, amounts and balances
+00:00:54.467 --> 00:01:05.733 line:0
+Tap a bar to filter the list
 
-00:01:05.933 --> 00:01:15.067 line:0
+00:01:05.733 --> 00:01:11.400 line:0
+The “Overdue 31–60 days” chip: the list shows only counterparties with such invoices
+
+00:01:11.400 --> 00:01:16.333 line:0
+Tap the chip to remove the filter
+
+00:01:16.333 --> 00:01:25.067 line:0
+Top outlets by overdue debt: name, outlet code, address and amounts
+
+00:01:25.067 --> 00:01:31.200 line:0
+Tap an outlet to open its debt
+
+00:01:31.200 --> 00:01:37.267 line:0
+If an outlet has several work terms, choose one
+
+00:01:37.267 --> 00:01:42.000 line:0
+“Debt” opens: invoice numbers, dates, amounts and balances
+
+00:01:42.000 --> 00:01:46.267 line:0
+Below are debts by outlet, overdue amounts are in red
+
+00:01:46.267 --> 00:02:02.200 line:0
 Search by outlet, counterparty or code
 
-00:01:15.067 --> 00:01:24.467 line:0
-Only the matching counterparties remain
+00:02:02.200 --> 00:02:13.667 line:0
+Only the matching counterparties remain; the summary figures do not change
 
-00:01:24.467 --> 00:01:30.267 line:0
-The button at the bottom right opens the filters
+00:02:13.667 --> 00:02:19.867 line:0
+The button at the bottom right opens filters
 
-00:01:30.267 --> 00:01:40.200 line:0
+00:02:19.867 --> 00:02:34.733 line:0
 You can show only overdue or not overdue debts
 
-00:01:40.200 --> 00:01:51.800 line:0
-A dot on the button: a filter is on
+00:02:34.733 --> 00:02:46.333 line:0
+A dot on the button means a filter is on
 
-00:01:51.800 --> 00:01:57.600 line:0
+00:02:46.333 --> 00:02:52.133 line:0
 Debt data updates with reference data; here, pull the list down
