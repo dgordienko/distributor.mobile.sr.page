@@ -8,6 +8,7 @@
 - https://dgordienko.github.io/distributor.mobile.sr.page/ — опис застосунку
 - https://dgordienko.github.io/distributor.mobile.sr.page/guide.html — посібник користувача
 - https://dgordienko.github.io/distributor.mobile.sr.page/docs.html — документація для агентів із відео
+- https://dgordienko.github.io/distributor.mobile.sr.page/cheatsheets.html — шпаргалки по екранах
 - https://dgordienko.github.io/distributor.mobile.sr.page/privacy.html — політика конфіденційності
 
 **Адресу `privacy.html` та параметр `?lang=uk|ru|en` не змінювати: на них веде застосунок.**
@@ -19,6 +20,9 @@
 - `guide.html` — посібник користувача (uk, ru, en)
 - `privacy.html` — політика конфіденційності (uk, ru, en)
 - `docs.html`, `docs/*.html` — документація для агентів (uk, ru, en): відео, кроки, часті питання
+- `cheatsheets.html` — галерея шпаргалок по екранах (uk, ru, en; підписи на картинках російські)
+- `assets/img/cheatsheets/` — `<екран>.png` (оригінал для завантаження), `<екран>.webp` (перегляд, 1600 px),
+  `<екран>-thumb.webp` (мініатюра 480×640, верх картинки)
 - `assets/video/` — ролики (H.264, 720×1800, без звуку) та субтитри WebVTT `<тема>.<uk|ru|en>.vtt`,
   `assets/img/posters/` — перші кадри роликів
 - `assets/css/style.css` — стилі серії (спільні з `hermes.mobile.page`) і власні доповнення в кінці файлу
@@ -52,6 +56,16 @@
 `guide.html` складено за документацією екранів і кодом `main` застосунку; назви кнопок — зі
 `strings.xml` кожної мови. Коли екран змінюється, оновіть три мовні версії. На сайт не потрапляють
 адреси серверів, номери задач, технічні деталі та дані клієнтів.
+
+## Шпаргалки
+
+Картинки беруться з `materials/*-knopki.png` репозиторію матеріалів і публікуються без змін.
+Оновлення картинки: замінити PNG і перегенерувати обидва WebP:
+
+```sh
+magick <екран>.png -resize 1600x /tmp/s.png && cwebp -q 80 -sharp_yuv /tmp/s.png -o <екран>.webp
+magick <екран>.png -resize 480x -crop 480x640+0+0 +repage /tmp/t.png && cwebp -q 82 /tmp/t.png -o <екран>-thumb.webp
+```
 
 ## Документація з відео
 
